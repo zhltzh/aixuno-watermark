@@ -15,9 +15,12 @@ export async function apiAvailable() {
 
 export async function uploadFile(file, kind) {
   const form = new FormData();
-  form.append('file', file, file.name || (kind === 'video' ? 'video.mp4' : 'photo.jpg'));
+  // kind 必须先于 file 追加：服务端流式解析 multipart 时，file part 之后
+  // 才到达的字段读不到（file.fields.kind 为空，kind 回退成 image，
+  // 导致合法视频被按图片魔数校验而 400）
   form.append('kind', kind);
-  const res = await fetch(`${API}/uploads`, { method: 'POST', body: form });
+  form.append('file', file, file.name || (kind === 'video' ? 'video.mp4' : 'photo.jpg'));
+  const res = await fetch(`${API}/uploads?kind=${encodeURIComponent(kind)}`, { method: 'POST', body: form });
   if (!res.ok) throw new Error(`upload failed: ${res.status}`);
   const data = await res.json();
   return data.fileKey;
