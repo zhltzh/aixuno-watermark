@@ -361,27 +361,212 @@ const STRINGS = {
     footer_disclaimer: '免责声明',
     footer_changelog: '更新日志',
   },
+  ko: {
+    brand_site: '영상 워터마크 제거',
+    nav_tool: '제거 도구',
+    nav_guides: '가이드',
+    nav_faq: '자주 묻는 질문',
+    lang_label: '언어',
+
+    hero_eyebrow: '무료 · 가입 불필요 · 서버측 ffmpeg',
+    hero_title: '내 영상의 워터마크를 지우세요',
+    hero_lead: '워터마크 영역을 표시하고 복원·블러·크롭 중 하나를 고르면 나머지는 서버의 ffmpeg이 처리합니다. 본인 소유 영상만 — 빠르고, 안전하고, 무료로.',
+    hero_cta_primary: '지금 워터마크 지우기',
+    hero_cta_secondary: '가이드 보기',
+    hero_badge_1: '무료 이용',
+    hero_badge_2: '계정 불필요',
+    hero_badge_3: '파일 24시간 후 자동 삭제',
+
+    ws_eyebrow: '온라인 영상 워터마크 제거',
+    ws_title: '영상을 업로드하세요',
+    ws_sub: 'MP4 또는 MOV, 최대 200MB·5분. 워터마크 위에 영역을 그리고 방식을 고르면 깔끔한 영상을 내려받으세요.',
+    w_dz_main_strong: '영상을 여기에 끌어다 놓으세요',
+    w_dz_main_rest: '또는 클릭해서 선택',
+    w_dz_hint: 'MP4 · MOV · 최대 200MB, 5분 이내',
+    w_stage_hint: '영상 화면을 드래그해 워터마크 영역을 표시하세요 — 필요한 만큼 여러 개 추가할 수 있습니다.',
+    w_boxes_title: '선택한 영역',
+    w_box_item: '영역 {n}',
+    w_box_remove: '삭제',
+    w_boxes_empty: '아직 표시한 영역이 없습니다',
+    w_method_title: '처리 방식',
+    w_m_blur_t: '블러(추천)',
+    w_m_blur_d: '선택 영역을 강하게 흐리게 처리 — 복잡하거나 움직이는 워터마크에 가장 안전합니다.',
+    w_m_delogo_t: '복원(실험적)',
+    w_m_delogo_d: '주변 픽셀을 보간해 로고를 덮습니다 — 정적이고 반투명한 워터마크에 효과적.',
+    w_m_crop_t: '크롭 제거',
+    w_m_crop_d: '표시된 가장자리를 잘라냅니다 — 화면이 일부 줄지만 흔적은 남지 않습니다.',
+    w_disclaimer: '본인이 이 영상을 소유하거나 편집할 권리가 있습니다.',
+    w_submit: '워터마크 지우기',
+    w_progress_queued: '대기 중…',
+    w_progress_processing: '처리 중… {n}%',
+    w_result_title: '완료 — 미리보기와 다운로드',
+    w_result_download: '영상 다운로드',
+    w_result_expires: '결과는 24시간 동안 사용할 수 있습니다',
+    w_result_replay: '다른 영상 처리하기',
+    w_toast_too_large: '영상이 200MB를 초과합니다',
+    w_toast_not_video: 'MP4 또는 MOV 파일을 선택해 주세요',
+    w_toast_no_boxes: '워터마크 영역을 하나 이상 표시해 주세요',
+    w_toast_no_disclaimer: '저작권 보유를 확인해 주세요',
+    w_toast_service: '서비스가 아직 준비 중입니다 — 곧 만나요',
+    w_toast_failed: '처리에 실패했습니다 — 다시 시도해 주세요',
+    w_toast_too_long: '영상이 5분을 초과합니다',
+    badge_cloud: '클라우드 처리 · 파일은 24시간 후 자동 삭제',
+
+    ex_eyebrow: '처리 전후',
+    ex_title: '워터마크 제거 결과 미리 보기',
+    ex_sub: '복원 방식이 로고 영역을 주변 픽셀로 자연스럽게 채우는 과정을 보여주는 예시 프레임입니다.',
+    ex1_title: '구석 로고, 복원 처리',
+    ex1_desc: '구석의 반투명 로고가 delogo 필터의 보간으로 사라집니다.',
+    ex_before: '처리 전',
+    ex_after: '처리 후',
+
+    steps_eyebrow: '이용 방법',
+    steps_title: '세 단계로 영상을 깔끔하게',
+    steps_sub: '설치할 것 없이 모든 처리를 서버의 ffmpeg이 수행합니다.',
+    step1_title: '업로드하고 표시하기',
+    step1_desc: '영상을 올리고, 지우고 싶은 모든 워터마크 위에 영역을 그리세요.',
+    step2_title: '방식 고르기',
+    step2_desc: '복원은 주변 픽셀을 보간하고, 블러는 영역을 숨기며, 크롭은 표시된 가장자리를 완전히 잘라냅니다.',
+    step3_title: '미리보기와 다운로드',
+    step3_desc: '진행률을 지켜보고, 완성된 영상을 확인한 뒤 내려받으세요. 파일은 24시간 이내에 삭제됩니다.',
+
+    feat_eyebrow: 'Aixuno Watermark를 선택해야 하는 이유',
+    feat_title: '정확한 제거, 투명한 처리',
+    feat1_title: '세 가지 제거 방식',
+    feat1_desc: '복원·블러·크롭이 옅은 구석 로고부터 복잡한 동적 워터마크까지 다양한 유형을 처리합니다.',
+    feat2_title: '다중 영역 지원',
+    feat2_desc: '한 번에 여러 워터마크 영역을 표시하세요. 각 영역은 독립된 필터 체인으로 처리됩니다.',
+    feat3_title: '서버측 ffmpeg',
+    feat3_desc: 'x264 CRF 18의 실제 영상 처리가 화질을 지키며, 브라우저가 감당하지 못하는 큰 파일도 처리합니다.',
+    feat4_title: '보이는 진행률',
+    feat4_desc: '대기부터 완료까지 실시간 진행률, 페이지 내 미리보기와 서명 다운로드 링크.',
+    feat5_title: '기본이 프라이버시',
+    feat5_desc: '업로드와 결과는 24시간 이내 자동 삭제됩니다. 계정도 없고 영상 추적도 하지 않습니다.',
+    feat6_title: '저작권 우선 설계',
+    feat6_desc: '직접 업로드한 본인 소유 영상만 처리합니다 — 서드파티 링크 추출은 원천적으로 제공하지 않습니다.',
+
+    use_eyebrow: '활용 사례',
+    use_title: '자기 소유 영상을 정리하는 크리에이터를 위해',
+    use1_title: '예전 프로젝트 내보내기',
+    use1_desc: '옛 편집 프로그램에서 내보낸 영상의 오래된 로고나 워터마크를 제거하세요.',
+    use2_title: '화면 녹화',
+    use2_desc: '본인 강의 녹화의 상태 표시줄, 앱 배지, 오버레이 표시를 정리하세요.',
+    use3_title: '클라이언트 납품본',
+    use3_desc: '초안·검토용 워터마크가 있는 자기 소유 소스에서 깔끔한 마스터를 만드세요.',
+    use4_title: '가족 영상',
+    use4_desc: '공유 전 개인 가족 영상의 날짜 스탬프와 카메라 오버레이를 제거하세요.',
+
+    guides_eyebrow: '배우기',
+    guides_title: '워터마크 제거 가이드',
+    guides_sub: '맞는 방식과 영역 표시 기술로 더 나은 결과를 얻으세요.',
+    guide1_title: '복원, 블러, 크롭?',
+    guide1_desc: '각 워터마크에 알맞은 제거 방식을 고르는 법.',
+    guide2_title: '영역 표시 요령',
+    guide2_desc: '꼭 맞는 영역, 다중 표시, 흔한 실수 피하기.',
+    guide3_title: '정적 vs 동적 워터마크',
+    guide3_desc: '각 방식이 할 수 있는 것과 못 하는 것.',
+    guides_all: '모든 워터마크 가이드 보기',
+
+    faq_eyebrow: '자주 묻는 질문',
+    faq_title: '자주 묻는 질문',
+    faq1_q: '서비스는 무료인가요?',
+    faq1_a: '네, 출시 단계에서는 공정 이용 한도(영상당 200MB, 5분)와 함께 무료입니다.',
+    faq2_q: 'TikTok이나 Douyin 링크에서 워터마크를 지워 주나요?',
+    faq2_a: '아니요. 직접 업로드하고 권리를 가진 영상 파일만 처리합니다. 링크 기반 추출은 저작권 문제가 있어 제공하지 않습니다.',
+    faq3_q: '어떤 방식이 가장 좋나요?',
+    faq3_a: '정적 반투명 로고는 복원이 가장 좋습니다. 복잡하거나 움직이는 워터마크는 블러가 안전하고, 워터마크가 가장자리에 있고 화면을 조금 포기해도 된다면 크롭이 완벽합니다.',
+    faq4_q: '처리 시간은 얼마나 걸리나요?',
+    faq4_a: '보통 영상 길이 이내로 끝나며, 해상도와 서버 상황에 따라 다릅니다. 실시간 진행률 표시로 각 단계를 볼 수 있습니다.',
+    faq5_q: '제 영상은 어떻게 처리되나요?',
+    faq5_a: '서버에서 한 번 처리된 뒤 업로드 파일과 결과 모두 24시간 이내 자동 삭제됩니다. 파일을 판매하거나 공유하지 않습니다.',
+    faq6_q: '움직이는 워터마크도 지울 수 있나요?',
+    faq6_a: '부분적으로 가능합니다. 동적 워터마크는 블러가 가장 좋고, 복원(delogo)은 정적 영역용이라 움직이는 로고에 흔적을 남길 수 있습니다.',
+    faq7_q: '모바일에서도 되나요?',
+    faq7_a: '네. 업로드, 영역 표시, 다운로드 모두 최신 모바일 브라우저에서 작동합니다.',
+
+    eco_eyebrow: 'Aixuno 생태계',
+    eco_title: 'Aixuno의 무료 도구 더 보기',
+
+    p_nav: '링크 파서',
+    p_title: '영상 링크 파서 — Douyin · Kuaishou · Xiaohongshu · Bilibili',
+    p_hero_title: '링크만 붙여넣고 워터마크 없이 저장',
+    p_hero_lead: 'Douyin, Kuaishou, Xiaohongshu 또는 Bilibili 공유 링크를 붙여넣으면 원본 영상이나 이미지를 파싱해 바로 저장할 수 있습니다.',
+    p_input_placeholder: 'Douyin / Kuaishou / Xiaohongshu / Bilibili 공유 링크 붙여넣기',
+    p_btn_parse: '파싱',
+    p_btn_paste: '붙여넣기',
+    p_supported: '지원: Douyin · Kuaishou · Xiaohongshu · Bilibili',
+    p_loading: '파싱 중…',
+    p_result_video: '영상',
+    p_result_images: '이미지({n}장)',
+    p_btn_download: '다운로드',
+    p_btn_download_all: '모든 이미지 다운로드',
+    p_err_empty: '먼저 링크를 붙여넣어 주세요',
+    p_err_unsupported: '아직 지원하지 않는 플랫폼입니다',
+    p_err_failed: '파싱 실패 — 링크가 만료되었을 수 있으니 새 공유 링크로 다시 시도해 주세요',
+    p_err_network: '네트워크 오류 — 다시 시도해 주세요',
+    p_copyright: '저장할 권리가 있는 콘텐츠의 개인 백업 용도로만 사용하세요. 창작자와 플랫폼 이용약관을 존중해 주세요.',
+    p_platform_douyin: 'Douyin',
+    p_platform_kuaishou: 'Kuaishou',
+    p_platform_xiaohongshu: 'Xiaohongshu',
+    p_platform_bilibili: 'Bilibili',
+    p_entry_badge: 'NEW',
+    p_entry_title: '공유 링크가 있으신가요?',
+    p_entry_desc: 'Douyin / Kuaishou / Xiaohongshu / Bilibili 링크를 붙여넣고 원본 영상을 바로 받아보세요 — 업로드는 필요 없습니다.',
+    p_entry_link: '링크 파서 열기 →',
+    rm_nav: '지우기 도구',
+    rm_entry_title: '영상을 직접 올릴까요?',
+    rm_entry_desc: '본인 소유 영상을 업로드하고 화면의 워터마크를 지우세요 — 복원·블러·크롭, ffmpeg 처리.',
+    rm_entry_link: '지우기 도구 열기 →',
+    eco_site_md: '마크다운 변환',
+    eco_desc_md: 'AI 답변을 Word, PDF, 깔끔한 Markdown으로 바꿔 드립니다.',
+    eco_site_img: 'Pixkit 이미지 도구',
+    eco_desc_img: '브라우저에서 이미지 변환·리사이즈·최적화.',
+    eco_site_zip: '파일 압축',
+    eco_desc_zip: '이미지와 문서를 압축해 더 빠르게 공유하세요.',
+    eco_site_pdf: 'PDF 도구',
+    eco_desc_pdf: '브라우저 기반의 간결한 PDF 유틸리티.',
+    eco_site_bg: 'AI 배경 제거',
+    eco_desc_bg: 'AI로 이미지 배경을 깔끔하게 제거하세요.',
+    eco_site_scan: '문서 스캔',
+    eco_desc_scan: '휴대폰 사진을 로컬 OCR으로 깔끔한 PDF 스캔본으로.',
+    eco_site_restore: '옛날사진 복원',
+    eco_desc_restore: '옛날 사진 무료 복원 — 로컬 보정 또는 AI.',
+    eco_site_watermark: '영상 워터마크 제거',
+    eco_desc_watermark: '본인 소유 영상의 워터마크를 제거하세요.',
+
+    footer_rights: '당신의 영상을 정성껏 정리합니다.',
+    footer_about: '소개',
+    footer_contact: '문의하기',
+    footer_privacy: '개인정보',
+    footer_terms: '약관',
+    footer_disclaimer: '면책조항',
+    footer_changelog: '업데이트 내역',
+  },
 };
 
 export const LANGUAGES = [
   { id: 'en', label: 'EN' },
   { id: 'zh', label: '中文' },
+  { id: 'ko', label: '한국어' },
 ];
 
 const STORAGE_KEY = 'aixuno-watermark-lang';
 let current = detectLanguage();
 
 function detectLanguage() {
-  const fromPath = typeof location !== 'undefined' && location.pathname.startsWith('/zh/');
+  const path = typeof location !== 'undefined' ? location.pathname : '';
+  const fromPath = path.startsWith('/zh/') ? 'zh' : path.startsWith('/ko/') ? 'ko' : null;
   try {
     const saved = localStorage.getItem(STORAGE_KEY);
     if (saved && STRINGS[saved]) return saved;
   } catch (err) {
     // ignore
   }
-  if (fromPath) return 'zh';
+  if (fromPath) return fromPath;
   const nav = (navigator.language || 'en').toLowerCase();
-  return nav.startsWith('zh') ? 'zh' : 'en';
+  if (nav.startsWith('zh')) return 'zh';
+  if (nav.startsWith('ko')) return 'ko';
+  return 'en';
 }
 
 export function t(key, params) {
@@ -411,7 +596,7 @@ export function setLang(lang) {
 }
 
 export function applyStaticTexts() {
-  document.documentElement.lang = current === 'zh' ? 'zh-CN' : 'en';
+  document.documentElement.lang = { zh: 'zh-CN', ko: 'ko' }[current] || 'en';
   for (const el of document.querySelectorAll('[data-i18n]')) {
     const value = t(el.dataset.i18n);
     if (value != null) el.textContent = value;

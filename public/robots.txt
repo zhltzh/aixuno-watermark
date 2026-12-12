@@ -102,4 +102,22 @@ Disallow: /api/
 Disallow: /*?*utm_
 Disallow: /*?*from=
 
+User-agent: Yeti
+Allow: /
+Disallow: /api/
+Disallow: /*?*utm_
+Disallow: /*?*from=
+
+User-agent: Daumoa
+Allow: /
+Disallow: /api/
+Disallow: /*?*utm_
+Disallow: /*?*from=
+
+User-agent: scoutjet
+Allow: /
+Disallow: /api/
+Disallow: /*?*utm_
+Disallow: /*?*from=
+
 Sitemap: https://watermark.aixuno.com/sitemap.xml

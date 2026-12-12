@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>더 깔끔한 워터마크 제거를 위한 영역 표시 요령 | Aixuno Watermark</title>
+    <meta name="description" content="꼭 맞는 영역, 다중 영역 처리, 피해야 할 흔한 표시 실수." />
+    <meta name="theme-color" content="#2563eb" />
+    <link rel="canonical" href="https://watermark.aixuno.com/ko/guides/watermark-box-selection-tips.html" />
+    <link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/watermark-box-selection-tips.html" />
+    <link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/watermark-box-selection-tips.html" />
+    <link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/watermark-box-selection-tips.html" />
+    <link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/watermark-box-selection-tips.html" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Aixuno Watermark" />
+    <meta property="og:title" content="더 깔끔한 워터마크 제거를 위한 영역 표시 요령" />
+    <meta property="og:description" content="꼭 맞는 영역, 다중 영역 처리, 피해야 할 흔한 표시 실수." />
+    <meta property="og:url" content="https://watermark.aixuno.com/ko/guides/watermark-box-selection-tips.html" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%232563eb'/%3E%3Cpath fill='%23fff' d='M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm2.5 3.5a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5ZM10 8.5v2h9v-2h-9Zm-4 5v2h5v-2H6Zm7 0v2h6v-2h-6Z'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/src/site.css" />
+    <link rel="preconnect" href="https://hm.baidu.com">
+    <link rel="dns-prefetch" href="https://hm.baidu.com">
+  <script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?ef887868142b18a0c32bd9e20da7d91f";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"더 깔끔한 워터마크 제거를 위한 영역 표시 요령","description":"꼭 맞는 영역, 다중 영역 처리, 피해야 할 흔한 표시 실수.","url":"https://watermark.aixuno.com/ko/guides/watermark-box-selection-tips.html","image":"https://watermark.aixuno.com/og-image.png","inLanguage":"ko-KR","author":{"@type":"Organization","name":"Aixuno","url":"https://aixuno.com/"},"publisher":{"@type":"Organization","name":"Aixuno Watermark","url":"https://watermark.aixuno.com/"},"datePublished":"2026-11-01","dateModified":"2026-11-22","mainEntityOfPage":"https://watermark.aixuno.com/ko/guides/watermark-box-selection-tips.html","isAccessibleForFree":true},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://watermark.aixuno.com//ko/"},{"@type":"ListItem","position":2,"name":"가이드","item":"https://watermark.aixuno.com//ko/guides/"},{"@type":"ListItem","position":3,"name":"더 깔끔한 워터마크 제거를 위한 영역 표시 요령","item":"https://watermark.aixuno.com/ko/guides/watermark-box-selection-tips.html"}]}]}</script>
+</head>
+  <body>
+    <div id="network" class="network"></div>
+    <header class="site-header">
+      <div class="site-header__inner container">
+        <a class="brand" href="../index.html"><span class="brand__mark">A</span>Aixuno <span class="brand__site">영상 워터마크 제거</span></a>
+        <nav class="mini-nav">
+          <a href="../index.html#workspace">제거 도구</a>
+          <a href="./index.html">가이드</a>
+        </nav>
+        <div class="lang-switch" id="lang-switch" role="group" aria-label="Language"></div>
+      </div>
+    </header>
+    <main id="main-content">
+      <section class="section">
+        <div class="container prose">
+          <h1>더 깔끔한 워터마크 제거를 위한 영역 표시 요령</h1>
+          <p>그린 영역이 어떤 픽셀이 처리될지를 결정합니다. 조금만 신경 써도 모든 방식의 결과가 좋아집니다.</p><h2>구석 전체가 아니라, 워터마크에 맞추기</h2><p>영역이 작을수록 살아남는 원본 디테일이 많습니다. 복원과 크롭에서 특히 중요합니다. 표시 주위에 작은 여백만 두고 꼭 맞게 그리세요.</p><h2>큰 영역 하나 대신 작은 영역 여러 개</h2><p>표시가 두세 개라면 따로 표시하세요. 각 영역은 독립 필터 체인으로 처리되어, 표시 사이의 넓은 빈 영역을 처리하는 것보다 깔끔합니다.</p><h2>제출 전에 화면 확인하기</h2><p>영상 초반 부근의 프레임을 사용합니다. 워터마크가 나중에 나타난다면, 표시가 완전히 덮이도록 워터마크가 보이는 프레임으로 이동해 확인하세요.</p><h2>흔한 실수</h2><p>영역이 너무 큰 경우(복원 번짐), 표시의 가장자리를 놓친 경우(흔적 잔존), 그리고 저작권 확인 체크박스를 깜빡한 경우.</p>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <span>© 2026 Aixuno</span>
+        <span class="footer-links">
+          <a href="../about.html">소개</a>
+          <a href="../contact.html">문의하기</a>
+          <a href="../privacy.html">개인정보</a>
+          <a href="../terms.html">약관</a>
+          <a href="../disclaimer.html">면책조항</a>
+          <a href="../changelog.html">업데이트 내역</a>
+        </span>
+      </div>
+    </footer>
+    <script type="module">
+      import { initPage } from '/src/main.js';
+      initPage('watermark');
+    </script>
+  </body>
+</html>

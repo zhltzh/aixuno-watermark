@@ -32,7 +32,8 @@ function renderLangSwitch() {
       btn.type = 'button';
       btn.className = 'lang-btn' + (l.id === getLang() ? ' active' : '');
       btn.textContent = l.label;
-      btn.setAttribute('aria-label', l.id === 'zh' ? '切换到中文' : 'Switch to English');
+      const ariaLabels = { en: 'Switch to English', zh: '切换到中文', ko: '한국어로 전환' };
+      btn.setAttribute('aria-label', ariaLabels[l.id] || `Switch to ${l.label}`);
       btn.addEventListener('click', () => setLang(l.id));
       host.appendChild(btn);
     }

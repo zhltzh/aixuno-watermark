@@ -17,7 +17,7 @@ const pages = [
   'guides/video-watermark-copyright',
 ];
 
-const all = [...pages, ...pages.map((p) => `zh/${p}`), 'zh/parse'];
+const all = [...pages, ...pages.map((p) => `zh/${p}`), ...pages.map((p) => `ko/${p}`)];
 
 export default defineConfig({
   build: {

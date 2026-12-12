@@ -3,13 +3,14 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Free Video Watermark Remover — Paste a Link or Upload | Aixuno Watermark</title>
-    <meta name="description" content="Paste a Douyin, Kuaishou, Xiaohongshu or Bilibili link to download without watermarks, or upload a video you own and erase on-screen watermarks. Free, no sign-up." />
+    <title>Free Video Watermark Remover — Erase Watermarks Online | Aixuno Watermark</title>
+    <meta name="description" content="Upload a video you own, mark the watermark area and erase it — heal, blur or crop, processed by server-side ffmpeg. Free, no sign-up, files auto-deleted in 24h." /> />
     <meta name="theme-color" content="#2563eb" />
     <link rel="canonical" href="https://watermark.aixuno.com/" />
     <link rel="canonical" href="https://watermark.aixuno.com/" />
     <link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/" />
     <link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/" />
+    <link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/" />
     <link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Aixuno Watermark" />
@@ -30,6 +31,7 @@
         s.parentNode.insertBefore(hm, s);
       })();
     </script>
+  <script>(function(){try{var s=localStorage.getItem("aixuno-theme");if(s==="light"||s==="dark"){document.documentElement.setAttribute("data-theme",s)}}catch(e){}})();</script>
   </head>
   <body>
     <div id="network" class="network"></div>
@@ -37,10 +39,10 @@
       <div class="site-header__inner container">
         <a class="brand" href="./index.html"><span class="brand__mark">A</span>Aixuno <span class="brand__site" data-i18n="brand_site">Watermark</span></a>
         <nav class="mini-nav">
-          <a href="./index.html" aria-current="page" data-i18n="p_nav">Link parser</a>
           <a href="./remove.html" data-i18n="rm_nav">Erase tool</a>
           <a href="./guides/index.html" data-i18n="nav_guides">Guides</a>
         </nav>
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode" onclick="(function(){var e=document.documentElement,d=matchMedia('(prefers-color-scheme: dark)').matches,c=e.getAttribute('data-theme')||(d?'dark':'light'),n='dark'===c?'light':'dark';e.setAttribute('data-theme',n);try{localStorage.setItem('aixuno-theme',n)}catch(x){}})()"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
         <div class="lang-switch" id="lang-switch" role="group" data-i18n-aria="lang_label" aria-label="Language"></div>
       </div>
     </header>
@@ -58,41 +60,14 @@
 
       <section class="workspace section--tight" id="workspace">
         <div class="container">
-          <div class="panel">
-            <div class="parse-row">
-              <input id="link-input" type="url" class="parse-input" data-i18n-placeholder="p_input_placeholder" placeholder="Paste a share link" />
-              <button id="btn-paste" class="button button--secondary" data-i18n="p_btn_paste">Paste</button>
-              <button id="btn-parse" class="button button--primary" data-i18n="p_btn_parse">Parse</button>
-            </div>
-            <p class="footnote" data-i18n="p_supported">Supported: Douyin · Kuaishou · Xiaohongshu · Bilibili</p>
+                    <div class="panel" style="text-align: center; padding: 34px 22px">
+            <p class="eyebrow" data-i18n="ws_eyebrow">Online video watermark removal</p>
+            <h2 style="margin: 6px 0 10px; font-size: 22px" data-i18n="ws_title">Upload your video</h2>
+            <p class="footnote" data-i18n="ws_sub" style="max-width: 560px; margin: 0 auto 18px">MP4 or MOV up to 200MB and 5 minutes. Draw boxes over the watermarks, choose a method, and download the cleaned video.</p>
+            <a class="button button--primary" href="./remove.html" data-i18n="hero_cta_primary">Remove a watermark now</a>
           </div>
-
-          <div id="parse-result" hidden>
-            <div class="panel">
-              <h3 id="result-title"></h3>
-              <p class="footnote" id="result-platform"></p>
-              <div id="result-video-wrap" hidden>
-                <p class="result-label" data-i18n="p_result_video">Video</p>
-                <div class="result-media"><video id="result-video" controls playsinline></video></div>
-                <div class="actions-row">
-                  <a id="btn-video-download" class="button button--primary" target="_blank" rel="noopener" data-i18n="p_btn_download">Download</a>
-                </div>
-              </div>
-              <div id="result-images-wrap" hidden>
-                <p class="result-label" id="images-label" data-i18n="p_result_images">Images</p>
-                <div class="parse-images" id="result-images"></div>
-                <div class="actions-row">
-                  <button id="btn-images-download" class="button button--primary" data-i18n="p_btn_download_all">Download all images</button>
-                </div>
-              </div>
-            </div>
-          </div>
-
-<div class="ai-card" style="margin-top:20px">
-<p class="ai-note" data-i18n="p_copyright">For personal backup of content you have the right to save.</p>
-</div>
-</div>
-</section>
+        </div>
+      </section>
 
 <a class="parse-entry" href="./remove.html" style="max-width:1160px;margin:20px auto 0;display:flex">
             <span class="parse-entry__body">

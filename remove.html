@@ -10,6 +10,7 @@
     <link rel="canonical" href="https://watermark.aixuno.com/remove.html" />
     <link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/remove.html" />
     <link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/remove.html" />
+    <link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/remove.html" />
     <link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/remove.html" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Aixuno Watermark" />
@@ -55,7 +56,8 @@ var _hmt = _hmt || [];
   s.parentNode.insertBefore(hm, s);
 })();
 </script>
-</head>
+<script>(function(){try{var s=localStorage.getItem("aixuno-theme");if(s==="light"||s==="dark"){document.documentElement.setAttribute("data-theme",s)}}catch(e){}})();</script>
+  </head>
   <body>
     <div id="network" class="network"></div>
     <header class="site-header">
@@ -66,6 +68,7 @@ var _hmt = _hmt || [];
           <a href="./remove.html" aria-current="page" data-i18n="rm_nav">Erase tool</a>
           <a href="./guides/index.html" data-i18n="nav_guides">Guides</a>
         </nav>
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode" onclick="(function(){var e=document.documentElement,d=matchMedia('(prefers-color-scheme: dark)').matches,c=e.getAttribute('data-theme')||(d?'dark':'light'),n='dark'===c?'light':'dark';e.setAttribute('data-theme',n);try{localStorage.setItem('aixuno-theme',n)}catch(x){}})()"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
         <div class="lang-switch" id="lang-switch" role="group" data-i18n-aria="lang_label" aria-label="Language"></div>
       </div>
     </header>
