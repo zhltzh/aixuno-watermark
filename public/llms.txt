@@ -11,12 +11,12 @@ Free online video watermark removal for videos you own. Heal (delogo), blur and 
 - Terms: https://watermark.aixuno.com/terms.html
 
 ## Aixuno tool ecosystem
-- Markdown conversion: https://aixuno.com/
+- Markdown conversion: https://md.aixuno.com/
 - Image tools: https://image.aixuno.com/
 - File compression: https://compress.aixuno.com/
 - PDF tools: https://pdf.aixuno.com/
 - AI background removal: https://bg.aixuno.com/
 - Document scanner: https://scan.aixuno.com/
-- ID photo maker: https://idphoto.aixuno.com/
+- ID photo maker: https://aixuno.com/
 - Old photo restoration: https://restore.aixuno.com/
 - Dev utilities: https://devtools.aixuno.com/
