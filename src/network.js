@@ -10,6 +10,7 @@ export const NETWORK_SITES = [
   { id: 'idphoto', href: 'https://idphoto.aixuno.com/', mark: 'ID', tone: 'pink', label: { en: 'ID Photo', zh: '证件照制作', ko: '증명사진' } },
   { id: 'restore', href: 'https://restore.aixuno.com/', mark: 'FIX', tone: 'indigo', label: { en: 'Photo Restore', zh: '老照片修复', ko: '옛날사진 복원' } },
   { id: 'watermark', href: 'https://watermark.aixuno.com/', mark: 'WM', tone: 'cyan', label: { en: 'Watermark Remover', zh: '视频去水印', ko: '영상 워터마크 제거' } },
+  { id: 'devtools', href: 'https://devtools.aixuno.com/', mark: 'DT', tone: 'teal', label: { en: 'Devtools', zh: '效率工具箱', ko: '효율 도구상자' } },
 ];
 
 let currentSiteId = null;
