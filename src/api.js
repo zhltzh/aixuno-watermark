@@ -46,11 +46,16 @@ export function jobFileUrl(id) {
   return `${API}/jobs/${encodeURIComponent(id)}/file`;
 }
 
-export async function pollJob(id, onUpdate, intervalMs = 1500) {
+export async function pollJob(id, onUpdate, intervalMs = 1500, timeoutMs = 15 * 60 * 1000) {
+  const start = Date.now();
   for (;;) {
     const job = await getJob(id);
     onUpdate(job);
     if (job.status === 'done' || job.status === 'failed') return job;
+    // 服务端任务卡住时兜底：超时返回合成 failed，避免前端无限转圈
+    if (Date.now() - start > timeoutMs) {
+      return { ...job, status: 'failed', error: 'poll timeout' };
+    }
     await new Promise((resolve) => setTimeout(resolve, intervalMs));
   }
 }
