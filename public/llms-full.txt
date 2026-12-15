@@ -74,7 +74,7 @@ Parsing—/p>
 
 ---
 
-## Upload Video & Erase On-Screen Watermarks 鈥?Heal, Blur or Crop | Aixuno Watermark
+## Upload Video & Erase On-Screen Watermarks — Heal, Blur or Crop | Aixuno Watermark
 
 URL: https://watermark.aixuno.com/remove.html
 
@@ -93,7 +93,7 @@ Free 路 No sign-up 路 Server-side ffmpeg
  New 
  
  Have a share link instead? 
- Paste a Douyin / Kuaishou / Xiaohongshu / Bilibili link and download the original video 鈥?no upload needed. 
+ Paste a Douyin / Kuaishou / Xiaohongshu / Bilibili link and download the original video — no upload needed. 
  
  Open link parser 鈫?/span>
 
@@ -103,7 +103,7 @@ MP4 路 MOV 路 up to 200MB and 5 minutes
 
  Cloud processing 路 files auto-deleted in 24h 
 
-Drag on the video to mark a watermark area 鈥?add as many boxes as you need. 
+Drag on the video to mark a watermark area — add as many boxes as you need. 
 
 #### Selected areas
 
@@ -111,24 +111,24 @@ Drag on the video to mark a watermark area 鈥?add as many boxes as you need.
 
  Blur (recommended) 
  
-Strongly blurs the marked area 鈥?safest for busy or moving watermarks. 
+Strongly blurs the marked area — safest for busy or moving watermarks. 
 
  Heal (experimental) 
  
-Interpolates surrounding pixels over the logo 鈥?best for static, semi-transparent marks. 
+Interpolates surrounding pixels over the logo — best for static, semi-transparent marks. 
 
  Crop out 
  
-Cuts off the marked edges 鈥?loses some picture, leaves zero traces. 
+Cuts off the marked edges — loses some picture, leaves zero traces. 
 
  I own this video or have the right to edit it. 
 
  Remove watermark 
  Process another video 
 
-Queued鈥?/p>
+Queued—/p>
 
-#### Done 鈥?preview & download
+#### Done — preview & download
 
  Download video 
  Process another video 
@@ -241,11 +241,11 @@ Aixuno ecosystem
  
  Photo Restore Restore old photos free, locally or with AI. 鈫?/em> 
  
- Watermark Remover You are here 鈥?clean videos you own. 鈫?/em> 
+ Watermark Remover You are here — clean videos you own. 鈫?/em> 
  
  Dev Utilities 40+ browser tools — MD5, hashes, JSON, QR codes and more. → 
 
-Processing鈥?/p>
+Processing—/p>
 
 ---
 
@@ -495,7 +495,7 @@ Cloud processing 路 files auto-deleted in 24h
  
 ## Remove Watermarks from Your Videos
 
-Mark the watermark area, pick heal, blur or crop, and let server-side ffmpeg do the work. For videos you own 鈥?fast, private and free. 
+Mark the watermark area, pick heal, blur or crop, and let server-side ffmpeg do the work. For videos you own — fast, private and free. 
  
  Remove a watermark now 
  Read the guides 
@@ -508,7 +508,7 @@ MP4 or MOV up to 200MB and 5 minutes. Draw boxes over the watermarks, choose a m
  Remove a watermark now 
 
  Upload a video instead? 
- Upload a video you own and erase on-screen watermarks 鈥?heal, blur or crop, processed with ffmpeg. 
+ Upload a video you own and erase on-screen watermarks — heal, blur or crop, processed with ffmpeg. 
  
  Open erase tool 鈫?/span>
 
@@ -546,11 +546,11 @@ Aixuno ecosystem
  
  Photo Restore Restore old photos free, locally or with AI. 鈫?/em> 
  
- Watermark Remover You are here 鈥?clean videos you own. 鈫?/em> 
+ Watermark Remover You are here — clean videos you own. 鈫?/em> 
  
  Dev Utilities 40+ browser tools — MD5, hashes, JSON, QR codes and more. → 
 
-Parsing鈥?/p>
+Parsing—/p>
 
 ---
 
@@ -959,7 +959,7 @@ Cloud processing 路 files auto-deleted in 24h
  
 ## Remove Watermarks from Your Videos
 
-Mark the watermark area, pick heal, blur or crop, and let server-side ffmpeg do the work. For videos you own 鈥?fast, private and free. 
+Mark the watermark area, pick heal, blur or crop, and let server-side ffmpeg do the work. For videos you own — fast, private and free. 
  
  Remove a watermark now 
  Read the guides 
@@ -972,7 +972,7 @@ MP4 or MOV up to 200MB and 5 minutes. Draw boxes over the watermarks, choose a m
  Remove a watermark now 
 
  Upload a video instead? 
- Upload a video you own and erase on-screen watermarks 鈥?heal, blur or crop, processed with ffmpeg. 
+ Upload a video you own and erase on-screen watermarks — heal, blur or crop, processed with ffmpeg. 
  
  Open erase tool 鈫?/span>
 
@@ -1010,11 +1010,11 @@ Aixuno ecosystem
  
  Photo Restore Restore old photos free, locally or with AI. 鈫?/em> 
  
- Watermark Remover You are here 鈥?clean videos you own. 鈫?/em> 
+ Watermark Remover You are here — clean videos you own. 鈫?/em> 
  
  Dev Utilities 40+ browser tools — MD5, hashes, JSON, QR codes and more. → 
 
-Parsing鈥?/p>
+Parsing—/p>
 
 ---
 
@@ -1037,7 +1037,7 @@ Free 路 No sign-up 路 Server-side ffmpeg
  New 
  
  Have a share link instead? 
- Paste a Douyin / Kuaishou / Xiaohongshu / Bilibili link and download the original video 鈥?no upload needed. 
+ Paste a Douyin / Kuaishou / Xiaohongshu / Bilibili link and download the original video — no upload needed. 
  
  Open link parser 鈫?/span>
 
@@ -1047,7 +1047,7 @@ MP4 路 MOV 路 up to 200MB and 5 minutes
 
  Cloud processing 路 files auto-deleted in 24h 
 
-Drag on the video to mark a watermark area 鈥?add as many boxes as you need. 
+Drag on the video to mark a watermark area — add as many boxes as you need. 
 
 #### Selected areas
 
@@ -1055,24 +1055,24 @@ Drag on the video to mark a watermark area 鈥?add as many boxes as you need.
 
  Blur (recommended) 
  
-Strongly blurs the marked area 鈥?safest for busy or moving watermarks. 
+Strongly blurs the marked area — safest for busy or moving watermarks. 
 
  Heal (experimental) 
  
-Interpolates surrounding pixels over the logo 鈥?best for static, semi-transparent marks. 
+Interpolates surrounding pixels over the logo — best for static, semi-transparent marks. 
 
  Crop out 
  
-Cuts off the marked edges 鈥?loses some picture, leaves zero traces. 
+Cuts off the marked edges — loses some picture, leaves zero traces. 
 
  I own this video or have the right to edit it. 
 
  Remove watermark 
  Process another video 
 
-Queued鈥?/p>
+Queued—/p>
 
-#### Done 鈥?preview & download
+#### Done — preview & download
 
  Download video 
  Process another video 
@@ -1185,11 +1185,11 @@ Aixuno ecosystem
  
  Photo Restore Restore old photos free, locally or with AI. 鈫?/em> 
  
- Watermark Remover You are here 鈥?clean videos you own. 鈫?/em> 
+ Watermark Remover You are here — clean videos you own. 鈫?/em> 
  
  Dev Utilities 40+ browser tools — MD5, hashes, JSON, QR codes and more. → 
 
-Processing鈥?/p>
+Processing—/p>
 
 ---
 

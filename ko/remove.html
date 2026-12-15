@@ -14,7 +14,7 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Aixuno Watermark" />
     <meta property="og:title" content="영상 업로드 후 워터마크 지우기 | Aixuno Watermark" />
-    <meta property="og:description" content="Mark the watermark area, pick heal, blur or crop 鈥?server-side ffmpeg does the rest. Free, no sign-up." />
+    <meta property="og:description" content="Mark the watermark area, pick heal, blur or crop — server-side ffmpeg does the rest. Free, no sign-up." />
     <meta property="og:url" content="https://watermark.aixuno.com/ko/remove.html" />
     <meta property="og:image" content="https://watermark.aixuno.com/og-image.png" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -81,7 +81,7 @@
             <span class="parse-entry__badge" data-i18n="p_entry_badge">New</span>
             <span class="parse-entry__body">
               <strong data-i18n="p_entry_title">Have a share link instead?</strong>
-              <span data-i18n="p_entry_desc">Paste a Douyin / Kuaishou / Xiaohongshu / Bilibili link and download the original video 鈥?no upload needed.</span>
+              <span data-i18n="p_entry_desc">Paste a Douyin / Kuaishou / Xiaohongshu / Bilibili link and download the original video — no upload needed.</span>
             </span>
             <span class="parse-entry__link" data-i18n="p_entry_link">Open link parser 鈫?/span>
           </a>
@@ -105,7 +105,7 @@
               <video id="wm-video" playsinline muted preload="metadata"></video>
               <canvas id="box-overlay" class="box-overlay"></canvas>
             </div>
-            <p class="footnote footnote--center" data-i18n="w_stage_hint">Drag on the video to mark a watermark area 鈥?add as many boxes as you need.</p>
+            <p class="footnote footnote--center" data-i18n="w_stage_hint">Drag on the video to mark a watermark area — add as many boxes as you need.</p>
 
             <div class="panel panel--tight">
               <h3 data-i18n="w_boxes_title">Selected areas</h3>
@@ -118,17 +118,17 @@
                 <label class="method-card selected">
                   <input type="radio" name="method" value="blur" checked />
                   <h4 data-i18n="w_m_blur_t">Blur (recommended)</h4>
-                  <p data-i18n="w_m_blur_d">Strongly blurs the marked area 鈥?safest for busy or moving watermarks.</p>
+                  <p data-i18n="w_m_blur_d">Strongly blurs the marked area — safest for busy or moving watermarks.</p>
                 </label>
                 <label class="method-card">
                   <input type="radio" name="method" value="delogo" />
                   <h4 data-i18n="w_m_delogo_t">Heal (experimental)</h4>
-                  <p data-i18n="w_m_delogo_d">Interpolates surrounding pixels over the logo 鈥?best for static, semi-transparent marks.</p>
+                  <p data-i18n="w_m_delogo_d">Interpolates surrounding pixels over the logo — best for static, semi-transparent marks.</p>
                 </label>
                 <label class="method-card">
                   <input type="radio" name="method" value="crop" />
                   <h4 data-i18n="w_m_crop_t">Crop out</h4>
-                  <p data-i18n="w_m_crop_d">Cuts off the marked edges 鈥?loses some picture, leaves zero traces.</p>
+                  <p data-i18n="w_m_crop_d">Cuts off the marked edges — loses some picture, leaves zero traces.</p>
                 </label>
               </div>
             </div>
@@ -145,11 +145,11 @@
 
             <div id="wm-progress" class="progress-wrap" hidden>
               <div class="progress"><div class="progress-fill" id="progress-fill"></div></div>
-              <p class="progress-text" id="progress-text">Queued鈥?/p>
+              <p class="progress-text" id="progress-text">Queued—/p>
             </div>
 
             <div id="wm-result" class="panel" hidden>
-              <h3 data-i18n="w_result_title">Done 鈥?preview & download</h3>
+              <h3 data-i18n="w_result_title">Done — preview & download</h3>
               <div class="result-media"><video id="result-video" controls playsinline></video></div>
               <div class="actions-row">
                 <a id="btn-result-download" class="button button--primary" download data-i18n="w_result_download">Download video</a>
@@ -265,7 +265,7 @@
             <a class="ecosystem-card" style="--eco-grad:linear-gradient(135deg,#3b82f6,#1d4ed8)" href="https://scan.aixuno.com/"><span class="eco-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 4h16v4H4zm0 6h16v2H4zm0 4h16v2H4zm0 4h10v2H4z"/></svg></span><strong>Document Scan</strong><span>Phone photos into crisp scanned PDFs with local OCR.</span><em>鈫?/em></a>
             <a class="ecosystem-card" style="--eco-grad:linear-gradient(135deg,#ec4899,#f43f5e)" href="https://aixuno.com/"><span class="eco-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm0 2c-4 0-7 2-7 5v3h14v-3c0-3-3-5-7-5Z"/></svg></span><strong>ID Photo Maker</strong><span>Standard ID photos with background and size presets.</span><em>鈫?/em></a>
             <a class="ecosystem-card" style="--eco-grad:linear-gradient(135deg,#6366f1,#4338ca)" href="https://restore.aixuno.com/"><span class="eco-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 4.5A5.5 5.5 0 0 0 6.5 10c0 1.2.4 2.3 1 3.2l-2 3.3h3.1l1.5 2.5 2.6-4.4A5.5 5.5 0 1 0 12 4.5Zm0 3a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"/></svg></span><strong>Photo Restore</strong><span>Restore old photos free, locally or with AI.</span><em>鈫?/em></a>
-            <a class="ecosystem-card is-current" style="--eco-grad:linear-gradient(135deg,#06b6d4,#2563eb)" href="https://watermark.aixuno.com/"><span class="eco-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm2.5 3.5a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5ZM10 8.5v2h9v-2h-9Zm-4 5v2h5v-2H6Zm7 0v2h6v-2h-6Z"/></svg></span><strong>Watermark Remover</strong><span>You are here 鈥?clean videos you own.</span><em>鈫?/em></a>
+            <a class="ecosystem-card is-current" style="--eco-grad:linear-gradient(135deg,#06b6d4,#2563eb)" href="https://watermark.aixuno.com/"><span class="eco-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm2.5 3.5a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5ZM10 8.5v2h9v-2h-9Zm-4 5v2h5v-2H6Zm7 0v2h6v-2h-6Z"/></svg></span><strong>Watermark Remover</strong><span>You are here — clean videos you own.</span><em>鈫?/em></a>
 <a class="ecosystem-card" style="--eco-grad:linear-gradient(135deg,#14b8a6,#0f766e)" href="https://devtools.aixuno.com/"><span class="eco-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 4h7v7H4V4Zm9 0h7v7h-7V4ZM4 13h7v7H4v-7Zm9 0h7v7h-7v-7Z"/></svg></span><strong>Dev Utilities</strong><span>40+ browser tools — MD5, hashes, JSON, QR codes and more.</span><em>→</em></a>
           </div>
         </div>
@@ -287,7 +287,7 @@
       </div>
     </footer>
 
-    <div id="busy" class="busy" hidden><div class="spinner" role="progressbar" aria-label="Processing"></div><p id="busy-text">Processing鈥?/p></div>
+    <div id="busy" class="busy" hidden><div class="spinner" role="progressbar" aria-label="Processing"></div><p id="busy-text">Processing—/p></div>
     <div id="toast" class="toast" role="status" hidden></div>
     <script type="module" src="/src/remove.js"></script>
   </body>
