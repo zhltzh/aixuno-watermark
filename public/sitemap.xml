@@ -2,314 +2,860 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://watermark.aixuno.com/</loc>
-    <lastmod>2026-12-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/"/>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/zh/</loc>
-    <lastmod>2026-12-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/"/>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/ko/</loc>
-    <lastmod>2026-12-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/"/>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/ja/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/fr/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/de/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/remove.html</loc>
-    <lastmod>2026-12-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/remove.html"/>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/remove.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/remove.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/remove.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/zh/remove.html</loc>
     <lastmod>2026-12-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/remove.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/remove.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/remove.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/remove.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/ko/remove.html</loc>
-    <lastmod>2026-12-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/remove.html"/>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/remove.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/remove.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/ja/remove.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/remove.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/fr/remove.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/remove.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/de/remove.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/remove.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/remove.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/remove.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/about.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/about.html"/>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/about.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/about.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/about.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/about.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/zh/about.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/about.html"/>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/about.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/about.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/about.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/about.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/ko/about.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/about.html"/>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/about.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/about.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/about.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/ja/about.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/about.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/about.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/fr/about.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/about.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/about.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/de/about.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/about.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/about.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/about.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/contact.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/contact.html"/>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/contact.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/contact.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/contact.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/zh/contact.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/contact.html"/>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/contact.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/contact.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/contact.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/ko/contact.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/contact.html"/>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/contact.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/contact.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/ja/contact.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/contact.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/fr/contact.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/contact.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/de/contact.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/contact.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/contact.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/changelog.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/changelog.html"/>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/changelog.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/changelog.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/changelog.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/zh/changelog.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/changelog.html"/>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/changelog.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/changelog.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/changelog.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/ko/changelog.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/changelog.html"/>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/changelog.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/changelog.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/ja/changelog.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/changelog.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/fr/changelog.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/changelog.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/de/changelog.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/changelog.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/changelog.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/privacy.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/privacy.html"/>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/privacy.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/zh/privacy.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/privacy.html"/>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/privacy.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/ko/privacy.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/privacy.html"/>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/ja/privacy.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/fr/privacy.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/de/privacy.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/privacy.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/terms.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/terms.html"/>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/terms.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/terms.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/terms.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/zh/terms.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/terms.html"/>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/terms.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/terms.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/terms.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/ko/terms.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/terms.html"/>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/terms.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/terms.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/ja/terms.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/terms.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/fr/terms.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/terms.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/de/terms.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/terms.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/terms.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/disclaimer.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/disclaimer.html"/>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/disclaimer.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/zh/disclaimer.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/disclaimer.html"/>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/disclaimer.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/ko/disclaimer.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/disclaimer.html"/>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/disclaimer.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/ja/disclaimer.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/disclaimer.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/fr/disclaimer.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/disclaimer.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/de/disclaimer.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/disclaimer.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/guides/choose-watermark-removal-method.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/choose-watermark-removal-method.html"/>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/choose-watermark-removal-method.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/choose-watermark-removal-method.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/choose-watermark-removal-method.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/zh/guides/choose-watermark-removal-method.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/choose-watermark-removal-method.html"/>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/choose-watermark-removal-method.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/choose-watermark-removal-method.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/choose-watermark-removal-method.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/ko/guides/choose-watermark-removal-method.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/choose-watermark-removal-method.html"/>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/choose-watermark-removal-method.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/choose-watermark-removal-method.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/ja/guides/choose-watermark-removal-method.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/choose-watermark-removal-method.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/fr/guides/choose-watermark-removal-method.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/choose-watermark-removal-method.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/de/guides/choose-watermark-removal-method.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/choose-watermark-removal-method.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/choose-watermark-removal-method.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/choose-watermark-removal-method.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/guides/watermark-box-selection-tips.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/watermark-box-selection-tips.html"/>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/watermark-box-selection-tips.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/watermark-box-selection-tips.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/watermark-box-selection-tips.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/zh/guides/watermark-box-selection-tips.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/watermark-box-selection-tips.html"/>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/watermark-box-selection-tips.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/watermark-box-selection-tips.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/watermark-box-selection-tips.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/ko/guides/watermark-box-selection-tips.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/watermark-box-selection-tips.html"/>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/watermark-box-selection-tips.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/watermark-box-selection-tips.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/ja/guides/watermark-box-selection-tips.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/watermark-box-selection-tips.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/fr/guides/watermark-box-selection-tips.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/watermark-box-selection-tips.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/de/guides/watermark-box-selection-tips.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/watermark-box-selection-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/watermark-box-selection-tips.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/watermark-box-selection-tips.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/guides/static-vs-moving-watermarks.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/static-vs-moving-watermarks.html"/>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/static-vs-moving-watermarks.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/static-vs-moving-watermarks.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/static-vs-moving-watermarks.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/zh/guides/static-vs-moving-watermarks.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/static-vs-moving-watermarks.html"/>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/static-vs-moving-watermarks.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/static-vs-moving-watermarks.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/static-vs-moving-watermarks.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/ko/guides/static-vs-moving-watermarks.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/static-vs-moving-watermarks.html"/>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/static-vs-moving-watermarks.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/static-vs-moving-watermarks.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/ja/guides/static-vs-moving-watermarks.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/static-vs-moving-watermarks.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/fr/guides/static-vs-moving-watermarks.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/static-vs-moving-watermarks.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/de/guides/static-vs-moving-watermarks.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/static-vs-moving-watermarks.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/static-vs-moving-watermarks.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/static-vs-moving-watermarks.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/guides/video-watermark-copyright.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/video-watermark-copyright.html"/>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/video-watermark-copyright.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/video-watermark-copyright.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/video-watermark-copyright.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/zh/guides/video-watermark-copyright.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/video-watermark-copyright.html"/>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/video-watermark-copyright.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/video-watermark-copyright.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/video-watermark-copyright.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/ko/guides/video-watermark-copyright.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/video-watermark-copyright.html"/>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/video-watermark-copyright.html"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/video-watermark-copyright.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/ja/guides/video-watermark-copyright.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/video-watermark-copyright.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/fr/guides/video-watermark-copyright.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/video-watermark-copyright.html"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/de/guides/video-watermark-copyright.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/video-watermark-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/video-watermark-copyright.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/video-watermark-copyright.html"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/guides/</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/"/>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/zh/guides/</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/"/>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/"/>
   </url>
   <url>
     <loc>https://watermark.aixuno.com/ko/guides/</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/"/>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/ja/guides/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/fr/guides/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://watermark.aixuno.com/de/guides/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/"/>
   </url>
 </urlset>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>よりきれいに消すための範囲指定のコツ | Aixuno Watermark</title>
+    <meta name="description" content="ぴったり囲む、複数範囲の処理、避けるべきよくある指定ミス。" />
+    <meta name="theme-color" content="#2563eb" />
+    <link rel="canonical" href="https://watermark.aixuno.com/ja/guides/watermark-box-selection-tips.html" />
+    <link rel="alternate" hreflang="en" href="https://watermark.aixuno.com/guides/watermark-box-selection-tips.html" /><link rel="alternate" hreflang="zh-CN" href="https://watermark.aixuno.com/zh/guides/watermark-box-selection-tips.html" /><link rel="alternate" hreflang="ko-KR" href="https://watermark.aixuno.com/ko/guides/watermark-box-selection-tips.html" /><link rel="alternate" hreflang="ja" href="https://watermark.aixuno.com/ja/guides/watermark-box-selection-tips.html" /><link rel="alternate" hreflang="fr" href="https://watermark.aixuno.com/fr/guides/watermark-box-selection-tips.html" /><link rel="alternate" hreflang="de" href="https://watermark.aixuno.com/de/guides/watermark-box-selection-tips.html" />
+    <link rel="alternate" hreflang="x-default" href="https://watermark.aixuno.com/guides/watermark-box-selection-tips.html" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Aixuno Watermark" />
+    <meta property="og:title" content="よりきれいに消すための範囲指定のコツ" />
+    <meta property="og:description" content="ぴったり囲む、複数範囲の処理、避けるべきよくある指定ミス。" />
+    <meta property="og:url" content="https://watermark.aixuno.com/ja/guides/watermark-box-selection-tips.html" />
+    <meta property="og:image" content="https://watermark.aixuno.com/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="よりきれいに消すための範囲指定のコツ" />
+    <meta name="twitter:description" content="ぴったり囲む、複数範囲の処理、避けるべきよくある指定ミス。" />
+    <meta name="twitter:image" content="https://watermark.aixuno.com/og-image.png" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%232563eb'/%3E%3Cpath fill='%23fff' d='M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm2.5 3.5a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5ZM10 8.5v2h9v-2h-9Zm-4 5v2h5v-2H6Zm7 0v2h6v-2h-6Z'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/src/site.css" />
+    <link rel="preconnect" href="https://hm.baidu.com">
+    <link rel="dns-prefetch" href="https://hm.baidu.com">
+  <script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?ef887868142b18a0c32bd9e20da7d91f";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"よりきれいに消すための範囲指定のコツ","description":"ぴったり囲む、複数範囲の処理、避けるべきよくある指定ミス。","url":"https://watermark.aixuno.com/ja/guides/watermark-box-selection-tips.html","image":"https://watermark.aixuno.com/og-image.png","inLanguage":"ja","author":{"@type":"Organization","name":"Aixuno","url":"https://md.aixuno.com/"},"publisher":{"@type":"Organization","name":"Aixuno Watermark","url":"https://watermark.aixuno.com/"},"datePublished":"2026-11-01","dateModified":"2026-11-22","mainEntityOfPage":"https://watermark.aixuno.com/ja/guides/watermark-box-selection-tips.html","isAccessibleForFree":true},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://watermark.aixuno.com//ja/"},{"@type":"ListItem","position":2,"name":"ガイド","item":"https://watermark.aixuno.com//ja/guides/"},{"@type":"ListItem","position":3,"name":"よりきれいに消すための範囲指定のコツ","item":"https://watermark.aixuno.com/ja/guides/watermark-box-selection-tips.html"}]}]}</script>
+</head>
+  <body>
+    <div id="network" class="network"></div>
+    <header class="site-header">
+      <div class="site-header__inner container">
+        <a class="brand" href="../index.html"><span class="brand__mark">A</span>Aixuno <span class="brand__site">ウォーターマーク削除</span></a>
+        <nav class="mini-nav">
+          <a href="../index.html#workspace">削除ツール</a>
+          <a href="./index.html">ガイド</a>
+        </nav>
+        <div class="lang-switch" id="lang-switch" role="group" aria-label="Language"></div>
+      </div>
+    </header>
+    <main id="main-content">
+      <section class="section">
+        <div class="container prose">
+          <h1>よりきれいに消すための範囲指定のコツ</h1>
+          <p>描いたボックスが、どのピクセルを処理するかを決めます。少し気を配るだけで、どの方法の結果も良くなります。</p><h2>隅全体ではなく、ウォーターマークに合わせる</h2><p>ボックスが小さいほど元のディテールが多く残ります。修復とクロップでは特に重要です。マークをちょうど囲むように、小さな余白だけ残して描いてください。</p><h2>大きな1個より小さな複数個</h2><p>マークが2～3個ある場合は別々に指定しましょう。各ボックスは独立したフィルターチェーンで処理され、マーク間の広い空白を処理するよりきれいです。</p><h2>送信前にフレームを確認</h2><p>動画の冒頭付近のフレームを使用します。ウォーターマークが後で現れる場合は、ウォーターマークが見えるフレームに移動して、ボックスが完全に覆っているか確認してください。</p><h2>よくあるミス</h2><p>ボックスが大きすぎる（修復がにじむ）、マークの端を覆いきれない（はっきり残る）、著作権確認のチェックボックスを忘れる。</p>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <span>© 2026 Aixuno</span>
+        <span class="footer-links">
+          <a href="../about.html">概要</a>
+          <a href="../contact.html">お問い合わせ</a>
+          <a href="../privacy.html">プライバシー</a>
+          <a href="../terms.html">利用規約</a>
+          <a href="../disclaimer.html">免責事項</a>
+          <a href="../changelog.html">更新履歴</a>
+        </span>
+      </div>
+    </footer>
+    <script type="module">
+      import { initPage } from '/src/main.js';
+      initPage('watermark');
+    </script>
+  </body>
+</html>

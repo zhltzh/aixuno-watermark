@@ -6,6 +6,9 @@ Free online video watermark removal for videos you own. Heal (delogo), blur and 
 - Home: https://watermark.aixuno.com/
 - Chinese home: https://watermark.aixuno.com/zh/
 - Korean home: https://watermark.aixuno.com/ko/
+- Japanese home: https://watermark.aixuno.com/ja/
+- French home: https://watermark.aixuno.com/fr/
+- German home: https://watermark.aixuno.com/de/
 - Guides: https://watermark.aixuno.com/guides/
 - Privacy: https://watermark.aixuno.com/privacy.html
 - Terms: https://watermark.aixuno.com/terms.html
