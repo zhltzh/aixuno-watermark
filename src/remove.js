@@ -1,6 +1,7 @@
 import { t } from './i18n.js';
 import { initPage, showToast } from './main.js';
 import { apiAvailable, uploadFile, createJob, pollJob, jobFileUrl } from './api.js';
+import { runLocalFFmpeg, buildLocalArgs } from './ffmpeg-client.js';
 
 initPage('watermark');
 
@@ -13,6 +14,7 @@ const els = {
   overlay: document.getElementById('box-overlay'),
   boxesList: document.getElementById('boxes-list'),
   methodCards: document.getElementById('method-cards'),
+  locCards: document.getElementById('loc-cards'),
   agree: document.getElementById('wm-agree'),
   btnSubmit: document.getElementById('btn-submit'),
   btnReset: document.getElementById('btn-reset'),
@@ -27,8 +29,11 @@ const els = {
 
 const MAX_SIZE = 200 * 1024 * 1024;
 const MAX_DURATION = 300;
+const LOCAL_MAX_SIZE = 64 * 1024 * 1024;
+const LOCAL_MAX_DURATION = 120;
 let videoFile = null;
 let videoUrl = null;
+let localResultUrl = null;
 let regions = [];
 let drawing = null;
 
@@ -205,6 +210,19 @@ if (els.dropzone) {
     }
   });
 
+  if (els.locCards) {
+    els.locCards.addEventListener('change', () => {
+      for (const card of els.locCards.querySelectorAll('.method-card')) {
+        card.classList.toggle('selected', card.querySelector('input').checked);
+      }
+    });
+  }
+
+  function getLoc() {
+    const checked = els.locCards ? els.locCards.querySelector('input[name="procloc"]:checked') : null;
+    return checked ? checked.value : 'local';
+  }
+
   function getMethod() {
     const checked = els.methodCards.querySelector('input[name="method"]:checked');
     return checked ? checked.value : 'blur';
@@ -225,6 +243,10 @@ if (els.dropzone) {
     els.progressFill.style.width = '0%';
     els.progressText.textContent = t('w_progress_queued');
     try {
+      if (getLoc() === 'local') {
+        await processLocally();
+        return;
+      }
       if (!(await apiAvailable())) {
         els.progressWrap.hidden = true;
         showToast(t('w_toast_service'));
@@ -271,12 +293,57 @@ if (els.dropzone) {
     }
   });
 
+  async function processLocally() {
+    if (getMethod() === 'crop') {
+      els.progressWrap.hidden = true;
+      showToast(t('w_toast_local_crop'));
+      return;
+    }
+    if (videoFile.size > LOCAL_MAX_SIZE) {
+      els.progressWrap.hidden = true;
+      showToast(t('w_toast_local_size'));
+      return;
+    }
+    const dur = els.video.duration || 0;
+    if (dur > LOCAL_MAX_DURATION) {
+      els.progressWrap.hidden = true;
+      showToast(t('w_toast_local_dur'));
+      return;
+    }
+    els.progressFill.style.width = '0%';
+    els.progressText.textContent = t('w_ff_loading');
+    const vw = els.video.videoWidth;
+    const vh = els.video.videoHeight;
+    const args = buildLocalArgs(getMethod(), regions, vw, vh, 'input.mp4', 'output.mp4');
+    const buf = await videoFile.arrayBuffer();
+    const data = await runLocalFFmpeg([{ name: 'input.mp4', data: buf }], args, {
+      onProgress: (ratio) => {
+        const p = Math.round(ratio * 100);
+        els.progressFill.style.width = p + '%';
+        els.progressText.textContent = t('w_progress_processing', { n: p });
+      },
+    });
+    const blob = new Blob([data], { type: 'video/mp4' });
+    const url = URL.createObjectURL(blob);
+    if (localResultUrl) URL.revokeObjectURL(localResultUrl);
+    localResultUrl = url;
+    els.progressWrap.hidden = true;
+    els.resultVideo.src = url;
+    els.btnResultDownload.href = url;
+    els.btnResultDownload.download =
+      (videoFile.name || 'video').replace(/\.[^.]+$/, '') + '-clean.mp4';
+    els.resultPanel.hidden = false;
+    els.resultPanel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
   function resetEditor() {
     videoFile = null;
     regions = [];
     drawing = null;
     if (videoUrl) URL.revokeObjectURL(videoUrl);
     videoUrl = null;
+    if (localResultUrl) URL.revokeObjectURL(localResultUrl);
+    localResultUrl = null;
     els.video.removeAttribute('src');
     els.video.load();
     els.overlay.getContext('2d').clearRect(0, 0, els.overlay.width, els.overlay.height);

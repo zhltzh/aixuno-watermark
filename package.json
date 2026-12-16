@@ -5,11 +5,16 @@
   "description": "Aixuno Watermark - remove watermarks from videos you own (server-side ffmpeg)",
   "type": "module",
   "scripts": {
-    "dev": "node scripts/build-pages.mjs && vite",
-    "build": "node scripts/build-pages.mjs && vite build && node scripts/gen-llms-full.mjs && node scripts/gen-llms-lang.mjs && node scripts/seo-lint.mjs dist",
-    "preview": "vite preview"
+    "dev": "node scripts/setup-ffmpeg.mjs && node scripts/build-pages.mjs && vite",
+    "build": "node scripts/setup-ffmpeg.mjs && node scripts/build-pages.mjs && vite build && node scripts/gen-llms-full.mjs && node scripts/gen-llms-lang.mjs && node scripts/seo-lint.mjs dist",
+    "preview": "vite preview",
+    "setup:ffmpeg": "node scripts/setup-ffmpeg.mjs"
   },
   "devDependencies": {
     "vite": "^5.4.11"
+  },
+  "dependencies": {
+    "@ffmpeg/core": "^0.12.10",
+    "@ffmpeg/ffmpeg": "^0.12.15"
   }
 }

@@ -117,6 +117,22 @@
             </div>
 
             <div class="panel">
+              <h3 data-i18n="w_loc_title">Where to process</h3>
+              <div class="method-cards" id="loc-cards">
+                <label class="method-card selected">
+                  <input type="radio" name="procloc" value="local" checked />
+                  <h4 data-i18n="w_loc_local_t">In this browser (recommended)</h4>
+                  <p data-i18n="w_loc_local_d">100% local via WebAssembly — the video never leaves your device. The ~32MB engine loads once, then it is cached.</p>
+                </label>
+                <label class="method-card">
+                  <input type="radio" name="procloc" value="cloud" />
+                  <h4 data-i18n="w_loc_cloud_t">Cloud server</h4>
+                  <p data-i18n="w_loc_cloud_d">Uploads the file to our server for ffmpeg processing. Better for very long or large videos.</p>
+                </label>
+              </div>
+            </div>
+
+            <div class="panel">
               <h3 data-i18n="w_method_title">Processing method</h3>
               <div class="method-cards" id="method-cards">
                 <label class="method-card selected">

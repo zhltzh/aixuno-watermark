@@ -473,6 +473,11 @@ MP4 路 MOV 路 up to 200MB and 5 minutes
 Cloud processing 路 files auto-deleted in 24h
 Drag on the video to mark a watermark area — add as many boxes as you need.
 Selected areas
+Where to process
+In this browser (recommended)
+100% local via WebAssembly — the video never leaves your device. The ~32MB engine loads once, then it is cached.
+Cloud server
+Uploads the file to our server for ffmpeg processing. Better for very long or large videos.
 Processing method
 Blur (recommended)
 Strongly blurs the marked area — safest for busy or moving watermarks.
@@ -864,6 +869,11 @@ MP4 路 MOV 路 up to 200MB and 5 minutes
 Cloud processing 路 files auto-deleted in 24h
 Drag on the video to mark a watermark area — add as many boxes as you need.
 Selected areas
+Where to process
+In this browser (recommended)
+100% local via WebAssembly — the video never leaves your device. The ~32MB engine loads once, then it is cached.
+Cloud server
+Uploads the file to our server for ffmpeg processing. Better for very long or large videos.
 Processing method
 Blur (recommended)
 Strongly blurs the marked area — safest for busy or moving watermarks.
@@ -1408,6 +1418,11 @@ MP4 路 MOV 路 up to 200MB and 5 minutes
 Cloud processing 路 files auto-deleted in 24h
 Drag on the video to mark a watermark area — add as many boxes as you need.
 Selected areas
+Where to process
+In this browser (recommended)
+100% local via WebAssembly — the video never leaves your device. The ~32MB engine loads once, then it is cached.
+Cloud server
+Uploads the file to our server for ffmpeg processing. Better for very long or large videos.
 Processing method
 Blur (recommended)
 Strongly blurs the marked area — safest for busy or moving watermarks.
@@ -1784,6 +1799,11 @@ MP4 路 MOV 路 up to 200MB and 5 minutes
 Cloud processing 路 files auto-deleted in 24h
 Drag on the video to mark a watermark area — add as many boxes as you need.
 Selected areas
+Where to process
+In this browser (recommended)
+100% local via WebAssembly — the video never leaves your device. The ~32MB engine loads once, then it is cached.
+Cloud server
+Uploads the file to our server for ffmpeg processing. Better for very long or large videos.
 Processing method
 Blur (recommended)
 Strongly blurs the marked area — safest for busy or moving watermarks.
@@ -1959,6 +1979,11 @@ MP4 路 MOV 路 up to 200MB and 5 minutes
 Cloud processing 路 files auto-deleted in 24h
 Drag on the video to mark a watermark area — add as many boxes as you need.
 Selected areas
+Where to process
+In this browser (recommended)
+100% local via WebAssembly — the video never leaves your device. The ~32MB engine loads once, then it is cached.
+Cloud server
+Uploads the file to our server for ffmpeg processing. Better for very long or large videos.
 Processing method
 Blur (recommended)
 Strongly blurs the marked area — safest for busy or moving watermarks.
@@ -2345,6 +2370,11 @@ MP4 · MOV · 最大 200MB、5 分钟以内
 云端处理 · 文件 24 小时后自动删除
 在视频画面上拖拽框选水印区域，可添加多个选区。
 已选区域
+处理位置
+在本浏览器处理（推荐）
+100% 本地 WebAssembly 处理——视频永不离开你的设备。首次加载约 32MB 引擎，之后会缓存。
+云端服务器
+上传文件到我们的服务器用 ffmpeg 处理。适合更长或更大的视频。
 处理方式
 模糊（推荐）
 强力模糊所选区域——适合复杂或动态水印。
@@ -2722,6 +2752,11 @@ MP4 · MOV · 最大 200MB、5 分钟以内
 云端处理 · 文件 24 小时后自动删除
 在视频画面上拖拽框选水印区域，可添加多个选区。
 已选区域
+处理位置
+在本浏览器处理（推荐）
+100% 本地 WebAssembly 处理——视频永不离开你的设备。首次加载约 32MB 引擎，之后会缓存。
+云端服务器
+上传文件到我们的服务器用 ffmpeg 处理。适合更长或更大的视频。
 处理方式
 模糊（推荐）
 强力模糊所选区域——适合复杂或动态水印。
@@ -3089,6 +3124,11 @@ MP4 路 MOV 路 up to 200MB and 5 minutes
 Cloud processing 路 files auto-deleted in 24h
 Drag on the video to mark a watermark area — add as many boxes as you need.
 Selected areas
+Where to process
+In this browser (recommended)
+100% local via WebAssembly — the video never leaves your device. The ~32MB engine loads once, then it is cached.
+Cloud server
+Uploads the file to our server for ffmpeg processing. Better for very long or large videos.
 Processing method
 Blur (recommended)
 Strongly blurs the marked area — safest for busy or moving watermarks.
@@ -3465,6 +3505,11 @@ MP4 路 MOV 路 up to 200MB and 5 minutes
 Cloud processing 路 files auto-deleted in 24h
 Drag on the video to mark a watermark area — add as many boxes as you need.
 Selected areas
+Where to process
+In this browser (recommended)
+100% local via WebAssembly — the video never leaves your device. The ~32MB engine loads once, then it is cached.
+Cloud server
+Uploads the file to our server for ffmpeg processing. Better for very long or large videos.
 Processing method
 Blur (recommended)
 Strongly blurs the marked area — safest for busy or moving watermarks.
@@ -3841,6 +3886,11 @@ MP4 路 MOV 路 up to 200MB and 5 minutes
 Cloud processing 路 files auto-deleted in 24h
 Drag on the video to mark a watermark area — add as many boxes as you need.
 Selected areas
+Where to process
+In this browser (recommended)
+100% local via WebAssembly — the video never leaves your device. The ~32MB engine loads once, then it is cached.
+Cloud server
+Uploads the file to our server for ffmpeg processing. Better for very long or large videos.
 Processing method
 Blur (recommended)
 Strongly blurs the marked area — safest for busy or moving watermarks.
@@ -4217,6 +4267,11 @@ MP4 路 MOV 路 up to 200MB and 5 minutes
 Cloud processing 路 files auto-deleted in 24h
 Drag on the video to mark a watermark area — add as many boxes as you need.
 Selected areas
+Where to process
+In this browser (recommended)
+100% local via WebAssembly — the video never leaves your device. The ~32MB engine loads once, then it is cached.
+Cloud server
+Uploads the file to our server for ffmpeg processing. Better for very long or large videos.
 Processing method
 Blur (recommended)
 Strongly blurs the marked area — safest for busy or moving watermarks.

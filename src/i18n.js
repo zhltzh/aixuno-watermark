@@ -21,6 +21,26 @@ const STRINGS = {
     w_dz_main_strong: 'Drop your video here',
     w_dz_main_rest: 'or click to browse',
     w_dz_hint: 'MP4 · MOV · up to 200MB and 5 minutes',
+    w_loc_title: 'Where to process',
+
+    w_loc_local_t: 'In this browser (recommended)',
+
+    w_loc_local_d: '100% local via WebAssembly — the video never leaves your device. The ~32MB engine loads once, then it\'s cached.',
+
+    w_loc_cloud_t: 'Cloud server',
+
+    w_loc_cloud_d: 'Uploads the file to our server for ffmpeg processing. Better for very long or large videos.',
+
+    w_ff_loading: 'Loading the local engine (~32MB, once)…',
+
+    w_toast_local_crop: 'Crop-out runs on the cloud server — switch the processing location to Cloud, or pick Blur/Heal for local processing.',
+
+    w_toast_local_size: 'This file is over the 64MB local-processing limit — switch to Cloud processing.',
+
+    w_toast_local_dur: 'Videos over 2 minutes need the cloud server — switch the processing location to Cloud.',
+
+    w_toast_local_failed: 'Local processing failed (the engine may have run out of memory) — try Cloud processing.',
+
     w_stage_hint: 'Drag on the video to mark a watermark area — add as many boxes as you need.',
     w_boxes_title: 'Selected areas',
     w_box_item: 'Area {n}',
@@ -202,6 +222,26 @@ const STRINGS = {
     w_dz_main_strong: '拖拽视频到此处',
     w_dz_main_rest: '或点击选择文件',
     w_dz_hint: 'MP4 · MOV · 最大 200MB、5 分钟以内',
+    w_loc_title: '处理位置',
+
+    w_loc_local_t: '在本浏览器处理（推荐）',
+
+    w_loc_local_d: '100% 本地 WebAssembly 处理——视频永不离开你的设备。首次加载约 32MB 引擎，之后会缓存。',
+
+    w_loc_cloud_t: '云端服务器',
+
+    w_loc_cloud_d: '上传文件到我们的服务器用 ffmpeg 处理。适合更长或更大的视频。',
+
+    w_ff_loading: '正在加载本地处理引擎（约 32MB，仅首次）…',
+
+    w_toast_local_crop: '裁剪移除需在云端执行——请把处理位置切换为云端，或选择模糊/修复在本地处理。',
+
+    w_toast_local_size: '文件超过本地处理的 64MB 上限——请切换到云端处理。',
+
+    w_toast_local_dur: '超过 2 分钟的视频需要云端服务器——请切换到云端。',
+
+    w_toast_local_failed: '本地处理失败（引擎可能内存不足）——请尝试云端处理。',
+
     w_stage_hint: '在视频画面上拖拽框选水印区域，可添加多个选区。',
     w_boxes_title: '已选区域',
     w_box_item: '区域 {n}',
@@ -383,6 +423,26 @@ const STRINGS = {
     w_dz_main_strong: '영상을 여기에 끌어다 놓으세요',
     w_dz_main_rest: '또는 클릭해서 선택',
     w_dz_hint: 'MP4 · MOV · 최대 200MB, 5분 이내',
+    w_loc_title: '처리 위치',
+
+    w_loc_local_t: '이 브라우저에서 처리(권장)',
+
+    w_loc_local_d: 'WebAssembly로 100% 로컬 처리 — 영상이 기기를 떠나지 않습니다. 약 32MB 엔진은 첫 실행에 한 번만 로드됩니다.',
+
+    w_loc_cloud_t: '클라우드 서버',
+
+    w_loc_cloud_d: '파일을 서버에 업로드해 ffmpeg로 처리합니다. 길거나 큰 영상에 적합합니다.',
+
+    w_ff_loading: '로컬 엔진 로딩 중(약 32MB, 최초 1회)…',
+
+    w_toast_local_crop: '잘라내기는 클라우드에서 처리됩니다 — 처리 위치를 클라우드로 바꾸거나 로컬 처리를 위해 블러/복원을 선택하세요.',
+
+    w_toast_local_size: '파일이 로컬 처리 한도 64MB를 초과합니다 — 클라우드 처리로 전환하세요.',
+
+    w_toast_local_dur: '2분 이상 영상은 클라우드 서버가 필요합니다 — 처리 위치를 클라우드로 바꾸세요.',
+
+    w_toast_local_failed: '로컬 처리 실패(메모리 부족일 수 있음) — 클라우드 처리를 시도하세요.',
+
     w_stage_hint: '영상 화면을 드래그해 워터마크 영역을 표시하세요 — 필요한 만큼 여러 개 추가할 수 있습니다.',
     w_boxes_title: '선택한 영역',
     w_box_item: '영역 {n}',
@@ -564,6 +624,26 @@ const STRINGS = {
     w_dz_main_strong: '動画をここにドロップ',
     w_dz_main_rest: 'またはクリックして選択',
     w_dz_hint: 'MP4 · MOV · 最大 200MB・5分以内',
+    w_loc_title: '処理場所',
+
+    w_loc_local_t: 'このブラウザで処理（推奨）',
+
+    w_loc_local_d: 'WebAssembly による100%ローカル処理 — 動画は端末の外に出ません。約32MBのエンジンは初回のみロードされ、以降はキャッシュされます。',
+
+    w_loc_cloud_t: 'クラウドサーバー',
+
+    w_loc_cloud_d: 'ファイルを当社サーバーにアップロードし ffmpeg で処理します。長い・大きな動画に適しています。',
+
+    w_ff_loading: 'ローカルエンジンを読み込み中（約32MB、初回のみ）…',
+
+    w_toast_local_crop: '切り取りはクラウドで実行されます — 処理場所をクラウドに切り替えるか、ローカル処理用に ぼかし/修復 を選択してください。',
+
+    w_toast_local_size: 'ファイルがローカル処理の上限 64MB を超えています — クラウド処理に切り替えてください。',
+
+    w_toast_local_dur: '2分超の動画にはクラウドサーバーが必要です — 処理場所をクラウドに切り替えてください。',
+
+    w_toast_local_failed: 'ローカル処理に失敗しました（メモリ不足の可能性）— クラウド処理をお試しください。',
+
     w_stage_hint: '動画画面をドラッグしてウォーターマークの範囲を指定——必要なだけいくつでも追加できます。',
     w_boxes_title: '選択した範囲',
     w_box_item: '範囲 {n}',
@@ -745,6 +825,26 @@ const STRINGS = {
     w_dz_main_strong: 'Déposez votre vidéo ici',
     w_dz_main_rest: 'ou cliquez pour parcourir',
     w_dz_hint: 'MP4 · MOV · jusqu’à 200 Mo et 5 minutes',
+    w_loc_title: 'Lieu de traitement',
+
+    w_loc_local_t: 'Dans ce navigateur (recommandé)',
+
+    w_loc_local_d: '100% local via WebAssembly — la vidéo ne quitte jamais votre appareil. Le moteur (~32 Mo) se charge une seule fois puis reste en cache.',
+
+    w_loc_cloud_t: 'Serveur cloud',
+
+    w_loc_cloud_d: 'Envoie le fichier vers notre serveur pour un traitement ffmpeg. Idéal pour les vidéos très longues ou volumineuses.',
+
+    w_ff_loading: 'Chargement du moteur local (~32 Mo, une seule fois)…',
+
+    w_toast_local_crop: 'Le recadrage s\'exécute sur le serveur cloud — passez le lieu de traitement sur Cloud, ou choisissez Flou/Restauration pour un traitement local.',
+
+    w_toast_local_size: 'Ce fichier dépasse la limite locale de 64 Mo — passez au traitement Cloud.',
+
+    w_toast_local_dur: 'Les vidéos de plus de 2 minutes nécessitent le serveur cloud — passez le lieu sur Cloud.',
+
+    w_toast_local_failed: 'Échec du traitement local (mémoire insuffisante ?) — essayez le traitement Cloud.',
+
     w_stage_hint: 'Faites glisser sur la vidéo pour marquer une zone de filigrane — ajoutez autant de zones que nécessaire.',
     w_boxes_title: 'Zones sélectionnées',
     w_box_item: 'Zone {n}',
@@ -926,6 +1026,26 @@ const STRINGS = {
     w_dz_main_strong: 'Video hier ablegen',
     w_dz_main_rest: 'oder klicken zum Auswählen',
     w_dz_hint: 'MP4 · MOV · max. 200 MB, 5 Minuten',
+    w_loc_title: 'Verarbeitungsort',
+
+    w_loc_local_t: 'In diesem Browser (empfohlen)',
+
+    w_loc_local_d: '100 % lokal über WebAssembly — das Video verlässt Ihr Gerät nie. Die ~32-MB-Engine wird einmal geladen und dann zwischengespeichert.',
+
+    w_loc_cloud_t: 'Cloud-Server',
+
+    w_loc_cloud_d: 'Lädt die Datei zur ffmpeg-Verarbeitung auf unseren Server hoch. Geeignet für sehr lange oder große Videos.',
+
+    w_ff_loading: 'Lokale Engine wird geladen (~32 MB, nur einmal)…',
+
+    w_toast_local_crop: 'Zuschneiden läuft auf dem Cloud-Server — stellen Sie den Verarbeitungsort auf Cloud um oder wählen Sie für die lokale Verarbeitung Weichzeichnen/Heilen.',
+
+    w_toast_local_size: 'Diese Datei überschreitet das Lokal-Limit von 64 MB — wechseln Sie zur Cloud-Verarbeitung.',
+
+    w_toast_local_dur: 'Videos über 2 Minuten benötigen den Cloud-Server — stellen Sie den Verarbeitungsort auf Cloud.',
+
+    w_toast_local_failed: 'Lokale Verarbeitung fehlgeschlagen (Speichermangel möglich) — versuchen Sie die Cloud-Verarbeitung.',
+
     w_stage_hint: 'Ziehen Sie auf dem Video, um einen Wasserzeichenbereich zu markieren — so viele Kästchen wie nötig.',
     w_boxes_title: 'Markierte Bereiche',
     w_box_item: 'Bereich {n}',

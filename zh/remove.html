@@ -92,6 +92,22 @@
             </div>
 
             <div class="panel">
+              <h3 data-i18n="w_loc_title">处理位置</h3>
+              <div class="method-cards" id="loc-cards">
+                <label class="method-card selected">
+                  <input type="radio" name="procloc" value="local" checked />
+                  <h4 data-i18n="w_loc_local_t">在本浏览器处理（推荐）</h4>
+                  <p data-i18n="w_loc_local_d">100% 本地 WebAssembly 处理——视频永不离开你的设备。首次加载约 32MB 引擎，之后会缓存。</p>
+                </label>
+                <label class="method-card">
+                  <input type="radio" name="procloc" value="cloud" />
+                  <h4 data-i18n="w_loc_cloud_t">云端服务器</h4>
+                  <p data-i18n="w_loc_cloud_d">上传文件到我们的服务器用 ffmpeg 处理。适合更长或更大的视频。</p>
+                </label>
+              </div>
+            </div>
+
+            <div class="panel">
               <h3 data-i18n="w_method_title">处理方式</h3>
               <div class="method-cards" id="method-cards">
                 <label class="method-card selected">
