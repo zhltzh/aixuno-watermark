@@ -26,6 +26,7 @@
 - https://watermark.aixuno.com/de/disclaimer.html
 - https://watermark.aixuno.com/de/guides/
 - https://watermark.aixuno.com/de/guides/choose-watermark-removal-method.html
+- https://watermark.aixuno.com/de/guides/index.html
 - https://watermark.aixuno.com/de/guides/static-vs-moving-watermarks.html
 - https://watermark.aixuno.com/de/guides/video-watermark-copyright.html
 - https://watermark.aixuno.com/de/guides/watermark-box-selection-tips.html
@@ -40,6 +41,7 @@
 - https://watermark.aixuno.com/fr/disclaimer.html
 - https://watermark.aixuno.com/fr/guides/
 - https://watermark.aixuno.com/fr/guides/choose-watermark-removal-method.html
+- https://watermark.aixuno.com/fr/guides/index.html
 - https://watermark.aixuno.com/fr/guides/static-vs-moving-watermarks.html
 - https://watermark.aixuno.com/fr/guides/video-watermark-copyright.html
 - https://watermark.aixuno.com/fr/guides/watermark-box-selection-tips.html
@@ -48,6 +50,7 @@
 - https://watermark.aixuno.com/fr/terms.html
 - https://watermark.aixuno.com/guides/
 - https://watermark.aixuno.com/guides/choose-watermark-removal-method.html
+- https://watermark.aixuno.com/guides/index.html
 - https://watermark.aixuno.com/guides/static-vs-moving-watermarks.html
 - https://watermark.aixuno.com/guides/video-watermark-copyright.html
 - https://watermark.aixuno.com/guides/watermark-box-selection-tips.html
@@ -58,6 +61,7 @@
 - https://watermark.aixuno.com/ja/disclaimer.html
 - https://watermark.aixuno.com/ja/guides/
 - https://watermark.aixuno.com/ja/guides/choose-watermark-removal-method.html
+- https://watermark.aixuno.com/ja/guides/index.html
 - https://watermark.aixuno.com/ja/guides/static-vs-moving-watermarks.html
 - https://watermark.aixuno.com/ja/guides/video-watermark-copyright.html
 - https://watermark.aixuno.com/ja/guides/watermark-box-selection-tips.html
@@ -71,6 +75,7 @@
 - https://watermark.aixuno.com/ko/disclaimer.html
 - https://watermark.aixuno.com/ko/guides/
 - https://watermark.aixuno.com/ko/guides/choose-watermark-removal-method.html
+- https://watermark.aixuno.com/ko/guides/index.html
 - https://watermark.aixuno.com/ko/guides/static-vs-moving-watermarks.html
 - https://watermark.aixuno.com/ko/guides/video-watermark-copyright.html
 - https://watermark.aixuno.com/ko/guides/watermark-box-selection-tips.html
@@ -87,6 +92,7 @@
 - https://watermark.aixuno.com/zh/disclaimer.html
 - https://watermark.aixuno.com/zh/guides/
 - https://watermark.aixuno.com/zh/guides/choose-watermark-removal-method.html
+- https://watermark.aixuno.com/zh/guides/index.html
 - https://watermark.aixuno.com/zh/guides/static-vs-moving-watermarks.html
 - https://watermark.aixuno.com/zh/guides/video-watermark-copyright.html
 - https://watermark.aixuno.com/zh/guides/watermark-box-selection-tips.html

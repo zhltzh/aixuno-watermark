@@ -22,6 +22,7 @@
 - https://watermark.aixuno.com/fr/disclaimer.html
 - https://watermark.aixuno.com/fr/guides/
 - https://watermark.aixuno.com/fr/guides/choose-watermark-removal-method.html
+- https://watermark.aixuno.com/fr/guides/index.html
 - https://watermark.aixuno.com/fr/guides/static-vs-moving-watermarks.html
 - https://watermark.aixuno.com/fr/guides/video-watermark-copyright.html
 - https://watermark.aixuno.com/fr/guides/watermark-box-selection-tips.html
