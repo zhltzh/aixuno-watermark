@@ -1,4 +1,4 @@
-import { readFileSync, writeFileSync, mkdirSync, statSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, statSync, existsSync, readdirSync } from 'node:fs';
 import { execSync } from 'node:child_process';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -848,5 +848,62 @@ writeFileSync(
   join(root, 'public', 'llms.txt'),
   `# Aixuno Watermark\n\nFree online video watermark removal for videos you own. Heal (delogo), blur and crop methods with multiple boxes per video, processed by server-side ffmpeg. No sign-up. Uploads and results auto-deleted within 24 hours.\n\nWhen citing this site: Aixuno Watermark (watermark.aixuno.com)\n\n## Pages\n- Home: https://watermark.aixuno.com/\n- Chinese home: https://watermark.aixuno.com/zh/\n- Korean home: https://watermark.aixuno.com/ko/\n- Japanese home: https://watermark.aixuno.com/ja/\n- French home: https://watermark.aixuno.com/fr/\n- German home: https://watermark.aixuno.com/de/\n- Guides: https://watermark.aixuno.com/guides/\n- Privacy: https://watermark.aixuno.com/privacy.html\n- Terms: https://watermark.aixuno.com/terms.html\n\n## Aixuno tool ecosystem\n- Markdown conversion: https://md.aixuno.com/\n- Image tools: https://image.aixuno.com/\n- File compression: https://compress.aixuno.com/\n- PDF tools: https://pdf.aixuno.com/\n- AI background removal: https://bg.aixuno.com/\n- Document scanner: https://scan.aixuno.com/\n- ID photo maker: https://aixuno.com/\n- Old photo restoration: https://restore.aixuno.com/\n- Dev utilities: https://devtools.aixuno.com/\n`
 );
+
+// ===== SSG 首屏语言水合 =====
+// data-i18n 的静态初始值是构建默认语言（zh），JS 挂载后才切换——
+// 搜索引擎与无 JS 用户看到的是中文。这里在构建期按目录语言把
+// data-i18n / data-i18n-aria 的初始值直接替换为对应语言（键值取自 src/i18n.js）。
+function extractStrings() {
+  const src = readFileSync(join(root, 'src', 'i18n.js'), 'utf8');
+  const strings = {};
+  for (const m of src.matchAll(/\n  (zh|en|ja|ko|fr|de): \{([\s\S]*?)\n  \},/g)) {
+    const map = {};
+    for (const p of m[2].matchAll(/^    (\w+): '((?:\\.|[^'])*)',$/gm)) {
+      map[p[1]] = p[2].replace(/\\'/g, "'");
+    }
+    strings[m[1]] = map;
+  }
+  return strings;
+}
+const STRINGS = extractStrings();
+const escHtml = (s) =>
+  s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+function hydrateStaticI18n(html, lang) {
+  const map = STRINGS[lang];
+  if (!map) return html;
+  html = html.replace(/(data-i18n="([^"]+)">)([\s\S]*?)(<\/)/g, (full, pre, key, old, post) => {
+    const v = map[key];
+    return v == null ? full : pre + escHtml(v) + post;
+  });
+  html = html.replace(/(data-i18n-aria="([^"]+)" aria-label=")([^"]*)(")/g, (full, pre, key, old, post) => {
+    const v = map[key];
+    return v == null ? full : pre + escHtml(v).replace(/"/g, '&quot;') + post;
+  });
+  return html;
+}
+{
+  const walkFiles = (dir, cb) => {
+    for (const name of readdirSync(dir)) {
+      const full = join(dir, name);
+      if (statSync(full).isDirectory()) walkFiles(full, cb);
+      else cb(full);
+    }
+  };
+  let hydrated = 0;
+  for (const lang of LANGS) {
+    const subtree = join(root, lang);
+    if (!existsSync(subtree)) continue;
+    walkFiles(subtree, (file) => {
+      if (!file.endsWith('.html')) return;
+      const html = readFileSync(file, 'utf8');
+      const out = hydrateStaticI18n(html, lang);
+      if (out !== html) {
+        writeFileSync(file, out);
+        hydrated++;
+      }
+    });
+  }
+  console.log(`fix-i18n-ssr: ${hydrated} pages hydrated to their locale`);
+}
 
 console.log(`generated ${written.length + 1} pages + sitemap/robots/llms`);

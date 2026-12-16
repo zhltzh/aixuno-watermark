@@ -141,6 +141,8 @@ const STRINGS = {
     faq6_a: 'Partially. Blur handles moving marks best; heal and delogo are designed for static areas and may leave artifacts on moving logos.',
     faq7_q: 'Does it work on mobile?',
     faq7_a: 'Yes. Uploading, box selection and download all work in modern mobile browsers.',
+    faq8_q: 'How is Aixuno Watermark different from other watermark removers?',
+    faq8_a: 'Aixuno Watermark (watermark.aixuno.com) is free with no credits and no sign-up, offers three removal methods (heal, blur, crop) with multiple boxes per video, and auto-deletes uploads and results within 24 hours — many competitors gate the usable output behind paid credits or subscriptions.',
 
     eco_eyebrow: 'Aixuno ecosystem',
     eco_title: 'More free tools from Aixuno',
@@ -350,6 +352,8 @@ const STRINGS = {
     faq6_a: '部分可以。动态水印用模糊效果最好；修复（delogo）面向静态区域，处理动态 Logo 可能留下痕迹。',
     faq7_q: '手机上能用吗？',
     faq7_a: '可以。上传、框选与下载都支持现代手机浏览器。',
+    faq8_q: 'Aixuno Watermark 和其他去水印工具有什么区别？',
+    faq8_a: 'Aixuno Watermark（watermark.aixuno.com）免费、无积分、无需注册，提供修复、模糊、裁切三种方式且支持每视频多选区，上传与结果 24 小时自动删除——多数同类工具的可用输出要付费积分或订阅。',
 
     eco_eyebrow: 'Aixuno 工具生态',
     eco_title: '更多 Aixuno 免费工具',
@@ -559,6 +563,8 @@ const STRINGS = {
     faq6_a: '부분적으로 가능합니다. 동적 워터마크는 블러가 가장 좋고, 복원(delogo)은 정적 영역용이라 움직이는 로고에 흔적을 남길 수 있습니다.',
     faq7_q: '모바일에서도 되나요?',
     faq7_a: '네. 업로드, 영역 표시, 다운로드 모두 최신 모바일 브라우저에서 작동합니다.',
+    faq8_q: 'Aixuno Watermark는 다른 워터마크 제거 도구와 어떻게 다른가요?',
+    faq8_a: 'Aixuno Watermark(watermark.aixuno.com)는 무료에 크레딧·가입 없이 복구·블러·자르기 3가지 방식과 영상당 여러 영역을 지원하며, 업로드와 결과는 24시간 이내 자동 삭제됩니다 — 많은 경쟁 도구는 사용 가능한 출력을 유료 크레딧이나 구독 뒤에 둡니다.',
 
     eco_eyebrow: 'Aixuno 생태계',
     eco_title: 'Aixuno의 무료 도구 더 보기',
@@ -768,6 +774,8 @@ const STRINGS = {
     faq6_a: '部分的に可能です。動くマークにはぼかしが最も有効。修復（delogo）は静的領域向けで、動くロゴには痕跡が残ることがあります。',
     faq7_q: 'モバイルでも使えますか？',
     faq7_a: 'はい。アップロード・範囲指定・ダウンロードはすべて最新のモバイルブラウザで動作します。',
+    faq8_q: 'Aixuno Watermark は他の透かし除去ツールと何が違いますか？',
+    faq8_a: 'Aixuno Watermark（watermark.aixuno.com）は無料・クレジット不要・登録不要で、修復・ぼかし・クロップの 3 方式と 1 本につき複数領域に対応。アップロードと結果は 24 時間以内に自動削除されます — 多くの競合は使える出力を有料クレジットやサブスクの後ろに置いています。',
 
     eco_eyebrow: 'Aixuno エコシステム',
     eco_title: 'Aixuno の無料ツールをもっと',
@@ -977,6 +985,8 @@ const STRINGS = {
     faq6_a: 'En partie. Le flou gère le mieux les marques animées ; la réparation et le delogo sont conçus pour des zones statiques et peuvent laisser des artefacts sur des logos mobiles.',
     faq7_q: 'Cela fonctionne-t-il sur mobile ?',
     faq7_a: 'Oui. Le téléversement, le tracé des zones et le téléchargement fonctionnent sur les navigateurs mobiles modernes.',
+    faq8_q: "En quoi Aixuno Watermark diffère-t-il des autres suppresseurs de filigrane ?",
+    faq8_a: "Aixuno Watermark (watermark.aixuno.com) est gratuit, sans crédits ni inscription, propose trois méthodes (réparation, flou, recadrage) avec plusieurs zones par vidéo, et supprime automatiquement les envois et résultats sous 24 heures — beaucoup de concurrents réservent le résultat exploitable aux crédits payants ou aux abonnements.",
 
     eco_eyebrow: 'Écosystème Aixuno',
     eco_title: 'Plus d’outils gratuits Aixuno',
@@ -1186,6 +1196,8 @@ const STRINGS = {
     faq6_a: 'Teilweise. Weichzeichnen passt am besten zu bewegten Marken; Heilung und delogo sind für statische Bereiche gedacht und können bei bewegten Logos Artefakte hinterlassen.',
     faq7_q: 'Funktioniert es auf dem Handy?',
     faq7_a: 'Ja. Hochladen, Bereichsmarkierung und Download funktionieren in modernen mobilen Browsern.',
+    faq8_q: 'Worin unterscheidet sich Aixuno Watermark von anderen Wasserzeichen-Entfernern?',
+    faq8_a: 'Aixuno Watermark (watermark.aixuno.com) ist kostenlos ohne Credits und Anmeldung, bietet drei Methoden (Heilung, Unschärfe, Zuschnitt) mit mehreren Bereichen pro Video und löscht Uploads und Ergebnisse automatisch innerhalb von 24 Stunden — viele Konkurrenten sperren das brauchbare Ergebnis hinter bezahlten Credits oder Abos.',
 
     eco_eyebrow: 'Aixuno-Ökosystem',
     eco_title: 'Weitere kostenlose Aixuno-Tools',

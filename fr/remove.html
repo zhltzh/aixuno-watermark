@@ -55,53 +55,52 @@
     <div id="network" class="network"></div>
     <header class="site-header">
       <div class="site-header__inner container">
-        <a class="brand" href="./index.html"><span class="brand__mark">A</span>Aixuno <span class="brand__site" data-i18n="brand_site">Watermark</span></a>
+        <a class="brand" href="./index.html"><span class="brand__mark">A</span>Aixuno <span class="brand__site" data-i18n="brand_site">Suppression de filigrane</span></a>
         <nav class="mini-nav">
-          <a href="./index.html" data-i18n="p_nav">Link parser</a>
-          <a href="./remove.html" aria-current="page" data-i18n="rm_nav">Erase tool</a>
+          <a href="./index.html" data-i18n="p_nav">Analyseur de liens</a>
+          <a href="./remove.html" aria-current="page" data-i18n="rm_nav">Outil d’effacement</a>
           <a href="./guides/index.html" data-i18n="nav_guides">Guides</a>
         </nav>
         <button class="theme-toggle" type="button" aria-label="Toggle dark mode" onclick="(function(){var e=document.documentElement,d=matchMedia('(prefers-color-scheme: dark)').matches,c=e.getAttribute('data-theme')||(d?'dark':'light'),n='dark'===c?'light':'dark';e.setAttribute('data-theme',n);try{localStorage.setItem('aixuno-theme',n)}catch(x){}})()"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
-        <div class="lang-switch" id="lang-switch" role="group" data-i18n-aria="lang_label" aria-label="Language"></div>
+        <div class="lang-switch" id="lang-switch" role="group" data-i18n-aria="lang_label" aria-label="Langue"></div>
       </div>
     </header>
 
     <main id="main-content">
       <section class="hero hero--compact">
-        <p class="eyebrow" data-i18n="hero_eyebrow">Free 路 No sign-up 路 Server-side ffmpeg</p>
-        <h1 data-i18n="hero_title">Remove Watermarks from Your Videos</h1>
-        <p class="lead" data-i18n="hero_lead"></p>
+        <p class="eyebrow" data-i18n="hero_eyebrow">Gratuit · Sans inscription · ffmpeg côté serveur</p>
+        <h1 data-i18n="hero_title">Supprimez les filigranes de vos vidéos</h1>
+        <p class="lead" data-i18n="hero_lead">Marquez la zone du filigrane, choisissez réparation, flou ou recadrage, et laissez ffmpeg côté serveur faire le reste. Pour vos propres vidéos — rapide, privé et gratuit.</p>
       </section>
 
       <section class="workspace section--tight" id="workspace">
         <div class="container">
           <ul class="hero-badges hero-badges--inline">
-            <li data-i18n="hero_badge_1">Free to use</li>
-            <li data-i18n="hero_badge_2">No account needed</li>
-            <li data-i18n="hero_badge_3">Files auto-deleted in 24h</li>
+            <li data-i18n="hero_badge_1">Gratuit</li>
+            <li data-i18n="hero_badge_2">Sans compte</li>
+            <li data-i18n="hero_badge_3">Fichiers supprimés sous 24h</li>
           </ul>
 
           <a class="parse-entry parse-entry--hidden" hidden aria-hidden="true" data-note="hidden until parse.html exists" href="./index.html">
-            <span class="parse-entry__badge" data-i18n="p_entry_badge">New</span>
+            <span class="parse-entry__badge" data-i18n="p_entry_badge">Nouveau</span>
             <span class="parse-entry__body">
-              <strong data-i18n="p_entry_title">Have a share link instead?</strong>
-              <span data-i18n="p_entry_desc">Paste a Douyin / Kuaishou / Xiaohongshu / Bilibili link and download the original video — no upload needed.</span>
+              <strong data-i18n="p_entry_title">Vous avez un lien de partage ?</strong>
+              <span data-i18n="p_entry_desc">Collez un lien Douyin / Kuaishou / Xiaohongshu / Bilibili et téléchargez la vidéo d’origine — sans téléversement.</span>
             </span>
-            <span class="parse-entry__link" data-i18n="p_entry_link">Open link parser 鈫?/span>
-          </a>
+            <span class="parse-entry__link" data-i18n="p_entry_link">Ouvrir l’analyseur de liens →</a>
 
           <div id="wm-empty">
-            <div id="dropzone" class="dropzone" tabindex="0" role="button" data-i18n-aria="w_dz_main_strong" aria-label="Upload a video">
+            <div id="dropzone" class="dropzone" tabindex="0" role="button" data-i18n-aria="w_dz_main_strong" aria-label="Déposez votre vidéo ici">
               <input id="file-input" type="file" accept="video/mp4,video/quicktime,.mp4,.mov" hidden />
               <div class="dz-inner">
                 <svg viewBox="0 0 24 24" width="44" height="44" aria-hidden="true">
                   <path fill="currentColor" d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm2.5 3.5a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5ZM10 8.5v2h9v-2h-9Zm-4 5v2h5v-2H6Zm7 0v2h6v-2h-6Z" />
                 </svg>
-                <p class="dz-main"><strong data-i18n="w_dz_main_strong">Drop your video here</strong> <span data-i18n="w_dz_main_rest">or click to browse</span></p>
-                <p class="dz-hint" data-i18n="w_dz_hint">MP4 路 MOV 路 up to 200MB and 5 minutes</p>
+                <p class="dz-main"><strong data-i18n="w_dz_main_strong">Déposez votre vidéo ici</strong> <span data-i18n="w_dz_main_rest">ou cliquez pour parcourir</span></p>
+                <p class="dz-hint" data-i18n="w_dz_hint">MP4 · MOV · jusqu’à 200 Mo et 5 minutes</p>
               </div>
             </div>
-            <p class="footnote"><span class="tag tag-cloud" data-i18n="badge_cloud">Cloud processing 路 files auto-deleted in 24h</span></p>
+            <p class="footnote"><span class="tag tag-cloud" data-i18n="badge_cloud">Traitement cloud · fichiers supprimés sous 24h</span></p>
           </div>
 
           <div id="wm-editor" hidden>
@@ -109,58 +108,58 @@
               <video id="wm-video" playsinline muted preload="metadata"></video>
               <canvas id="box-overlay" class="box-overlay"></canvas>
             </div>
-            <p class="footnote footnote--center" data-i18n="w_stage_hint">Drag on the video to mark a watermark area — add as many boxes as you need.</p>
+            <p class="footnote footnote--center" data-i18n="w_stage_hint">Faites glisser sur la vidéo pour marquer une zone de filigrane — ajoutez autant de zones que nécessaire.</p>
 
             <div class="panel panel--tight">
-              <h3 data-i18n="w_boxes_title">Selected areas</h3>
+              <h3 data-i18n="w_boxes_title">Zones sélectionnées</h3>
               <div class="boxes-list" id="boxes-list"></div>
             </div>
 
             <div class="panel">
-              <h3 data-i18n="w_loc_title">Where to process</h3>
+              <h3 data-i18n="w_loc_title">Lieu de traitement</h3>
               <div class="method-cards" id="loc-cards">
                 <label class="method-card selected">
                   <input type="radio" name="procloc" value="local" checked />
-                  <h4 data-i18n="w_loc_local_t">In this browser (recommended)</h4>
-                  <p data-i18n="w_loc_local_d">100% local via WebAssembly — the video never leaves your device. The ~32MB engine loads once, then it is cached.</p>
+                  <h4 data-i18n="w_loc_local_t">Dans ce navigateur (recommandé)</h4>
+                  <p data-i18n="w_loc_local_d">100% local via WebAssembly — la vidéo ne quitte jamais votre appareil. Le moteur (~32 Mo) se charge une seule fois puis reste en cache.</p>
                 </label>
                 <label class="method-card">
                   <input type="radio" name="procloc" value="cloud" />
-                  <h4 data-i18n="w_loc_cloud_t">Cloud server</h4>
-                  <p data-i18n="w_loc_cloud_d">Uploads the file to our server for ffmpeg processing. Better for very long or large videos.</p>
+                  <h4 data-i18n="w_loc_cloud_t">Serveur cloud</h4>
+                  <p data-i18n="w_loc_cloud_d">Envoie le fichier vers notre serveur pour un traitement ffmpeg. Idéal pour les vidéos très longues ou volumineuses.</p>
                 </label>
               </div>
             </div>
 
             <div class="panel">
-              <h3 data-i18n="w_method_title">Processing method</h3>
+              <h3 data-i18n="w_method_title">Méthode de traitement</h3>
               <div class="method-cards" id="method-cards">
                 <label class="method-card selected">
                   <input type="radio" name="method" value="blur" checked />
-                  <h4 data-i18n="w_m_blur_t">Blur (recommended)</h4>
-                  <p data-i18n="w_m_blur_d">Strongly blurs the marked area — safest for busy or moving watermarks.</p>
+                  <h4 data-i18n="w_m_blur_t">Flou (recommandé)</h4>
+                  <p data-i18n="w_m_blur_d">Floute fortement la zone marquée — le plus sûr pour les filigranes complexes ou animés.</p>
                 </label>
                 <label class="method-card">
                   <input type="radio" name="method" value="delogo" />
-                  <h4 data-i18n="w_m_delogo_t">Heal (experimental)</h4>
-                  <p data-i18n="w_m_delogo_d">Interpolates surrounding pixels over the logo — best for static, semi-transparent marks.</p>
+                  <h4 data-i18n="w_m_delogo_t">Réparation (expérimental)</h4>
+                  <p data-i18n="w_m_delogo_d">Interpole les pixels voisins sur le logo — idéal pour les marques statiques semi-transparentes.</p>
                 </label>
                 <label class="method-card">
                   <input type="radio" name="method" value="crop" />
-                  <h4 data-i18n="w_m_crop_t">Crop out</h4>
-                  <p data-i18n="w_m_crop_d">Cuts off the marked edges — loses some picture, leaves zero traces.</p>
+                  <h4 data-i18n="w_m_crop_t">Recadrage</h4>
+                  <p data-i18n="w_m_crop_d">Coupe les bords marqués — perd un peu d’image, ne laisse aucune trace.</p>
                 </label>
               </div>
             </div>
 
             <label class="agree-row">
               <input type="checkbox" id="wm-agree" />
-              <span data-i18n="w_disclaimer">I own this video or have the right to edit it.</span>
+              <span data-i18n="w_disclaimer">Je possède cette vidéo ou j’ai le droit de la modifier.</span>
             </label>
 
             <div class="actions-row">
-              <button id="btn-submit" class="button button--primary" data-i18n="w_submit">Remove watermark</button>
-              <button id="btn-reset" class="button button--secondary" data-i18n="w_result_replay">Process another video</button>
+              <button id="btn-submit" class="button button--primary" data-i18n="w_submit">Supprimer le filigrane</button>
+              <button id="btn-reset" class="button button--secondary" data-i18n="w_result_replay">Traiter une autre vidéo</button>
             </div>
 
             <div id="wm-progress" class="progress-wrap" hidden>
@@ -169,13 +168,13 @@
             </div>
 
             <div id="wm-result" class="panel" hidden>
-              <h3 data-i18n="w_result_title">Done — preview & download</h3>
+              <h3 data-i18n="w_result_title">Terminé — aperçu et téléchargement</h3>
               <div class="result-media"><video id="result-video" controls playsinline></video></div>
               <div class="actions-row">
-                <a id="btn-result-download" class="button button--primary" download data-i18n="w_result_download">Download video</a>
-                <button id="btn-result-replay" class="button button--secondary" data-i18n="w_result_replay">Process another video</button>
+                <a id="btn-result-download" class="button button--primary" download data-i18n="w_result_download">Télécharger la vidéo</a>
+                <button id="btn-result-replay" class="button button--secondary" data-i18n="w_result_replay">Traiter une autre vidéo</button>
               </div>
-              <p class="footnote" data-i18n="w_result_expires">Result available for 24 hours</p>
+              <p class="footnote" data-i18n="w_result_expires">Résultat disponible pendant 24 heures</p>
             </div>
           </div>
         </div>
@@ -183,18 +182,18 @@
 
       <section class="section" id="examples">
         <div class="container">
-          <p class="eyebrow" data-i18n="ex_eyebrow">Before / after</p>
-          <h2 data-i18n="ex_title">What watermark removal looks like</h2>
-          <p class="section-sub" data-i18n="ex_sub"></p>
+          <p class="eyebrow" data-i18n="ex_eyebrow">Avant / après</p>
+          <h2 data-i18n="ex_title">À quoi ressemble la suppression</h2>
+          <p class="section-sub" data-i18n="ex_sub">Images de démonstration montrant comment la réparation fond les pixels voisins sur la zone du logo.</p>
           <div class="examples-grid">
             <article class="example-card">
               <div class="example-card__images">
-                <figure><img src="/examples/example-1-before.jpg" alt="Video frame with a logo watermark before removal" width="900" height="506" loading="lazy" /><figcaption data-i18n="ex_before">Before</figcaption></figure>
-                <figure><img src="/examples/example-1-after.jpg" alt="Video frame after watermark removal" width="900" height="506" loading="lazy" /><figcaption data-i18n="ex_after">After</figcaption></figure>
+                <figure><img src="/examples/example-1-before.jpg" alt="Video frame with a logo watermark before removal" width="900" height="506" loading="lazy" /><figcaption data-i18n="ex_before">Avant</figcaption></figure>
+                <figure><img src="/examples/example-1-after.jpg" alt="Video frame after watermark removal" width="900" height="506" loading="lazy" /><figcaption data-i18n="ex_after">Après</figcaption></figure>
               </div>
               <div class="example-card__body">
-                <h3 data-i18n="ex1_title">Corner logo, healed</h3>
-                <p data-i18n="ex1_desc"></p>
+                <h3 data-i18n="ex1_title">Logo de coin, réparé</h3>
+                <p data-i18n="ex1_desc">Un logo semi-transparent dans le coin disparaît par interpolation du filtre delogo.</p>
               </div>
             </article>
           </div>
@@ -203,79 +202,79 @@
 
       <section class="workflow section" id="how">
         <div class="container">
-          <p class="eyebrow" data-i18n="steps_eyebrow">How it works</p>
-          <h2 data-i18n="steps_title">Clean videos in three steps</h2>
-          <p class="section-sub" data-i18n="steps_sub"></p>
+          <p class="eyebrow" data-i18n="steps_eyebrow">Comment ça marche</p>
+          <h2 data-i18n="steps_title">Nettoyez vos vidéos en trois étapes</h2>
+          <p class="section-sub" data-i18n="steps_sub">Aucun logiciel à installer. Tout se passe sur notre serveur avec ffmpeg.</p>
           <div class="steps">
-            <div class="step"><span class="step-num">01</span><h3 data-i18n="step1_title">Upload & mark</h3><p data-i18n="step1_desc"></p></div>
-            <div class="step"><span class="step-num">02</span><h3 data-i18n="step2_title">Pick a method</h3><p data-i18n="step2_desc"></p></div>
-            <div class="step"><span class="step-num">03</span><h3 data-i18n="step3_title">Preview & download</h3><p data-i18n="step3_desc"></p></div>
+            <div class="step"><span class="step-num">01</span><h3 data-i18n="step1_title">Téléverser et marquer</h3><p data-i18n="step1_desc">Déposez votre vidéo et tracez des zones sur chaque filigrane à supprimer.</p></div>
+            <div class="step"><span class="step-num">02</span><h3 data-i18n="step2_title">Choisir une méthode</h3><p data-i18n="step2_desc">La réparation interpole les pixels voisins, le flou masque la zone, le recadrage coupe entièrement les bords marqués.</p></div>
+            <div class="step"><span class="step-num">03</span><h3 data-i18n="step3_title">Aperçu et téléchargement</h3><p data-i18n="step3_desc">Suivez la progression, prévisualisez la vidéo nettoyée et téléchargez-la. Les fichiers sont supprimés sous 24 heures.</p></div>
           </div>
         </div>
       </section>
 
       <section class="section" id="features">
         <div class="container">
-          <p class="eyebrow" data-i18n="feat_eyebrow">Why Aixuno Watermark</p>
-          <h2 data-i18n="feat_title">Precise removal, honest processing</h2>
+          <p class="eyebrow" data-i18n="feat_eyebrow">Pourquoi Aixuno Watermark</p>
+          <h2 data-i18n="feat_title">Suppression précise, traitement transparent</h2>
           <div class="cards-grid">
-            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 5h16v14H4zM8 9h8v6H8z"/></svg></div><h3 data-i18n="feat1_title">Three removal methods</h3><p data-i18n="feat1_desc"></p></div>
-            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg></div><h3 data-i18n="feat2_title">Multiple boxes</h3><p data-i18n="feat2_desc"></p></div>
-            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-2 6 6 4-6 4V8Z"/></svg></div><h3 data-i18n="feat3_title">Server-side ffmpeg</h3><p data-i18n="feat3_desc"></p></div>
-            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 12h4v8H4zM10 6h4v14h-4zM16 10h4v10h-4z"/></svg></div><h3 data-i18n="feat4_title">Progress you can see</h3><p data-i18n="feat4_desc"></p></div>
-            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z"/></svg></div><h3 data-i18n="feat5_title">Private by default</h3><p data-i18n="feat5_desc"></p></div>
-            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 5v5.3l4 2.4-1 1.7-5-3V7h2Z"/></svg></div><h3 data-i18n="feat6_title">Copyright-first design</h3><p data-i18n="feat6_desc"></p></div>
+            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 5h16v14H4zM8 9h8v6H8z"/></svg></div><h3 data-i18n="feat1_title">Trois méthodes de suppression</h3><p data-i18n="feat1_desc">Réparation, flou et recadrage couvrent différents types de filigranes — du logo discret au filigrane animé complexe.</p></div>
+            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg></div><h3 data-i18n="feat2_title">Zones multiples</h3><p data-i18n="feat2_desc">Marquez plusieurs zones en une passe. Chaque zone est traitée indépendamment avec sa propre chaîne de filtres.</p></div>
+            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-2 6 6 4-6 4V8Z"/></svg></div><h3 data-i18n="feat3_title">ffmpeg côté serveur</h3><p data-i18n="feat3_desc">Un vrai traitement vidéo en x264 CRF 18 préserve la qualité et gère des fichiers qui feraient planter un onglet.</p></div>
+            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 12h4v8H4zM10 6h4v14h-4zM16 10h4v10h-4z"/></svg></div><h3 data-i18n="feat4_title">Progression visible</h3><p data-i18n="feat4_desc">Progression en direct, de la file d’attente à la fin, avec aperçu intégré et lien signé.</p></div>
+            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z"/></svg></div><h3 data-i18n="feat5_title">Confidentialité par défaut</h3><p data-i18n="feat5_desc">Téléversements et résultats supprimés automatiquement sous 24 heures. Sans compte, sans suivi de vos vidéos.</p></div>
+            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 5v5.3l4 2.4-1 1.7-5-3V7h2Z"/></svg></div><h3 data-i18n="feat6_title">Conception tournée vers le droit d’auteur</h3><p data-i18n="feat6_desc">Nous ne traitons que les vidéos que vous téléversez et possédez — pas d’extraction de liens tiers, par conception.</p></div>
           </div>
         </div>
       </section>
 
       <section class="section section--surface" id="use-cases">
         <div class="container">
-          <p class="eyebrow" data-i18n="use_eyebrow">Use cases</p>
-          <h2 data-i18n="use_title">For creators cleaning their own footage</h2>
+          <p class="eyebrow" data-i18n="use_eyebrow">Cas d’usage</p>
+          <h2 data-i18n="use_title">Pour les créateurs qui nettoient leurs propres rushes</h2>
           <div class="cards-grid">
-            <div class="usecase"><h3 data-i18n="use1_title">Old project exports</h3><p data-i18n="use1_desc"></p></div>
-            <div class="usecase"><h3 data-i18n="use2_title">Screen recordings</h3><p data-i18n="use2_desc"></p></div>
-            <div class="usecase"><h3 data-i18n="use3_title">Client deliverables</h3><p data-i18n="use3_desc"></p></div>
-            <div class="usecase"><h3 data-i18n="use4_title">Family videos</h3><p data-i18n="use4_desc"></p></div>
+            <div class="usecase"><h3 data-i18n="use1_title">Exports d’anciens projets</h3><p data-i18n="use1_desc">Retirez un logo ou un filigrane obsolète de vidéos exportées d’un ancien logiciel de montage.</p></div>
+            <div class="usecase"><h3 data-i18n="use2_title">Enregistrements d’écran</h3><p data-i18n="use2_desc">Nettoyez barres d’état, badges d’application et marques incrustées de vos propres tutoriels filmés.</p></div>
+            <div class="usecase"><h3 data-i18n="use3_title">Livraisons clients</h3><p data-i18n="use3_desc">Produisez un master propre à partir de rushes portant un filigrane de brouillon ou de relecture qui vous appartient.</p></div>
+            <div class="usecase"><h3 data-i18n="use4_title">Vidéos familiales</h3><p data-i18n="use4_desc">Retirez horodatages et incrustations d’appareil de vos vidéos personnelles avant de les partager.</p></div>
           </div>
         </div>
       </section>
 
       <section class="section" id="guides">
         <div class="container">
-          <p class="eyebrow" data-i18n="guides_eyebrow">Learn</p>
-          <h2 data-i18n="guides_title">Watermark removal guides</h2>
-          <p class="section-sub" data-i18n="guides_sub"></p>
+          <p class="eyebrow" data-i18n="guides_eyebrow">Apprendre</p>
+          <h2 data-i18n="guides_title">Guides de suppression de filigrane</h2>
+          <p class="section-sub" data-i18n="guides_sub">De meilleurs résultats avec la bonne méthode et le bon tracé.</p>
           <div class="cards-grid">
-            <a class="guide-card" href="./guides/choose-watermark-removal-method.html"><h3 data-i18n="guide1_title">Heal, blur or crop?</h3><p data-i18n="guide1_desc"></p><span class="text-link">鈫?/span></a>
-            <a class="guide-card" href="./guides/watermark-box-selection-tips.html"><h3 data-i18n="guide2_title">Box selection tips</h3><p data-i18n="guide2_desc"></p><span class="text-link">鈫?/span></a>
-            <a class="guide-card" href="./guides/static-vs-moving-watermarks.html"><h3 data-i18n="guide3_title">Static vs moving watermarks</h3><p data-i18n="guide3_desc"></p><span class="text-link">鈫?/span></a>
+            <a class="guide-card" href="./guides/choose-watermark-removal-method.html"><h3 data-i18n="guide1_title">Réparation, flou ou recadrage ?</h3><p data-i18n="guide1_desc">Comment choisir la bonne méthode pour chaque filigrane.</p><span class="text-link">鈫?/span></a>
+            <a class="guide-card" href="./guides/watermark-box-selection-tips.html"><h3 data-i18n="guide2_title">Conseils de tracé de zone</h3><p data-i18n="guide2_desc">Zones ajustées, aires multiples et erreurs courantes à éviter.</p><span class="text-link">鈫?/span></a>
+            <a class="guide-card" href="./guides/static-vs-moving-watermarks.html"><h3 data-i18n="guide3_title">Filigranes statiques ou animés</h3><p data-i18n="guide3_desc">Ce que chaque méthode peut ou ne peut pas faire.</p><span class="text-link">鈫?/span></a>
           </div>
-          <p class="section-more"><a class="text-link" href="./guides/index.html" data-i18n="guides_all">Browse all watermark guides</a></p>
+          <p class="section-more"><a class="text-link" href="./guides/index.html" data-i18n="guides_all">Parcourir tous les guides</a></p>
         </div>
       </section>
 
       <section class="section section--surface" id="faq">
         <div class="container">
           <p class="eyebrow" data-i18n="faq_eyebrow">FAQ</p>
-          <h2 data-i18n="faq_title">Frequently asked questions</h2>
+          <h2 data-i18n="faq_title">Questions fréquentes</h2>
           <div class="faq-list">
-            <details class="faq-item" open><summary data-i18n="faq1_q">Is the service free?</summary><p data-i18n="faq1_a"></p></details>
-            <details class="faq-item"><summary data-i18n="faq2_q">Do you remove watermarks from TikTok or Douyin links?</summary><p data-i18n="faq2_a"></p></details>
-            <details class="faq-item"><summary data-i18n="faq3_q">Which method gives the best result?</summary><p data-i18n="faq3_a"></p></details>
-            <details class="faq-item"><summary data-i18n="faq4_q">How long does processing take?</summary><p data-i18n="faq4_a"></p></details>
-            <details class="faq-item"><summary data-i18n="faq5_q">What happens to my video?</summary><p data-i18n="faq5_a"></p></details>
-            <details class="faq-item"><summary data-i18n="faq6_q">Can it remove moving watermarks?</summary><p data-i18n="faq6_a"></p></details>
-            <details class="faq-item"><summary data-i18n="faq7_q">Does it work on mobile?</summary><p data-i18n="faq7_a"></p></details>
+            <details class="faq-item" open><summary data-i18n="faq1_q">Le service est-il gratuit ?</summary><p data-i18n="faq1_a">Oui — gratuit au lancement sur Aixuno Watermark (watermark.aixuno.com) avec des limites d’usage équitable : jusqu’à 200 Mo et 5 minutes par vidéo, sans inscription.</p></details>
+            <details class="faq-item"><summary data-i18n="faq2_q">Supprimez-vous les filigranes des liens TikTok ou Douyin ?</summary><p data-i18n="faq2_a">Non. Nous ne traitons que les fichiers vidéo que vous téléversez directement et dont vous détenez les droits. L’extraction par lien pose des problèmes de droit d’auteur que nous ne prenons pas en charge.</p></details>
+            <details class="faq-item"><summary data-i18n="faq3_q">Quelle méthode donne le meilleur résultat ?</summary><p data-i18n="faq3_a">La réparation convient le mieux aux logos statiques semi-transparents. Le flou est le plus sûr pour les marques complexes ou animées. Le recadrage est parfait quand le filigrane est en bord et que vous pouvez sacrifier un peu d’image.</p></details>
+            <details class="faq-item"><summary data-i18n="faq4_q">Combien de temps prend le traitement ?</summary><p data-i18n="faq4_a">En général la durée de votre vidéo ou moins, selon la résolution et la charge du serveur. Une barre de progression en direct affiche chaque étape.</p></details>
+            <details class="faq-item"><summary data-i18n="faq5_q">Que devient ma vidéo ?</summary><p data-i18n="faq5_a">Aixuno Watermark (watermark.aixuno.com) traite votre vidéo une fois sur notre serveur, puis l’envoi et le résultat sont supprimés automatiquement sous 24 heures. Nous ne vendons ni ne partageons vos fichiers.</p></details>
+            <details class="faq-item"><summary data-i18n="faq6_q">Peut-on supprimer les filigranes animés ?</summary><p data-i18n="faq6_a">En partie. Le flou gère le mieux les marques animées ; la réparation et le delogo sont conçus pour des zones statiques et peuvent laisser des artefacts sur des logos mobiles.</p></details>
+            <details class="faq-item"><summary data-i18n="faq7_q">Cela fonctionne-t-il sur mobile ?</summary><p data-i18n="faq7_a">Oui. Le téléversement, le tracé des zones et le téléchargement fonctionnent sur les navigateurs mobiles modernes.</p></details>
           </div>
         </div>
       </section>
 
       <section class="section" id="ecosystem">
         <div class="container">
-          <p class="eyebrow" data-i18n="eco_eyebrow">Aixuno ecosystem</p>
-          <h2 data-i18n="eco_title">More free tools from Aixuno</h2>
+          <p class="eyebrow" data-i18n="eco_eyebrow">Écosystème Aixuno</p>
+          <h2 data-i18n="eco_title">Plus d’outils gratuits Aixuno</h2>
           <div class="ecosystem__grid">
             <a class="ecosystem-card" style="--eco-grad:linear-gradient(135deg,#f59e0b,#f97316)" href="https://md.aixuno.com/"><span class="eco-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M6 2h9l5 5v15H6zM14 3.5V8h4.5zM8 12h8v1.6H8zm0 3.4h8V17H8z"/></svg></span><strong>Markdown Converter</strong><span>AI answers into Word, PDF and clean Markdown.</span><em>鈫?/em></a>
             <a class="ecosystem-card" style="--eco-grad:linear-gradient(135deg,#d946ef,#ec4899)" href="https://image.aixuno.com/"><span class="eco-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M19 4H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 14H5l3.5-4.5 2.5 3 3.5-4.5L19 18ZM8.5 6A1.75 1.75 0 1 1 8.5 9.5 1.75 1.75 0 0 1 8.5 6Z"/></svg></span><strong>Pixkit Image Tools</strong><span>Batch convert, resize and optimize images.</span><em>鈫?/em></a>
@@ -294,14 +293,14 @@
 
     <footer class="site-footer">
       <div class="container site-footer__inner">
-        <span>漏 2026 Aixuno 路 <span data-i18n="footer_rights">Your videos, cleaned with care.</span></span>
+        <span>漏 2026 Aixuno 路 <span data-i18n="footer_rights">Vos vidéos, nettoyées avec soin.</span></span>
         <span class="footer-links">
-          <a href="./about.html" data-i18n="footer_about">About</a>
+          <a href="./about.html" data-i18n="footer_about">À propos</a>
           <a href="./contact.html" data-i18n="footer_contact">Contact</a>
-          <a href="./privacy.html" data-i18n="footer_privacy">Privacy</a>
-          <a href="./terms.html" data-i18n="footer_terms">Terms</a>
-          <a href="./disclaimer.html" data-i18n="footer_disclaimer">Disclaimer</a>
-          <a href="./changelog.html" data-i18n="footer_changelog">Changelog</a>
+          <a href="./privacy.html" data-i18n="footer_privacy">Confidentialité</a>
+          <a href="./terms.html" data-i18n="footer_terms">Conditions</a>
+          <a href="./disclaimer.html" data-i18n="footer_disclaimer">Avertissement</a>
+          <a href="./changelog.html" data-i18n="footer_changelog">Journal des modifications</a>
         </span>
         <span class="footer-sites" id="footer-sites"></span>
       </div>

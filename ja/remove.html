@@ -55,53 +55,52 @@
     <div id="network" class="network"></div>
     <header class="site-header">
       <div class="site-header__inner container">
-        <a class="brand" href="./index.html"><span class="brand__mark">A</span>Aixuno <span class="brand__site" data-i18n="brand_site">Watermark</span></a>
+        <a class="brand" href="./index.html"><span class="brand__mark">A</span>Aixuno <span class="brand__site" data-i18n="brand_site">ウォーターマーク削除</span></a>
         <nav class="mini-nav">
-          <a href="./index.html" data-i18n="p_nav">Link parser</a>
-          <a href="./remove.html" aria-current="page" data-i18n="rm_nav">Erase tool</a>
-          <a href="./guides/index.html" data-i18n="nav_guides">Guides</a>
+          <a href="./index.html" data-i18n="p_nav">リンクパーサー</a>
+          <a href="./remove.html" aria-current="page" data-i18n="rm_nav">消去ツール</a>
+          <a href="./guides/index.html" data-i18n="nav_guides">ガイド</a>
         </nav>
         <button class="theme-toggle" type="button" aria-label="Toggle dark mode" onclick="(function(){var e=document.documentElement,d=matchMedia('(prefers-color-scheme: dark)').matches,c=e.getAttribute('data-theme')||(d?'dark':'light'),n='dark'===c?'light':'dark';e.setAttribute('data-theme',n);try{localStorage.setItem('aixuno-theme',n)}catch(x){}})()"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
-        <div class="lang-switch" id="lang-switch" role="group" data-i18n-aria="lang_label" aria-label="Language"></div>
+        <div class="lang-switch" id="lang-switch" role="group" data-i18n-aria="lang_label" aria-label="言語"></div>
       </div>
     </header>
 
     <main id="main-content">
       <section class="hero hero--compact">
-        <p class="eyebrow" data-i18n="hero_eyebrow">Free 路 No sign-up 路 Server-side ffmpeg</p>
-        <h1 data-i18n="hero_title">Remove Watermarks from Your Videos</h1>
-        <p class="lead" data-i18n="hero_lead"></p>
+        <p class="eyebrow" data-i18n="hero_eyebrow">無料 · 登録不要 · サーバー側 ffmpeg</p>
+        <h1 data-i18n="hero_title">自分の動画からウォーターマークを削除</h1>
+        <p class="lead" data-i18n="hero_lead">ウォーターマークの範囲を指定し、修復・ぼかし・クロップから選ぶだけで、あとはサーバー側の ffmpeg が処理します。自分が権利を持つ動画を対象に——高速・安全・無料。</p>
       </section>
 
       <section class="workspace section--tight" id="workspace">
         <div class="container">
           <ul class="hero-badges hero-badges--inline">
-            <li data-i18n="hero_badge_1">Free to use</li>
-            <li data-i18n="hero_badge_2">No account needed</li>
-            <li data-i18n="hero_badge_3">Files auto-deleted in 24h</li>
+            <li data-i18n="hero_badge_1">無料で利用可</li>
+            <li data-i18n="hero_badge_2">アカウント不要</li>
+            <li data-i18n="hero_badge_3">ファイルは24時間後に自動削除</li>
           </ul>
 
           <a class="parse-entry parse-entry--hidden" hidden aria-hidden="true" data-note="hidden until parse.html exists" href="./index.html">
-            <span class="parse-entry__badge" data-i18n="p_entry_badge">New</span>
+            <span class="parse-entry__badge" data-i18n="p_entry_badge">新</span>
             <span class="parse-entry__body">
-              <strong data-i18n="p_entry_title">Have a share link instead?</strong>
-              <span data-i18n="p_entry_desc">Paste a Douyin / Kuaishou / Xiaohongshu / Bilibili link and download the original video — no upload needed.</span>
+              <strong data-i18n="p_entry_title">共有リンクをお持ちですか？</strong>
+              <span data-i18n="p_entry_desc">Douyin / Kuaishou / Xiaohongshu / Bilibili のリンクを貼り付けて元動画を直接ダウンロード——アップロード不要。</span>
             </span>
-            <span class="parse-entry__link" data-i18n="p_entry_link">Open link parser 鈫?/span>
-          </a>
+            <span class="parse-entry__link" data-i18n="p_entry_link">リンクパーサーを開く →</a>
 
           <div id="wm-empty">
-            <div id="dropzone" class="dropzone" tabindex="0" role="button" data-i18n-aria="w_dz_main_strong" aria-label="Upload a video">
+            <div id="dropzone" class="dropzone" tabindex="0" role="button" data-i18n-aria="w_dz_main_strong" aria-label="動画をここにドロップ">
               <input id="file-input" type="file" accept="video/mp4,video/quicktime,.mp4,.mov" hidden />
               <div class="dz-inner">
                 <svg viewBox="0 0 24 24" width="44" height="44" aria-hidden="true">
                   <path fill="currentColor" d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm2.5 3.5a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5ZM10 8.5v2h9v-2h-9Zm-4 5v2h5v-2H6Zm7 0v2h6v-2h-6Z" />
                 </svg>
-                <p class="dz-main"><strong data-i18n="w_dz_main_strong">Drop your video here</strong> <span data-i18n="w_dz_main_rest">or click to browse</span></p>
-                <p class="dz-hint" data-i18n="w_dz_hint">MP4 路 MOV 路 up to 200MB and 5 minutes</p>
+                <p class="dz-main"><strong data-i18n="w_dz_main_strong">動画をここにドロップ</strong> <span data-i18n="w_dz_main_rest">またはクリックして選択</span></p>
+                <p class="dz-hint" data-i18n="w_dz_hint">MP4 · MOV · 最大 200MB・5分以内</p>
               </div>
             </div>
-            <p class="footnote"><span class="tag tag-cloud" data-i18n="badge_cloud">Cloud processing 路 files auto-deleted in 24h</span></p>
+            <p class="footnote"><span class="tag tag-cloud" data-i18n="badge_cloud">クラウド処理 · ファイルは24時間後に自動削除</span></p>
           </div>
 
           <div id="wm-editor" hidden>
@@ -109,58 +108,58 @@
               <video id="wm-video" playsinline muted preload="metadata"></video>
               <canvas id="box-overlay" class="box-overlay"></canvas>
             </div>
-            <p class="footnote footnote--center" data-i18n="w_stage_hint">Drag on the video to mark a watermark area — add as many boxes as you need.</p>
+            <p class="footnote footnote--center" data-i18n="w_stage_hint">動画画面をドラッグしてウォーターマークの範囲を指定——必要なだけいくつでも追加できます。</p>
 
             <div class="panel panel--tight">
-              <h3 data-i18n="w_boxes_title">Selected areas</h3>
+              <h3 data-i18n="w_boxes_title">選択した範囲</h3>
               <div class="boxes-list" id="boxes-list"></div>
             </div>
 
             <div class="panel">
-              <h3 data-i18n="w_loc_title">Where to process</h3>
+              <h3 data-i18n="w_loc_title">処理場所</h3>
               <div class="method-cards" id="loc-cards">
                 <label class="method-card selected">
                   <input type="radio" name="procloc" value="local" checked />
-                  <h4 data-i18n="w_loc_local_t">In this browser (recommended)</h4>
-                  <p data-i18n="w_loc_local_d">100% local via WebAssembly — the video never leaves your device. The ~32MB engine loads once, then it is cached.</p>
+                  <h4 data-i18n="w_loc_local_t">このブラウザで処理（推奨）</h4>
+                  <p data-i18n="w_loc_local_d">WebAssembly による100%ローカル処理 — 動画は端末の外に出ません。約32MBのエンジンは初回のみロードされ、以降はキャッシュされます。</p>
                 </label>
                 <label class="method-card">
                   <input type="radio" name="procloc" value="cloud" />
-                  <h4 data-i18n="w_loc_cloud_t">Cloud server</h4>
-                  <p data-i18n="w_loc_cloud_d">Uploads the file to our server for ffmpeg processing. Better for very long or large videos.</p>
+                  <h4 data-i18n="w_loc_cloud_t">クラウドサーバー</h4>
+                  <p data-i18n="w_loc_cloud_d">ファイルを当社サーバーにアップロードし ffmpeg で処理します。長い・大きな動画に適しています。</p>
                 </label>
               </div>
             </div>
 
             <div class="panel">
-              <h3 data-i18n="w_method_title">Processing method</h3>
+              <h3 data-i18n="w_method_title">処理方法</h3>
               <div class="method-cards" id="method-cards">
                 <label class="method-card selected">
                   <input type="radio" name="method" value="blur" checked />
-                  <h4 data-i18n="w_m_blur_t">Blur (recommended)</h4>
-                  <p data-i18n="w_m_blur_d">Strongly blurs the marked area — safest for busy or moving watermarks.</p>
+                  <h4 data-i18n="w_m_blur_t">ぼかし（推奨）</h4>
+                  <p data-i18n="w_m_blur_d">指定範囲を強くぼかします——複雑・動的なウォーターマークに最も安全。</p>
                 </label>
                 <label class="method-card">
                   <input type="radio" name="method" value="delogo" />
-                  <h4 data-i18n="w_m_delogo_t">Heal (experimental)</h4>
-                  <p data-i18n="w_m_delogo_d">Interpolates surrounding pixels over the logo — best for static, semi-transparent marks.</p>
+                  <h4 data-i18n="w_m_delogo_t">修復（実験的）</h4>
+                  <p data-i18n="w_m_delogo_d">周囲のピクセルを補間してロゴを覆います——静的で半透明のマークに最適。</p>
                 </label>
                 <label class="method-card">
                   <input type="radio" name="method" value="crop" />
-                  <h4 data-i18n="w_m_crop_t">Crop out</h4>
-                  <p data-i18n="w_m_crop_d">Cuts off the marked edges — loses some picture, leaves zero traces.</p>
+                  <h4 data-i18n="w_m_crop_t">クロップで除去</h4>
+                  <p data-i18n="w_m_crop_d">指定した端を切り落とします——画角は減りますが、痕跡は完全に残りません。</p>
                 </label>
               </div>
             </div>
 
             <label class="agree-row">
               <input type="checkbox" id="wm-agree" />
-              <span data-i18n="w_disclaimer">I own this video or have the right to edit it.</span>
+              <span data-i18n="w_disclaimer">この動画を所有している、または編集する権利があります。</span>
             </label>
 
             <div class="actions-row">
-              <button id="btn-submit" class="button button--primary" data-i18n="w_submit">Remove watermark</button>
-              <button id="btn-reset" class="button button--secondary" data-i18n="w_result_replay">Process another video</button>
+              <button id="btn-submit" class="button button--primary" data-i18n="w_submit">ウォーターマークを削除</button>
+              <button id="btn-reset" class="button button--secondary" data-i18n="w_result_replay">別の動画を処理</button>
             </div>
 
             <div id="wm-progress" class="progress-wrap" hidden>
@@ -169,13 +168,13 @@
             </div>
 
             <div id="wm-result" class="panel" hidden>
-              <h3 data-i18n="w_result_title">Done — preview & download</h3>
+              <h3 data-i18n="w_result_title">完了——プレビューとダウンロード</h3>
               <div class="result-media"><video id="result-video" controls playsinline></video></div>
               <div class="actions-row">
-                <a id="btn-result-download" class="button button--primary" download data-i18n="w_result_download">Download video</a>
-                <button id="btn-result-replay" class="button button--secondary" data-i18n="w_result_replay">Process another video</button>
+                <a id="btn-result-download" class="button button--primary" download data-i18n="w_result_download">動画をダウンロード</a>
+                <button id="btn-result-replay" class="button button--secondary" data-i18n="w_result_replay">別の動画を処理</button>
               </div>
-              <p class="footnote" data-i18n="w_result_expires">Result available for 24 hours</p>
+              <p class="footnote" data-i18n="w_result_expires">結果は24時間利用可能</p>
             </div>
           </div>
         </div>
@@ -183,18 +182,18 @@
 
       <section class="section" id="examples">
         <div class="container">
-          <p class="eyebrow" data-i18n="ex_eyebrow">Before / after</p>
-          <h2 data-i18n="ex_title">What watermark removal looks like</h2>
-          <p class="section-sub" data-i18n="ex_sub"></p>
+          <p class="eyebrow" data-i18n="ex_eyebrow">処理前後</p>
+          <h2 data-i18n="ex_title">ウォーターマーク削除の見本</h2>
+          <p class="section-sub" data-i18n="ex_sub">修復方法がロゴ部分を周囲のピクセルで自然に埋める様子を示すサンプルフレームです。</p>
           <div class="examples-grid">
             <article class="example-card">
               <div class="example-card__images">
-                <figure><img src="/examples/example-1-before.jpg" alt="Video frame with a logo watermark before removal" width="900" height="506" loading="lazy" /><figcaption data-i18n="ex_before">Before</figcaption></figure>
-                <figure><img src="/examples/example-1-after.jpg" alt="Video frame after watermark removal" width="900" height="506" loading="lazy" /><figcaption data-i18n="ex_after">After</figcaption></figure>
+                <figure><img src="/examples/example-1-before.jpg" alt="Video frame with a logo watermark before removal" width="900" height="506" loading="lazy" /><figcaption data-i18n="ex_before">処理前</figcaption></figure>
+                <figure><img src="/examples/example-1-after.jpg" alt="Video frame after watermark removal" width="900" height="506" loading="lazy" /><figcaption data-i18n="ex_after">処理後</figcaption></figure>
               </div>
               <div class="example-card__body">
-                <h3 data-i18n="ex1_title">Corner logo, healed</h3>
-                <p data-i18n="ex1_desc"></p>
+                <h3 data-i18n="ex1_title">隅のロゴを修復</h3>
+                <p data-i18n="ex1_desc">隅の半透明ロゴが delogo フィルタの補間で消えます。</p>
               </div>
             </article>
           </div>
@@ -203,79 +202,79 @@
 
       <section class="workflow section" id="how">
         <div class="container">
-          <p class="eyebrow" data-i18n="steps_eyebrow">How it works</p>
-          <h2 data-i18n="steps_title">Clean videos in three steps</h2>
-          <p class="section-sub" data-i18n="steps_sub"></p>
+          <p class="eyebrow" data-i18n="steps_eyebrow">使い方</p>
+          <h2 data-i18n="steps_title">3ステップで動画をきれいに</h2>
+          <p class="section-sub" data-i18n="steps_sub">インストール不要。すべての処理はサーバーの ffmpeg が行います。</p>
           <div class="steps">
-            <div class="step"><span class="step-num">01</span><h3 data-i18n="step1_title">Upload & mark</h3><p data-i18n="step1_desc"></p></div>
-            <div class="step"><span class="step-num">02</span><h3 data-i18n="step2_title">Pick a method</h3><p data-i18n="step2_desc"></p></div>
-            <div class="step"><span class="step-num">03</span><h3 data-i18n="step3_title">Preview & download</h3><p data-i18n="step3_desc"></p></div>
+            <div class="step"><span class="step-num">01</span><h3 data-i18n="step1_title">アップロードして指定</h3><p data-i18n="step1_desc">動画をドロップし、削除したいすべてのウォーターマークの上にボックスを描きます。</p></div>
+            <div class="step"><span class="step-num">02</span><h3 data-i18n="step2_title">方法を選択</h3><p data-i18n="step2_desc">修復は周囲のピクセルを補間し、ぼかしは範囲を隠し、クロップは指定した端を完全に切り落とします。</p></div>
+            <div class="step"><span class="step-num">03</span><h3 data-i18n="step3_title">プレビューしてダウンロード</h3><p data-i18n="step3_desc">進行状況を確認し、きれいになった動画をプレビューしてダウンロード。ファイルは24時間以内に削除されます。</p></div>
           </div>
         </div>
       </section>
 
       <section class="section" id="features">
         <div class="container">
-          <p class="eyebrow" data-i18n="feat_eyebrow">Why Aixuno Watermark</p>
-          <h2 data-i18n="feat_title">Precise removal, honest processing</h2>
+          <p class="eyebrow" data-i18n="feat_eyebrow">Aixuno Watermark が選ばれる理由</p>
+          <h2 data-i18n="feat_title">正確な削除と、透明な処理</h2>
           <div class="cards-grid">
-            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 5h16v14H4zM8 9h8v6H8z"/></svg></div><h3 data-i18n="feat1_title">Three removal methods</h3><p data-i18n="feat1_desc"></p></div>
-            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg></div><h3 data-i18n="feat2_title">Multiple boxes</h3><p data-i18n="feat2_desc"></p></div>
-            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-2 6 6 4-6 4V8Z"/></svg></div><h3 data-i18n="feat3_title">Server-side ffmpeg</h3><p data-i18n="feat3_desc"></p></div>
-            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 12h4v8H4zM10 6h4v14h-4zM16 10h4v10h-4z"/></svg></div><h3 data-i18n="feat4_title">Progress you can see</h3><p data-i18n="feat4_desc"></p></div>
-            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z"/></svg></div><h3 data-i18n="feat5_title">Private by default</h3><p data-i18n="feat5_desc"></p></div>
-            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 5v5.3l4 2.4-1 1.7-5-3V7h2Z"/></svg></div><h3 data-i18n="feat6_title">Copyright-first design</h3><p data-i18n="feat6_desc"></p></div>
+            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 5h16v14H4zM8 9h8v6H8z"/></svg></div><h3 data-i18n="feat1_title">3つの削除方法</h3><p data-i18n="feat1_desc">修復・ぼかし・クロップが、淡い隅のロゴから複雑な動的ウォーターマークまで、異なるタイプをカバーします。</p></div>
+            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg></div><h3 data-i18n="feat2_title">複数範囲に対応</h3><p data-i18n="feat2_desc">一度に複数のウォーターマーク範囲を指定。各ボックスは独立したフィルターチェーンで処理されます。</p></div>
+            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-2 6 6 4-6 4V8Z"/></svg></div><h3 data-i18n="feat3_title">サーバー側 ffmpeg</h3><p data-i18n="feat3_desc">x264 CRF 18 による本物の動画処理が高画質を保ち、ブラウザでは処理しきれない大きなファイルにも対応します。</p></div>
+            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 12h4v8H4zM10 6h4v14h-4zM16 10h4v10h-4z"/></svg></div><h3 data-i18n="feat4_title">見える進行状況</h3><p data-i18n="feat4_desc">待機から完了までリアルタイム表示。ページ内プレビューと署名付きダウンロードリンク付き。</p></div>
+            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z"/></svg></div><h3 data-i18n="feat5_title">プライバシー重視</h3><p data-i18n="feat5_desc">アップロードと結果は24時間以内に自動削除。アカウントもなく、動画の追跡もありません。</p></div>
+            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 5v5.3l4 2.4-1 1.7-5-3V7h2Z"/></svg></div><h3 data-i18n="feat6_title">著作権ファーストの設計</h3><p data-i18n="feat6_desc">自分でアップロードした動画のみを処理——第三者のリンク抽出は設計上提供しません。</p></div>
           </div>
         </div>
       </section>
 
       <section class="section section--surface" id="use-cases">
         <div class="container">
-          <p class="eyebrow" data-i18n="use_eyebrow">Use cases</p>
-          <h2 data-i18n="use_title">For creators cleaning their own footage</h2>
+          <p class="eyebrow" data-i18n="use_eyebrow">活用シーン</p>
+          <h2 data-i18n="use_title">自分の素材を整理するクリエイターのために</h2>
           <div class="cards-grid">
-            <div class="usecase"><h3 data-i18n="use1_title">Old project exports</h3><p data-i18n="use1_desc"></p></div>
-            <div class="usecase"><h3 data-i18n="use2_title">Screen recordings</h3><p data-i18n="use2_desc"></p></div>
-            <div class="usecase"><h3 data-i18n="use3_title">Client deliverables</h3><p data-i18n="use3_desc"></p></div>
-            <div class="usecase"><h3 data-i18n="use4_title">Family videos</h3><p data-i18n="use4_desc"></p></div>
+            <div class="usecase"><h3 data-i18n="use1_title">昔のプロジェクト書き出し</h3><p data-i18n="use1_desc">古い編集ソフトから書き出した動画の、時代遅れのロゴやウォーターマークを削除。</p></div>
+            <div class="usecase"><h3 data-i18n="use2_title">画面収録</h3><p data-i18n="use2_desc">自分のチュートリアル録画から、ステータスバー・アプリバッジ・オーバーレイ表示をきれいに。</p></div>
+            <div class="usecase"><h3 data-i18n="use3_title">クライアント納品</h3><p data-i18n="use3_desc">ドラフトやレビュー用のウォーターマークが入った自分の素材から、きれいなマスターを作成。</p></div>
+            <div class="usecase"><h3 data-i18n="use4_title">家庭の動画</h3><p data-i18n="use4_desc">共有前の個人動画から、日付スタンプやカメラの表示を除去。</p></div>
           </div>
         </div>
       </section>
 
       <section class="section" id="guides">
         <div class="container">
-          <p class="eyebrow" data-i18n="guides_eyebrow">Learn</p>
-          <h2 data-i18n="guides_title">Watermark removal guides</h2>
-          <p class="section-sub" data-i18n="guides_sub"></p>
+          <p class="eyebrow" data-i18n="guides_eyebrow">学ぶ</p>
+          <h2 data-i18n="guides_title">ウォーターマーク削除ガイド</h2>
+          <p class="section-sub" data-i18n="guides_sub">正しい方法と範囲指定のコツで、より良い結果を。</p>
           <div class="cards-grid">
-            <a class="guide-card" href="./guides/choose-watermark-removal-method.html"><h3 data-i18n="guide1_title">Heal, blur or crop?</h3><p data-i18n="guide1_desc"></p><span class="text-link">鈫?/span></a>
-            <a class="guide-card" href="./guides/watermark-box-selection-tips.html"><h3 data-i18n="guide2_title">Box selection tips</h3><p data-i18n="guide2_desc"></p><span class="text-link">鈫?/span></a>
-            <a class="guide-card" href="./guides/static-vs-moving-watermarks.html"><h3 data-i18n="guide3_title">Static vs moving watermarks</h3><p data-i18n="guide3_desc"></p><span class="text-link">鈫?/span></a>
+            <a class="guide-card" href="./guides/choose-watermark-removal-method.html"><h3 data-i18n="guide1_title">修復、ぼかし、クロップ？</h3><p data-i18n="guide1_desc">ウォーターマークごとに適した削除方法の選び方。</p><span class="text-link">鈫?/span></a>
+            <a class="guide-card" href="./guides/watermark-box-selection-tips.html"><h3 data-i18n="guide2_title">範囲指定のコツ</h3><p data-i18n="guide2_desc">ぴったり囲む、複数範囲、よくある指定ミス。</p><span class="text-link">鈫?/span></a>
+            <a class="guide-card" href="./guides/static-vs-moving-watermarks.html"><h3 data-i18n="guide3_title">静的 vs 動的ウォーターマーク</h3><p data-i18n="guide3_desc">各方法でできること・できないこと。</p><span class="text-link">鈫?/span></a>
           </div>
-          <p class="section-more"><a class="text-link" href="./guides/index.html" data-i18n="guides_all">Browse all watermark guides</a></p>
+          <p class="section-more"><a class="text-link" href="./guides/index.html" data-i18n="guides_all">すべてのガイドを見る</a></p>
         </div>
       </section>
 
       <section class="section section--surface" id="faq">
         <div class="container">
           <p class="eyebrow" data-i18n="faq_eyebrow">FAQ</p>
-          <h2 data-i18n="faq_title">Frequently asked questions</h2>
+          <h2 data-i18n="faq_title">よくある質問</h2>
           <div class="faq-list">
-            <details class="faq-item" open><summary data-i18n="faq1_q">Is the service free?</summary><p data-i18n="faq1_a"></p></details>
-            <details class="faq-item"><summary data-i18n="faq2_q">Do you remove watermarks from TikTok or Douyin links?</summary><p data-i18n="faq2_a"></p></details>
-            <details class="faq-item"><summary data-i18n="faq3_q">Which method gives the best result?</summary><p data-i18n="faq3_a"></p></details>
-            <details class="faq-item"><summary data-i18n="faq4_q">How long does processing take?</summary><p data-i18n="faq4_a"></p></details>
-            <details class="faq-item"><summary data-i18n="faq5_q">What happens to my video?</summary><p data-i18n="faq5_a"></p></details>
-            <details class="faq-item"><summary data-i18n="faq6_q">Can it remove moving watermarks?</summary><p data-i18n="faq6_a"></p></details>
-            <details class="faq-item"><summary data-i18n="faq7_q">Does it work on mobile?</summary><p data-i18n="faq7_a"></p></details>
+            <details class="faq-item" open><summary data-i18n="faq1_q">サービスは無料ですか？</summary><p data-i18n="faq1_a">はい。Aixuno Watermark（watermark.aixuno.com）は公開当初無料で、公平利用の範囲内（動画あたり最大200MB・5分）で登録不要で使えます。</p></details>
+            <details class="faq-item"><summary data-i18n="faq2_q">TikTok や Douyin のリンクからウォーターマークを消せますか？</summary><p data-i18n="faq2_a">いいえ。直接アップロードされ、権利をお持ちの動画ファイルのみを処理します。リンクからの抽出は著作権上の問題があるため提供していません。</p></details>
+            <details class="faq-item"><summary data-i18n="faq3_q">どの方法が一番良い結果になりますか？</summary><p data-i18n="faq3_a">静的で半透明のロゴには修復が最適。複雑・動的なマークにはぼかしが安全。ウォーターマークが端にあり画角を削れるならクロップが完璧です。</p></details>
+            <details class="faq-item"><summary data-i18n="faq4_q">処理にはどのくらいかかりますか？</summary><p data-i18n="faq4_a">通常は動画の長さ程度かそれ以下です。解像度とサーバー負荷により変わります。各段階はリアルタイムの進行バーで確認できます。</p></details>
+            <details class="faq-item"><summary data-i18n="faq5_q">私の動画はどう扱われますか？</summary><p data-i18n="faq5_a">Aixuno Watermark（watermark.aixuno.com）はサーバーで一度だけ処理し、アップロードと結果はどちらも24時間以内に自動削除します。ファイルを販売・共有することはありません。</p></details>
+            <details class="faq-item"><summary data-i18n="faq6_q">動くウォーターマークも削除できますか？</summary><p data-i18n="faq6_a">部分的に可能です。動くマークにはぼかしが最も有効。修復（delogo）は静的領域向けで、動くロゴには痕跡が残ることがあります。</p></details>
+            <details class="faq-item"><summary data-i18n="faq7_q">モバイルでも使えますか？</summary><p data-i18n="faq7_a">はい。アップロード・範囲指定・ダウンロードはすべて最新のモバイルブラウザで動作します。</p></details>
           </div>
         </div>
       </section>
 
       <section class="section" id="ecosystem">
         <div class="container">
-          <p class="eyebrow" data-i18n="eco_eyebrow">Aixuno ecosystem</p>
-          <h2 data-i18n="eco_title">More free tools from Aixuno</h2>
+          <p class="eyebrow" data-i18n="eco_eyebrow">Aixuno エコシステム</p>
+          <h2 data-i18n="eco_title">Aixuno の無料ツールをもっと</h2>
           <div class="ecosystem__grid">
             <a class="ecosystem-card" style="--eco-grad:linear-gradient(135deg,#f59e0b,#f97316)" href="https://md.aixuno.com/"><span class="eco-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M6 2h9l5 5v15H6zM14 3.5V8h4.5zM8 12h8v1.6H8zm0 3.4h8V17H8z"/></svg></span><strong>Markdown Converter</strong><span>AI answers into Word, PDF and clean Markdown.</span><em>鈫?/em></a>
             <a class="ecosystem-card" style="--eco-grad:linear-gradient(135deg,#d946ef,#ec4899)" href="https://image.aixuno.com/"><span class="eco-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M19 4H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 14H5l3.5-4.5 2.5 3 3.5-4.5L19 18ZM8.5 6A1.75 1.75 0 1 1 8.5 9.5 1.75 1.75 0 0 1 8.5 6Z"/></svg></span><strong>Pixkit Image Tools</strong><span>Batch convert, resize and optimize images.</span><em>鈫?/em></a>
@@ -294,14 +293,14 @@
 
     <footer class="site-footer">
       <div class="container site-footer__inner">
-        <span>漏 2026 Aixuno 路 <span data-i18n="footer_rights">Your videos, cleaned with care.</span></span>
+        <span>漏 2026 Aixuno 路 <span data-i18n="footer_rights">あなたの動画を、丁寧に。</span></span>
         <span class="footer-links">
-          <a href="./about.html" data-i18n="footer_about">About</a>
-          <a href="./contact.html" data-i18n="footer_contact">Contact</a>
-          <a href="./privacy.html" data-i18n="footer_privacy">Privacy</a>
-          <a href="./terms.html" data-i18n="footer_terms">Terms</a>
-          <a href="./disclaimer.html" data-i18n="footer_disclaimer">Disclaimer</a>
-          <a href="./changelog.html" data-i18n="footer_changelog">Changelog</a>
+          <a href="./about.html" data-i18n="footer_about">概要</a>
+          <a href="./contact.html" data-i18n="footer_contact">お問い合わせ</a>
+          <a href="./privacy.html" data-i18n="footer_privacy">プライバシー</a>
+          <a href="./terms.html" data-i18n="footer_terms">利用規約</a>
+          <a href="./disclaimer.html" data-i18n="footer_disclaimer">免責事項</a>
+          <a href="./changelog.html" data-i18n="footer_changelog">更新履歴</a>
         </span>
         <span class="footer-sites" id="footer-sites"></span>
       </div>

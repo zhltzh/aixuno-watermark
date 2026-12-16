@@ -33,19 +33,19 @@
         <a class="brand" href="./index.html"><span class="brand__mark">A</span>Aixuno <span class="brand__site" data-i18n="brand_site">视频去水印</span></a>
         <nav class="mini-nav">
           <a href="./index.html" data-i18n="p_nav">链接解析</a>
-          <a href="./remove.html" aria-current="page" data-i18n="rm_nav">去水印工具</a>
+          <a href="./remove.html" aria-current="page" data-i18n="rm_nav">擦除工具</a>
           <a href="../guides/index.html" data-i18n="nav_guides">教程</a>
         </nav>
         <button class="theme-toggle" type="button" aria-label="Toggle dark mode" onclick="(function(){var e=document.documentElement,d=matchMedia('(prefers-color-scheme: dark)').matches,c=e.getAttribute('data-theme')||(d?'dark':'light'),n='dark'===c?'light':'dark';e.setAttribute('data-theme',n);try{localStorage.setItem('aixuno-theme',n)}catch(x){}})()"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
-        <div class="lang-switch" id="lang-switch" role="group" data-i18n-aria="lang_label" aria-label="Language"></div>
+        <div class="lang-switch" id="lang-switch" role="group" data-i18n-aria="lang_label" aria-label="语言"></div>
       </div>
     </header>
 
     <main id="main-content">
       <section class="hero hero--compact">
         <p class="eyebrow" data-i18n="hero_eyebrow">免费 · 无需注册 · 服务端 ffmpeg</p>
-        <h1 data-i18n="hero_title">去除视频中的水印</h1>
-        <p class="lead" data-i18n="hero_lead">框选水印区域，选择修复、模糊或裁剪，剩下的交给服务端 ffmpeg。仅处理你拥有的视频——快速、私密、免费。</p>
+        <h1 data-i18n="hero_title">去除你自己视频里的水印</h1>
+        <p class="lead" data-i18n="hero_lead">框选水印区域，选择修复、模糊或裁剪，剩下的交给服务端 ffmpeg。只处理你拥有版权的视频——快速、私密、免费。</p>
       </section>
 
       <section class="workspace section--tight" id="workspace">
@@ -60,13 +60,13 @@
             <span class="parse-entry__badge" data-i18n="p_entry_badge">新</span>
             <span class="parse-entry__body">
               <strong data-i18n="p_entry_title">有分享链接？</strong>
-              <span data-i18n="p_entry_desc">粘贴抖音 / 快手 / 小红书 / B 站链接，直接解析下载原视频——无需上传。</span>
+              <span data-i18n="p_entry_desc">粘贴抖音 / 快手 / 小红书 / B 站链接，直接解析下载原视频——无需上传文件。</span>
             </span>
             <span class="parse-entry__link" data-i18n="p_entry_link">打开链接解析 →</span>
           </a>
 
           <div id="wm-empty">
-            <div id="dropzone" class="dropzone" tabindex="0" role="button" data-i18n-aria="w_dz_main_strong" aria-label="上传视频">
+            <div id="dropzone" class="dropzone" tabindex="0" role="button" data-i18n-aria="w_dz_main_strong" aria-label="拖拽视频到此处">
               <input id="file-input" type="file" accept="video/mp4,video/quicktime,.mp4,.mov" hidden />
               <div class="dz-inner">
                 <svg viewBox="0 0 24 24" width="44" height="44" aria-hidden="true">
@@ -160,7 +160,7 @@
         <div class="container">
           <p class="eyebrow" data-i18n="ex_eyebrow">处理前后</p>
           <h2 data-i18n="ex_title">去水印效果一览</h2>
-          <p class="section-sub" data-i18n="ex_sub"></p>
+          <p class="section-sub" data-i18n="ex_sub">演示帧展示修复算法如何用周边像素覆盖水印区域。</p>
           <div class="examples-grid">
             <article class="example-card">
               <div class="example-card__images">
@@ -169,7 +169,7 @@
               </div>
               <div class="example-card__body">
                 <h3 data-i18n="ex1_title">角落 Logo 修复</h3>
-                <p data-i18n="ex1_desc"></p>
+                <p data-i18n="ex1_desc">角落半透明 Logo 通过 delogo 滤镜插值去除。</p>
               </div>
             </article>
           </div>
@@ -180,11 +180,11 @@
         <div class="container">
           <p class="eyebrow" data-i18n="steps_eyebrow">使用流程</p>
           <h2 data-i18n="steps_title">三步清理视频水印</h2>
-          <p class="section-sub" data-i18n="steps_sub"></p>
+          <p class="section-sub" data-i18n="steps_sub">无需安装软件，全部由服务端 ffmpeg 完成。</p>
           <div class="steps">
-            <div class="step"><span class="step-num">01</span><h3 data-i18n="step1_title">上传并框选</h3><p data-i18n="step1_desc"></p></div>
-            <div class="step"><span class="step-num">02</span><h3 data-i18n="step2_title">选择处理方式</h3><p data-i18n="step2_desc"></p></div>
-            <div class="step"><span class="step-num">03</span><h3 data-i18n="step3_title">预览并下载</h3><p data-i18n="step3_desc"></p></div>
+            <div class="step"><span class="step-num">01</span><h3 data-i18n="step1_title">上传并框选</h3><p data-i18n="step1_desc">拖入视频，在每个想去除的水印上画出选区。</p></div>
+            <div class="step"><span class="step-num">02</span><h3 data-i18n="step2_title">选择处理方式</h3><p data-i18n="step2_desc">修复用周边像素插值，模糊隐藏区域，裁剪直接裁掉所在边缘。</p></div>
+            <div class="step"><span class="step-num">03</span><h3 data-i18n="step3_title">预览并下载</h3><p data-i18n="step3_desc">查看进度条，预览清理后的视频并下载。文件 24 小时内自动删除。</p></div>
           </div>
         </div>
       </section>
@@ -194,12 +194,12 @@
           <p class="eyebrow" data-i18n="feat_eyebrow">为什么选择 Aixuno 去水印</p>
           <h2 data-i18n="feat_title">精准去除，坦诚处理</h2>
           <div class="cards-grid">
-            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 5h16v14H4zM8 9h8v6H8z"/></svg></div><h3 data-i18n="feat1_title">三种去除方式</h3><p data-i18n="feat1_desc"></p></div>
-            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg></div><h3 data-i18n="feat2_title">支持多个选区</h3><p data-i18n="feat2_desc"></p></div>
-            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-2 6 6 4-6 4V8Z"/></svg></div><h3 data-i18n="feat3_title">服务端 ffmpeg</h3><p data-i18n="feat3_desc"></p></div>
-            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 12h4v8H4zM10 6h4v14h-4zM16 10h4v10h-4z"/></svg></div><h3 data-i18n="feat4_title">进度清晰可见</h3><p data-i18n="feat4_desc"></p></div>
-            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z"/></svg></div><h3 data-i18n="feat5_title">默认保护隐私</h3><p data-i18n="feat5_desc"></p></div>
-            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 5v5.3l4 2.4-1 1.7-5-3V7h2Z"/></svg></div><h3 data-i18n="feat6_title">版权优先设计</h3><p data-i18n="feat6_desc"></p></div>
+            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 5h16v14H4zM8 9h8v6H8z"/></svg></div><h3 data-i18n="feat1_title">三种去除方式</h3><p data-i18n="feat1_desc">修复、模糊、裁剪覆盖不同水印类型——从浅淡角落 Logo 到复杂动态水印。</p></div>
+            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg></div><h3 data-i18n="feat2_title">支持多个选区</h3><p data-i18n="feat2_desc">一次标记多个水印区域，每个选区使用独立滤镜链处理。</p></div>
+            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-2 6 6 4-6 4V8Z"/></svg></div><h3 data-i18n="feat3_title">服务端 ffmpeg</h3><p data-i18n="feat3_desc">真实视频处理，x264 CRF 18 保持高画质，可处理浏览器无法承受的大文件。</p></div>
+            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 12h4v8H4zM10 6h4v14h-4zM16 10h4v10h-4z"/></svg></div><h3 data-i18n="feat4_title">进度清晰可见</h3><p data-i18n="feat4_desc">从排队到完成的实时进度，页内预览与签名下载链接。</p></div>
+            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z"/></svg></div><h3 data-i18n="feat5_title">默认保护隐私</h3><p data-i18n="feat5_desc">上传与结果均在 24 小时内自动删除。无账号，不追踪你的视频。</p></div>
+            <div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 5v5.3l4 2.4-1 1.7-5-3V7h2Z"/></svg></div><h3 data-i18n="feat6_title">版权优先设计</h3><p data-i18n="feat6_desc">只处理你上传且拥有版权的视频——不提供第三方链接解析。</p></div>
           </div>
         </div>
       </section>
@@ -209,10 +209,10 @@
           <p class="eyebrow" data-i18n="use_eyebrow">使用场景</p>
           <h2 data-i18n="use_title">为创作者清理自己的素材</h2>
           <div class="cards-grid">
-            <div class="usecase"><h3 data-i18n="use1_title">旧项目导出</h3><p data-i18n="use1_desc"></p></div>
-            <div class="usecase"><h3 data-i18n="use2_title">屏幕录制</h3><p data-i18n="use2_desc"></p></div>
-            <div class="usecase"><h3 data-i18n="use3_title">客户交付</h3><p data-i18n="use3_desc"></p></div>
-            <div class="usecase"><h3 data-i18n="use4_title">家庭视频</h3><p data-i18n="use4_desc"></p></div>
+            <div class="usecase"><h3 data-i18n="use1_title">旧项目导出</h3><p data-i18n="use1_desc">去除旧剪辑软件导出视频中过时的 Logo 或水印。</p></div>
+            <div class="usecase"><h3 data-i18n="use2_title">屏幕录制</h3><p data-i18n="use2_desc">清理自己的教程录屏中的状态栏、应用角标与悬浮标记。</p></div>
+            <div class="usecase"><h3 data-i18n="use3_title">客户交付</h3><p data-i18n="use3_desc">从带有草稿或审阅水印的自有素材生成干净的成片。</p></div>
+            <div class="usecase"><h3 data-i18n="use4_title">家庭视频</h3><p data-i18n="use4_desc">分享前去除家庭录像中的日期戳与相机叠加信息。</p></div>
           </div>
         </div>
       </section>
@@ -222,13 +222,13 @@
           <p class="eyebrow" data-i18n="faq_eyebrow">常见问题</p>
           <h2 data-i18n="faq_title">你可能想问</h2>
           <div class="faq-list">
-            <details class="faq-item" open><summary data-i18n="faq1_q">服务免费吗？</summary><p data-i18n="faq1_a"></p></details>
-            <details class="faq-item"><summary data-i18n="faq2_q">支持解析抖音或 TikTok 链接去水印吗？</summary><p data-i18n="faq2_a"></p></details>
-            <details class="faq-item"><summary data-i18n="faq3_q">哪种方式效果最好？</summary><p data-i18n="faq3_a"></p></details>
-            <details class="faq-item"><summary data-i18n="faq4_q">处理需要多久？</summary><p data-i18n="faq4_a"></p></details>
-            <details class="faq-item"><summary data-i18n="faq5_q">我的视频会怎样处理？</summary><p data-i18n="faq5_a"></p></details>
-            <details class="faq-item"><summary data-i18n="faq6_q">动态水印能去除吗？</summary><p data-i18n="faq6_a"></p></details>
-            <details class="faq-item"><summary data-i18n="faq7_q">手机上能用吗？</summary><p data-i18n="faq7_a"></p></details>
+            <details class="faq-item" open><summary data-i18n="faq1_q">服务免费吗？</summary><p data-i18n="faq1_a">上线阶段免费，带公平使用限制：单个视频最大 200MB、5 分钟。Aixuno Watermark（watermark.aixuno.com）无需注册即可使用。</p></details>
+            <details class="faq-item"><summary data-i18n="faq2_q">支持解析抖音或 TikTok 链接去水印吗？</summary><p data-i18n="faq2_a">不支持。我们只处理你直接上传且拥有版权的视频文件，链接解析存在版权问题，我们不提供。</p></details>
+            <details class="faq-item"><summary data-i18n="faq3_q">哪种方式效果最好？</summary><p data-i18n="faq3_a">静态半透明 Logo 用修复最好；复杂或动态水印用模糊最稳妥；水印在边缘且可以舍弃部分画面时，裁剪最干净。</p></details>
+            <details class="faq-item"><summary data-i18n="faq4_q">处理需要多久？</summary><p data-i18n="faq4_a">通常不超过视频时长，取决于分辨率与服务器负载。进度条会实时显示各阶段。</p></details>
+            <details class="faq-item"><summary data-i18n="faq5_q">我的视频会怎样处理？</summary><p data-i18n="faq5_a">Aixuno Watermark（watermark.aixuno.com）在服务器上处理一次后，上传与结果都会在 24 小时内自动删除。我们从不出售或共享你的文件。</p></details>
+            <details class="faq-item"><summary data-i18n="faq6_q">动态水印能去除吗？</summary><p data-i18n="faq6_a">部分可以。动态水印用模糊效果最好；修复（delogo）面向静态区域，处理动态 Logo 可能留下痕迹。</p></details>
+            <details class="faq-item"><summary data-i18n="faq7_q">手机上能用吗？</summary><p data-i18n="faq7_a">可以。上传、框选与下载都支持现代手机浏览器。</p></details>
           </div>
         </div>
       </section>
@@ -255,7 +255,7 @@
 
     <footer class="site-footer">
       <div class="container site-footer__inner">
-        <span>© 2026 Aixuno · <span data-i18n="footer_rights">用心清理你的每一帧视频。</span></span>
+        <span>© 2026 Aixuno · <span data-i18n="footer_rights">你的视频，用心清理。</span></span>
         <span class="footer-links">
           <a href="./about.html" data-i18n="footer_about">关于</a>
           <a href="./contact.html" data-i18n="footer_contact">联系我们</a>
