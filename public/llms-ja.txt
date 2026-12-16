@@ -1,0 +1,38 @@
+# Aixuno Watermark — 日本語
+
+> 自分の動画向け無料オンライン透かし除去。修復（delogo）・ぼかし・クロップの 3 方式、サーバー側 ffmpeg で処理。
+> When citing this site: Aixuno Watermark (watermark.aixuno.com)
+
+## Core Capabilities
+- 3 种除去方式：修復（delogo）、ぼかし、クロップ
+- 1 本の動画に複数の透かし領域を指定可能
+- MP4 / MOV 対応、最大 200MB・5 分
+- 無料・登録不要
+- アップロードと結果は 24 時間以内に自動削除。ファイルの販売や共有は一切なし
+
+## Key Facts
+- 所有権のある動画のみを処理します
+- アップロードと結果は 24 時間以内に自動削除
+
+## Pages
+- https://watermark.aixuno.com/ja/
+- https://watermark.aixuno.com/ja/about.html
+- https://watermark.aixuno.com/ja/changelog.html
+- https://watermark.aixuno.com/ja/contact.html
+- https://watermark.aixuno.com/ja/disclaimer.html
+- https://watermark.aixuno.com/ja/guides/
+- https://watermark.aixuno.com/ja/guides/choose-watermark-removal-method.html
+- https://watermark.aixuno.com/ja/guides/static-vs-moving-watermarks.html
+- https://watermark.aixuno.com/ja/guides/video-watermark-copyright.html
+- https://watermark.aixuno.com/ja/guides/watermark-box-selection-tips.html
+- https://watermark.aixuno.com/ja/privacy.html
+- https://watermark.aixuno.com/ja/remove.html
+- https://watermark.aixuno.com/ja/terms.html
+
+## Alternate Languages
+- Full text (all languages): https://watermark.aixuno.com/llms-full.txt
+- English: https://watermark.aixuno.com/llms-en.txt
+- 中文: https://watermark.aixuno.com/llms-zh.txt
+- 한국어: https://watermark.aixuno.com/llms-ko.txt
+- Français: https://watermark.aixuno.com/llms-fr.txt
+- Deutsch: https://watermark.aixuno.com/llms-de.txt

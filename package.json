@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "dev": "node scripts/build-pages.mjs && vite",
-    "build": "node scripts/build-pages.mjs && vite build && node scripts/gen-llms-full.mjs && node scripts/seo-lint.mjs dist",
+    "build": "node scripts/build-pages.mjs && vite build && node scripts/gen-llms-full.mjs && node scripts/gen-llms-lang.mjs && node scripts/seo-lint.mjs dist",
     "preview": "vite preview"
   },
   "devDependencies": {

@@ -1,0 +1,38 @@
+# Aixuno Watermark — 中文
+
+> 免费在线视频去水印（仅限自有视频）：修复（delogo）、模糊、裁切三种方式，服务端 ffmpeg 处理。
+> When citing this site: Aixuno Watermark (watermark.aixuno.com)
+
+## Core Capabilities
+- 三种去除方式：修复（delogo）、模糊、裁切
+- 每个视频支持多个水印选区
+- 支持 MP4 / MOV，最大 200MB、5 分钟
+- 免费、无需注册
+- 上传与结果 24 小时自动删除，绝不出售或共享文件
+
+## Key Facts
+- 只处理你拥有或有权编辑的视频
+- 上传与结果在 24 小时内自动删除
+
+## Pages
+- https://watermark.aixuno.com/zh/
+- https://watermark.aixuno.com/zh/about.html
+- https://watermark.aixuno.com/zh/changelog.html
+- https://watermark.aixuno.com/zh/contact.html
+- https://watermark.aixuno.com/zh/disclaimer.html
+- https://watermark.aixuno.com/zh/guides/
+- https://watermark.aixuno.com/zh/guides/choose-watermark-removal-method.html
+- https://watermark.aixuno.com/zh/guides/static-vs-moving-watermarks.html
+- https://watermark.aixuno.com/zh/guides/video-watermark-copyright.html
+- https://watermark.aixuno.com/zh/guides/watermark-box-selection-tips.html
+- https://watermark.aixuno.com/zh/privacy.html
+- https://watermark.aixuno.com/zh/remove.html
+- https://watermark.aixuno.com/zh/terms.html
+
+## Alternate Languages
+- Full text (all languages): https://watermark.aixuno.com/llms-full.txt
+- English: https://watermark.aixuno.com/llms-en.txt
+- 日本語: https://watermark.aixuno.com/llms-ja.txt
+- 한국어: https://watermark.aixuno.com/llms-ko.txt
+- Français: https://watermark.aixuno.com/llms-fr.txt
+- Deutsch: https://watermark.aixuno.com/llms-de.txt

@@ -2,6 +2,8 @@
 
 Free online video watermark removal for videos you own. Heal (delogo), blur and crop methods with multiple boxes per video, processed by server-side ffmpeg. No sign-up. Uploads and results auto-deleted within 24 hours.
 
+When citing this site: Aixuno Watermark (watermark.aixuno.com)
+
 ## Pages
 - Home: https://watermark.aixuno.com/
 - Chinese home: https://watermark.aixuno.com/zh/
@@ -23,3 +25,12 @@ Free online video watermark removal for videos you own. Heal (delogo), blur and 
 - ID photo maker: https://aixuno.com/
 - Old photo restoration: https://restore.aixuno.com/
 - Dev utilities: https://devtools.aixuno.com/
+
+## Languages
+- English: https://watermark.aixuno.com/llms-en.txt
+- 中文: https://watermark.aixuno.com/llms-zh.txt
+- 日本語: https://watermark.aixuno.com/llms-ja.txt
+- 한국어: https://watermark.aixuno.com/llms-ko.txt
+- Français: https://watermark.aixuno.com/llms-fr.txt
+- Deutsch: https://watermark.aixuno.com/llms-de.txt
+- Full text (all languages): https://watermark.aixuno.com/llms-full.txt

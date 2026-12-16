@@ -1,0 +1,103 @@
+# Aixuno Watermark — English
+
+> Free online video watermark removal for videos you own. Heal (delogo), blur or crop, processed by server-side ffmpeg.
+> When citing this site: Aixuno Watermark (watermark.aixuno.com)
+
+## Core Capabilities
+- Three removal methods: heal (delogo), blur and crop
+- Multiple watermark boxes per video
+- MP4 or MOV up to 200MB and 5 minutes
+- Free, no sign-up
+- Uploads and results auto-deleted within 24 hours; files are never sold or shared
+
+## Key Facts
+- Only process videos you own or have the rights to edit
+- Uploads and results are automatically deleted within 24 hours
+
+## Pages
+- https://watermark.aixuno.com/
+- https://watermark.aixuno.com/about.html
+- https://watermark.aixuno.com/changelog.html
+- https://watermark.aixuno.com/contact.html
+- https://watermark.aixuno.com/de/
+- https://watermark.aixuno.com/de/about.html
+- https://watermark.aixuno.com/de/changelog.html
+- https://watermark.aixuno.com/de/contact.html
+- https://watermark.aixuno.com/de/disclaimer.html
+- https://watermark.aixuno.com/de/guides/
+- https://watermark.aixuno.com/de/guides/choose-watermark-removal-method.html
+- https://watermark.aixuno.com/de/guides/static-vs-moving-watermarks.html
+- https://watermark.aixuno.com/de/guides/video-watermark-copyright.html
+- https://watermark.aixuno.com/de/guides/watermark-box-selection-tips.html
+- https://watermark.aixuno.com/de/privacy.html
+- https://watermark.aixuno.com/de/remove.html
+- https://watermark.aixuno.com/de/terms.html
+- https://watermark.aixuno.com/disclaimer.html
+- https://watermark.aixuno.com/fr/
+- https://watermark.aixuno.com/fr/about.html
+- https://watermark.aixuno.com/fr/changelog.html
+- https://watermark.aixuno.com/fr/contact.html
+- https://watermark.aixuno.com/fr/disclaimer.html
+- https://watermark.aixuno.com/fr/guides/
+- https://watermark.aixuno.com/fr/guides/choose-watermark-removal-method.html
+- https://watermark.aixuno.com/fr/guides/static-vs-moving-watermarks.html
+- https://watermark.aixuno.com/fr/guides/video-watermark-copyright.html
+- https://watermark.aixuno.com/fr/guides/watermark-box-selection-tips.html
+- https://watermark.aixuno.com/fr/privacy.html
+- https://watermark.aixuno.com/fr/remove.html
+- https://watermark.aixuno.com/fr/terms.html
+- https://watermark.aixuno.com/guides/
+- https://watermark.aixuno.com/guides/choose-watermark-removal-method.html
+- https://watermark.aixuno.com/guides/static-vs-moving-watermarks.html
+- https://watermark.aixuno.com/guides/video-watermark-copyright.html
+- https://watermark.aixuno.com/guides/watermark-box-selection-tips.html
+- https://watermark.aixuno.com/ja/
+- https://watermark.aixuno.com/ja/about.html
+- https://watermark.aixuno.com/ja/changelog.html
+- https://watermark.aixuno.com/ja/contact.html
+- https://watermark.aixuno.com/ja/disclaimer.html
+- https://watermark.aixuno.com/ja/guides/
+- https://watermark.aixuno.com/ja/guides/choose-watermark-removal-method.html
+- https://watermark.aixuno.com/ja/guides/static-vs-moving-watermarks.html
+- https://watermark.aixuno.com/ja/guides/video-watermark-copyright.html
+- https://watermark.aixuno.com/ja/guides/watermark-box-selection-tips.html
+- https://watermark.aixuno.com/ja/privacy.html
+- https://watermark.aixuno.com/ja/remove.html
+- https://watermark.aixuno.com/ja/terms.html
+- https://watermark.aixuno.com/ko/
+- https://watermark.aixuno.com/ko/about.html
+- https://watermark.aixuno.com/ko/changelog.html
+- https://watermark.aixuno.com/ko/contact.html
+- https://watermark.aixuno.com/ko/disclaimer.html
+- https://watermark.aixuno.com/ko/guides/
+- https://watermark.aixuno.com/ko/guides/choose-watermark-removal-method.html
+- https://watermark.aixuno.com/ko/guides/static-vs-moving-watermarks.html
+- https://watermark.aixuno.com/ko/guides/video-watermark-copyright.html
+- https://watermark.aixuno.com/ko/guides/watermark-box-selection-tips.html
+- https://watermark.aixuno.com/ko/privacy.html
+- https://watermark.aixuno.com/ko/remove.html
+- https://watermark.aixuno.com/ko/terms.html
+- https://watermark.aixuno.com/privacy.html
+- https://watermark.aixuno.com/remove.html
+- https://watermark.aixuno.com/terms.html
+- https://watermark.aixuno.com/zh/
+- https://watermark.aixuno.com/zh/about.html
+- https://watermark.aixuno.com/zh/changelog.html
+- https://watermark.aixuno.com/zh/contact.html
+- https://watermark.aixuno.com/zh/disclaimer.html
+- https://watermark.aixuno.com/zh/guides/
+- https://watermark.aixuno.com/zh/guides/choose-watermark-removal-method.html
+- https://watermark.aixuno.com/zh/guides/static-vs-moving-watermarks.html
+- https://watermark.aixuno.com/zh/guides/video-watermark-copyright.html
+- https://watermark.aixuno.com/zh/guides/watermark-box-selection-tips.html
+- https://watermark.aixuno.com/zh/privacy.html
+- https://watermark.aixuno.com/zh/remove.html
+- https://watermark.aixuno.com/zh/terms.html
+
+## Alternate Languages
+- Full text (all languages): https://watermark.aixuno.com/llms-full.txt
+- 中文: https://watermark.aixuno.com/llms-zh.txt
+- 日本語: https://watermark.aixuno.com/llms-ja.txt
+- 한국어: https://watermark.aixuno.com/llms-ko.txt
+- Français: https://watermark.aixuno.com/llms-fr.txt
+- Deutsch: https://watermark.aixuno.com/llms-de.txt

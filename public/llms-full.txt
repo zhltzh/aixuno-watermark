@@ -3,161 +3,161 @@
 > Free online video watermark remover: mark the watermark area, choose heal, blur or crop, and server-side ffmpeg cleans your video. For videos you own — no sign-up, uploads and results auto-deleted within 24 hours.
 > Full text of every public page on https://watermark.aixuno.com, generated for language models.
 > The condensed index is at https://watermark.aixuno.com/llms.txt.
-> Generated 2026-12-15. 148 pages (English, Chinese zh/, Japanese ja/, Korean ko/, French fr/ and German de/ editions).
+> Generated 2026-12-16. 148 pages (English, Chinese zh/, Japanese ja/, Korean ko/, French fr/ and German de/ editions).
 
 ## Contents
 
-- [About Aixuno Watermark | Aixuno Watermark](https://watermark.aixuno.com/about.html)
+- [About Aixuno Watermark | Aixuno](https://watermark.aixuno.com/about.html)
 - [https://watermark.aixuno.com/baidu_verify_codeva-vi7uthga3h.html](https://watermark.aixuno.com/baidu_verify_codeva-vi7uthga3h.html)
-- [Changelog | Aixuno Watermark](https://watermark.aixuno.com/changelog.html)
-- [Contact Us | Aixuno Watermark](https://watermark.aixuno.com/contact.html)
-- [Über Aixuno Watermark | Aixuno Watermark](https://watermark.aixuno.com/de/about.html)
-- [Änderungsprotokoll | Aixuno Watermark](https://watermark.aixuno.com/de/changelog.html)
-- [Kontakt | Aixuno Watermark](https://watermark.aixuno.com/de/contact.html)
-- [Haftungsausschluss | Aixuno Watermark](https://watermark.aixuno.com/de/disclaimer.html)
-- [Heilung, Weichzeichnen oder Zuschneiden? Die richtige Methode wählen | Aixuno Watermark](https://watermark.aixuno.com/de/guides/choose-watermark-removal-method.html)
-- [Anleitungen zur Wasserzeichen-Entfernung | Aixuno Watermark](https://watermark.aixuno.com/de/guides/)
-- [Statische vs. bewegte Wasserzeichen: Was Sie erwarten können | Aixuno Watermark](https://watermark.aixuno.com/de/guides/static-vs-moving-watermarks.html)
-- [Urheberrecht und Wasserzeichen-Entfernung: Unsere Regeln | Aixuno Watermark](https://watermark.aixuno.com/de/guides/video-watermark-copyright.html)
-- [Tipps zur Bereichsmarkierung für sauberere Ergebnisse | Aixuno Watermark](https://watermark.aixuno.com/de/guides/watermark-box-selection-tips.html)
-- [Video-Wasserzeichen kostenlos entfernen — online löschen | Aixuno Watermark](https://watermark.aixuno.com/de/)
-- [Datenschutzerklärung | Aixuno Watermark](https://watermark.aixuno.com/de/privacy.html)
-- [Video hochladen und Wasserzeichen löschen — Heilung, Weichzeichnen oder Zuschnitt | Aixuno Watermark](https://watermark.aixuno.com/de/remove.html)
-- [Nutzungsbedingungen | Aixuno Watermark](https://watermark.aixuno.com/de/terms.html)
-- [Disclaimer | Aixuno Watermark](https://watermark.aixuno.com/disclaimer.html)
-- [À propos d’Aixuno Watermark | Aixuno Watermark](https://watermark.aixuno.com/fr/about.html)
-- [Journal des modifications | Aixuno Watermark](https://watermark.aixuno.com/fr/changelog.html)
-- [Nous contacter | Aixuno Watermark](https://watermark.aixuno.com/fr/contact.html)
-- [Avertissement | Aixuno Watermark](https://watermark.aixuno.com/fr/disclaimer.html)
-- [Réparation, flou ou recadrage ? Choisir sa méthode de suppression | Aixuno Watermark](https://watermark.aixuno.com/fr/guides/choose-watermark-removal-method.html)
-- [Guides de suppression de filigrane | Aixuno Watermark](https://watermark.aixuno.com/fr/guides/)
-- [Filigranes statiques ou animés : à quoi vous attendre | Aixuno Watermark](https://watermark.aixuno.com/fr/guides/static-vs-moving-watermarks.html)
-- [Droit d’auteur et suppression de filigrane : nos règles | Aixuno Watermark](https://watermark.aixuno.com/fr/guides/video-watermark-copyright.html)
-- [Conseils de tracé pour une suppression plus propre | Aixuno Watermark](https://watermark.aixuno.com/fr/guides/watermark-box-selection-tips.html)
-- [Suppression de filigrane vidéo gratuite — effacez en ligne | Aixuno Watermark](https://watermark.aixuno.com/fr/)
-- [Politique de confidentialité | Aixuno Watermark](https://watermark.aixuno.com/fr/privacy.html)
-- [Téléversez une vidéo et effacez les filigranes — réparation, flou ou recadrage | Aixuno Watermark](https://watermark.aixuno.com/fr/remove.html)
-- [Conditions d’utilisation | Aixuno Watermark](https://watermark.aixuno.com/fr/terms.html)
-- [Heal, Blur or Crop? Choosing a Watermark Removal Method | Aixuno Watermark](https://watermark.aixuno.com/guides/choose-watermark-removal-method.html)
-- [Watermark Removal Guides | Aixuno Watermark](https://watermark.aixuno.com/guides/)
-- [Static vs Moving Watermarks: What to Expect | Aixuno Watermark](https://watermark.aixuno.com/guides/static-vs-moving-watermarks.html)
-- [Copyright and Watermark Removal: The Rules We Follow | Aixuno Watermark](https://watermark.aixuno.com/guides/video-watermark-copyright.html)
-- [Box Selection Tips for Cleaner Watermark Removal | Aixuno Watermark](https://watermark.aixuno.com/guides/watermark-box-selection-tips.html)
+- [Changelog | Aixuno](https://watermark.aixuno.com/changelog.html)
+- [Contact Us | Aixuno](https://watermark.aixuno.com/contact.html)
+- [Über Aixuno Watermark | Aixuno](https://watermark.aixuno.com/de/about.html)
+- [Änderungsprotokoll | Aixuno](https://watermark.aixuno.com/de/changelog.html)
+- [Kontakt | Aixuno](https://watermark.aixuno.com/de/contact.html)
+- [Haftungsausschluss | Aixuno](https://watermark.aixuno.com/de/disclaimer.html)
+- [Heilung, Weichzeichnen oder Zuschneiden? Richtige Wahl | Aixuno](https://watermark.aixuno.com/de/guides/choose-watermark-removal-method.html)
+- [Anleitungen zur Wasserzeichen-Entfernung | Aixuno](https://watermark.aixuno.com/de/guides/)
+- [Statische vs. bewegte Wasserzeichen: Was Sie erwarten können | Aixuno](https://watermark.aixuno.com/de/guides/static-vs-moving-watermarks.html)
+- [Urheberrecht und Wasserzeichen-Entfernung: Unsere Regeln | Aixuno](https://watermark.aixuno.com/de/guides/video-watermark-copyright.html)
+- [Tipps zur Bereichsmarkierung für sauberere Ergebnisse | Aixuno](https://watermark.aixuno.com/de/guides/watermark-box-selection-tips.html)
+- [Video-Wasserzeichen kostenlos entfernen — online | Aixuno](https://watermark.aixuno.com/de/)
+- [Datenschutzerklärung | Aixuno](https://watermark.aixuno.com/de/privacy.html)
+- [Wasserzeichen löschen — Heilung, Weichzeichnen oder Zuschnitt | Aixuno](https://watermark.aixuno.com/de/remove.html)
+- [Nutzungsbedingungen | Aixuno](https://watermark.aixuno.com/de/terms.html)
+- [Disclaimer | Aixuno](https://watermark.aixuno.com/disclaimer.html)
+- [À propos d’Aixuno Watermark | Aixuno](https://watermark.aixuno.com/fr/about.html)
+- [Journal des modifications | Aixuno](https://watermark.aixuno.com/fr/changelog.html)
+- [Nous contacter | Aixuno](https://watermark.aixuno.com/fr/contact.html)
+- [Avertissement | Aixuno](https://watermark.aixuno.com/fr/disclaimer.html)
+- [Réparation, flou ou recadrage ? Bien choisir | Aixuno](https://watermark.aixuno.com/fr/guides/choose-watermark-removal-method.html)
+- [Guides de suppression de filigrane | Aixuno](https://watermark.aixuno.com/fr/guides/)
+- [Filigranes statiques ou animés : à quoi vous attendre | Aixuno](https://watermark.aixuno.com/fr/guides/static-vs-moving-watermarks.html)
+- [Droit d’auteur et suppression de filigrane : nos règles | Aixuno](https://watermark.aixuno.com/fr/guides/video-watermark-copyright.html)
+- [Conseils de tracé pour une suppression plus propre | Aixuno](https://watermark.aixuno.com/fr/guides/watermark-box-selection-tips.html)
+- [Suppression de filigrane vidéo gratuite — en ligne | Aixuno](https://watermark.aixuno.com/fr/)
+- [Politique de confidentialité | Aixuno](https://watermark.aixuno.com/fr/privacy.html)
+- [Effacez les filigranes vidéo — réparation, flou ou recadrage | Aixuno](https://watermark.aixuno.com/fr/remove.html)
+- [Conditions d’utilisation | Aixuno](https://watermark.aixuno.com/fr/terms.html)
+- [Heal, Blur or Crop? Choosing a Removal Method | Aixuno](https://watermark.aixuno.com/guides/choose-watermark-removal-method.html)
+- [Watermark Removal Guides | Aixuno](https://watermark.aixuno.com/guides/)
+- [Static vs Moving Watermarks: What to Expect | Aixuno](https://watermark.aixuno.com/guides/static-vs-moving-watermarks.html)
+- [Copyright and Watermark Removal: Our Rules | Aixuno](https://watermark.aixuno.com/guides/video-watermark-copyright.html)
+- [Box Selection Tips for Cleaner Watermark Removal | Aixuno](https://watermark.aixuno.com/guides/watermark-box-selection-tips.html)
 - [Free Video Watermark Remover — Erase Watermarks Online | Aixuno](https://watermark.aixuno.com/)
-- [Aixuno Watermark について | Aixuno Watermark](https://watermark.aixuno.com/ja/about.html)
-- [更新履歴 | Aixuno Watermark](https://watermark.aixuno.com/ja/changelog.html)
-- [お問い合わせ | Aixuno Watermark](https://watermark.aixuno.com/ja/contact.html)
-- [免責事項 | Aixuno Watermark](https://watermark.aixuno.com/ja/disclaimer.html)
-- [修復、ぼかし、クロップ？ウォーターマーク削除方法の選び方 | Aixuno Watermark](https://watermark.aixuno.com/ja/guides/choose-watermark-removal-method.html)
-- [ウォーターマーク削除ガイド | Aixuno Watermark](https://watermark.aixuno.com/ja/guides/)
-- [静的 vs 動的ウォーターマーク：期待できる効果 | Aixuno Watermark](https://watermark.aixuno.com/ja/guides/static-vs-moving-watermarks.html)
-- [著作権とウォーターマーク削除：私たちが守るルール | Aixuno Watermark](https://watermark.aixuno.com/ja/guides/video-watermark-copyright.html)
-- [よりきれいに消すための範囲指定のコツ | Aixuno Watermark](https://watermark.aixuno.com/ja/guides/watermark-box-selection-tips.html)
+- [Aixuno Watermark について | Aixuno](https://watermark.aixuno.com/ja/about.html)
+- [更新履歴 | Aixuno](https://watermark.aixuno.com/ja/changelog.html)
+- [お問い合わせ | Aixuno](https://watermark.aixuno.com/ja/contact.html)
+- [免責事項 | Aixuno](https://watermark.aixuno.com/ja/disclaimer.html)
+- [修復、ぼかし、クロップ？ウォーターマーク削除方法の選び方 | Aixuno](https://watermark.aixuno.com/ja/guides/choose-watermark-removal-method.html)
+- [ウォーターマーク削除ガイド | Aixuno](https://watermark.aixuno.com/ja/guides/)
+- [静的 vs 動的ウォーターマーク：期待できる効果 | Aixuno](https://watermark.aixuno.com/ja/guides/static-vs-moving-watermarks.html)
+- [著作権とウォーターマーク削除：私たちが守るルール | Aixuno](https://watermark.aixuno.com/ja/guides/video-watermark-copyright.html)
+- [よりきれいに消すための範囲指定のコツ | Aixuno](https://watermark.aixuno.com/ja/guides/watermark-box-selection-tips.html)
 - [動画ウォーターマーク削除 無料 — アップロードして消す | Aixuno Watermark](https://watermark.aixuno.com/ja/)
-- [プライバシーポリシー | Aixuno Watermark](https://watermark.aixuno.com/ja/privacy.html)
+- [プライバシーポリシー | Aixuno](https://watermark.aixuno.com/ja/privacy.html)
 - [動画をアップロードしてウォーターマークを消す — 修復・ぼかし・クロップ | Aixuno Watermark](https://watermark.aixuno.com/ja/remove.html)
-- [利用規約 | Aixuno Watermark](https://watermark.aixuno.com/ja/terms.html)
-- [Aixuno Watermark 소개 | Aixuno Watermark](https://watermark.aixuno.com/ko/about.html)
-- [업데이트 내역 | Aixuno Watermark](https://watermark.aixuno.com/ko/changelog.html)
-- [문의하기 | Aixuno Watermark](https://watermark.aixuno.com/ko/contact.html)
-- [면책조항 | Aixuno Watermark](https://watermark.aixuno.com/ko/disclaimer.html)
-- [복원, 블러, 크롭? 워터마크 제거 방식 고르기 | Aixuno Watermark](https://watermark.aixuno.com/ko/guides/choose-watermark-removal-method.html)
-- [워터마크 제거 가이드 | Aixuno Watermark](https://watermark.aixuno.com/ko/guides/)
-- [정적 vs 동적 워터마크: 결과 예상하기 | Aixuno Watermark](https://watermark.aixuno.com/ko/guides/static-vs-moving-watermarks.html)
-- [저작권과 워터마크 제거: 우리가 지키는 규칙 | Aixuno Watermark](https://watermark.aixuno.com/ko/guides/video-watermark-copyright.html)
-- [더 깔끔한 워터마크 제거를 위한 영역 표시 요령 | Aixuno Watermark](https://watermark.aixuno.com/ko/guides/watermark-box-selection-tips.html)
+- [利用規約 | Aixuno](https://watermark.aixuno.com/ja/terms.html)
+- [Aixuno Watermark 소개 | Aixuno](https://watermark.aixuno.com/ko/about.html)
+- [업데이트 내역 | Aixuno](https://watermark.aixuno.com/ko/changelog.html)
+- [문의하기 | Aixuno](https://watermark.aixuno.com/ko/contact.html)
+- [면책조항 | Aixuno](https://watermark.aixuno.com/ko/disclaimer.html)
+- [복원, 블러, 크롭? 워터마크 제거 방식 고르기 | Aixuno](https://watermark.aixuno.com/ko/guides/choose-watermark-removal-method.html)
+- [워터마크 제거 가이드 | Aixuno](https://watermark.aixuno.com/ko/guides/)
+- [정적 vs 동적 워터마크: 결과 예상하기 | Aixuno](https://watermark.aixuno.com/ko/guides/static-vs-moving-watermarks.html)
+- [저작권과 워터마크 제거: 우리가 지키는 규칙 | Aixuno](https://watermark.aixuno.com/ko/guides/video-watermark-copyright.html)
+- [더 깔끔한 워터마크 제거를 위한 영역 표시 요령 | Aixuno](https://watermark.aixuno.com/ko/guides/watermark-box-selection-tips.html)
 - [영상 워터마크 제거 무료 — 업로드 후 지우기 | Aixuno Watermark](https://watermark.aixuno.com/ko/)
-- [개인정보처리방침 | Aixuno Watermark](https://watermark.aixuno.com/ko/privacy.html)
+- [개인정보처리방침 | Aixuno](https://watermark.aixuno.com/ko/privacy.html)
 - [영상 업로드 후 화면 워터마크 지우기 — 복원·블러·크롭 | Aixuno Watermark](https://watermark.aixuno.com/ko/remove.html)
-- [서비스 이용약관 | Aixuno Watermark](https://watermark.aixuno.com/ko/terms.html)
+- [서비스 이용약관 | Aixuno](https://watermark.aixuno.com/ko/terms.html)
 - [https://watermark.aixuno.com/og-watermark.html](https://watermark.aixuno.com/og-watermark.html)
 - [页面已迁移 | Aixuno 视频去水印](https://watermark.aixuno.com/parse.html)
-- [Privacy Policy | Aixuno Watermark](https://watermark.aixuno.com/privacy.html)
+- [Privacy Policy | Aixuno](https://watermark.aixuno.com/privacy.html)
 - [Upload Video & Erase Watermarks — Heal, Blur or Crop | Aixuno](https://watermark.aixuno.com/remove.html)
-- [Terms of Service | Aixuno Watermark](https://watermark.aixuno.com/terms.html)
-- [关于 Aixuno 视频去水印 | Aixuno Watermark](https://watermark.aixuno.com/zh/about.html)
-- [更新日志 | Aixuno Watermark](https://watermark.aixuno.com/zh/changelog.html)
-- [联系我们 | Aixuno Watermark](https://watermark.aixuno.com/zh/contact.html)
-- [免责声明 | Aixuno Watermark](https://watermark.aixuno.com/zh/disclaimer.html)
-- [修复、模糊还是裁剪？去水印方式怎么选 | Aixuno Watermark](https://watermark.aixuno.com/zh/guides/choose-watermark-removal-method.html)
-- [去水印教程 | Aixuno Watermark](https://watermark.aixuno.com/zh/guides/)
-- [静态与动态水印：效果预期 | Aixuno Watermark](https://watermark.aixuno.com/zh/guides/static-vs-moving-watermarks.html)
-- [去水印与版权：我们遵守的规则 | Aixuno Watermark](https://watermark.aixuno.com/zh/guides/video-watermark-copyright.html)
-- [框选技巧，让去水印更干净 | Aixuno Watermark](https://watermark.aixuno.com/zh/guides/watermark-box-selection-tips.html)
+- [Terms of Service | Aixuno](https://watermark.aixuno.com/terms.html)
+- [关于 Aixuno 视频去水印 | Aixuno](https://watermark.aixuno.com/zh/about.html)
+- [更新日志 | Aixuno](https://watermark.aixuno.com/zh/changelog.html)
+- [联系我们 | Aixuno](https://watermark.aixuno.com/zh/contact.html)
+- [免责声明 | Aixuno](https://watermark.aixuno.com/zh/disclaimer.html)
+- [修复、模糊还是裁剪？去水印方式怎么选 | Aixuno](https://watermark.aixuno.com/zh/guides/choose-watermark-removal-method.html)
+- [去水印教程 | Aixuno](https://watermark.aixuno.com/zh/guides/)
+- [静态与动态水印：效果预期 | Aixuno](https://watermark.aixuno.com/zh/guides/static-vs-moving-watermarks.html)
+- [去水印与版权：我们遵守的规则 | Aixuno](https://watermark.aixuno.com/zh/guides/video-watermark-copyright.html)
+- [框选技巧，让去水印更干净 | Aixuno](https://watermark.aixuno.com/zh/guides/watermark-box-selection-tips.html)
 - [视频去水印在线免费 — 修复、模糊、裁剪 | Aixuno 视频去水印](https://watermark.aixuno.com/zh/)
 - [页面已迁移 | Aixuno 视频去水印](https://watermark.aixuno.com/zh/parse.html)
-- [隐私政策 | Aixuno Watermark](https://watermark.aixuno.com/zh/privacy.html)
+- [隐私政策 | Aixuno](https://watermark.aixuno.com/zh/privacy.html)
 - [视频去水印工具 — 修复、模糊、裁剪 | Aixuno 视频去水印](https://watermark.aixuno.com/zh/remove.html)
-- [服务条款 | Aixuno Watermark](https://watermark.aixuno.com/zh/terms.html)
-- [关于 Aixuno 视频去水印 | Aixuno Watermark](https://watermark.aixuno.com/zh/about.html)
-- [更新日志 | Aixuno Watermark](https://watermark.aixuno.com/zh/changelog.html)
-- [联系我们 | Aixuno Watermark](https://watermark.aixuno.com/zh/contact.html)
-- [免责声明 | Aixuno Watermark](https://watermark.aixuno.com/zh/disclaimer.html)
-- [修复、模糊还是裁剪？去水印方式怎么选 | Aixuno Watermark](https://watermark.aixuno.com/zh/guides/choose-watermark-removal-method.html)
-- [去水印教程 | Aixuno Watermark](https://watermark.aixuno.com/zh/guides/)
-- [静态与动态水印：效果预期 | Aixuno Watermark](https://watermark.aixuno.com/zh/guides/static-vs-moving-watermarks.html)
-- [去水印与版权：我们遵守的规则 | Aixuno Watermark](https://watermark.aixuno.com/zh/guides/video-watermark-copyright.html)
-- [框选技巧，让去水印更干净 | Aixuno Watermark](https://watermark.aixuno.com/zh/guides/watermark-box-selection-tips.html)
+- [服务条款 | Aixuno](https://watermark.aixuno.com/zh/terms.html)
+- [关于 Aixuno 视频去水印 | Aixuno](https://watermark.aixuno.com/zh/about.html)
+- [更新日志 | Aixuno](https://watermark.aixuno.com/zh/changelog.html)
+- [联系我们 | Aixuno](https://watermark.aixuno.com/zh/contact.html)
+- [免责声明 | Aixuno](https://watermark.aixuno.com/zh/disclaimer.html)
+- [修复、模糊还是裁剪？去水印方式怎么选 | Aixuno](https://watermark.aixuno.com/zh/guides/choose-watermark-removal-method.html)
+- [去水印教程 | Aixuno](https://watermark.aixuno.com/zh/guides/)
+- [静态与动态水印：效果预期 | Aixuno](https://watermark.aixuno.com/zh/guides/static-vs-moving-watermarks.html)
+- [去水印与版权：我们遵守的规则 | Aixuno](https://watermark.aixuno.com/zh/guides/video-watermark-copyright.html)
+- [框选技巧，让去水印更干净 | Aixuno](https://watermark.aixuno.com/zh/guides/watermark-box-selection-tips.html)
 - [视频去水印在线免费 — 修复、模糊、裁剪 | Aixuno 视频去水印](https://watermark.aixuno.com/zh/)
 - [页面已迁移 | Aixuno 视频去水印](https://watermark.aixuno.com/zh/parse.html)
-- [隐私政策 | Aixuno Watermark](https://watermark.aixuno.com/zh/privacy.html)
+- [隐私政策 | Aixuno](https://watermark.aixuno.com/zh/privacy.html)
 - [视频去水印工具 — 修复、模糊、裁剪 | Aixuno 视频去水印](https://watermark.aixuno.com/zh/remove.html)
-- [服务条款 | Aixuno Watermark](https://watermark.aixuno.com/zh/terms.html)
-- [Aixuno Watermark について | Aixuno Watermark](https://watermark.aixuno.com/ja/about.html)
-- [更新履歴 | Aixuno Watermark](https://watermark.aixuno.com/ja/changelog.html)
-- [お問い合わせ | Aixuno Watermark](https://watermark.aixuno.com/ja/contact.html)
-- [免責事項 | Aixuno Watermark](https://watermark.aixuno.com/ja/disclaimer.html)
-- [修復、ぼかし、クロップ？ウォーターマーク削除方法の選び方 | Aixuno Watermark](https://watermark.aixuno.com/ja/guides/choose-watermark-removal-method.html)
-- [ウォーターマーク削除ガイド | Aixuno Watermark](https://watermark.aixuno.com/ja/guides/)
-- [静的 vs 動的ウォーターマーク：期待できる効果 | Aixuno Watermark](https://watermark.aixuno.com/ja/guides/static-vs-moving-watermarks.html)
-- [著作権とウォーターマーク削除：私たちが守るルール | Aixuno Watermark](https://watermark.aixuno.com/ja/guides/video-watermark-copyright.html)
-- [よりきれいに消すための範囲指定のコツ | Aixuno Watermark](https://watermark.aixuno.com/ja/guides/watermark-box-selection-tips.html)
+- [服务条款 | Aixuno](https://watermark.aixuno.com/zh/terms.html)
+- [Aixuno Watermark について | Aixuno](https://watermark.aixuno.com/ja/about.html)
+- [更新履歴 | Aixuno](https://watermark.aixuno.com/ja/changelog.html)
+- [お問い合わせ | Aixuno](https://watermark.aixuno.com/ja/contact.html)
+- [免責事項 | Aixuno](https://watermark.aixuno.com/ja/disclaimer.html)
+- [修復、ぼかし、クロップ？ウォーターマーク削除方法の選び方 | Aixuno](https://watermark.aixuno.com/ja/guides/choose-watermark-removal-method.html)
+- [ウォーターマーク削除ガイド | Aixuno](https://watermark.aixuno.com/ja/guides/)
+- [静的 vs 動的ウォーターマーク：期待できる効果 | Aixuno](https://watermark.aixuno.com/ja/guides/static-vs-moving-watermarks.html)
+- [著作権とウォーターマーク削除：私たちが守るルール | Aixuno](https://watermark.aixuno.com/ja/guides/video-watermark-copyright.html)
+- [よりきれいに消すための範囲指定のコツ | Aixuno](https://watermark.aixuno.com/ja/guides/watermark-box-selection-tips.html)
 - [動画ウォーターマーク削除 無料 — アップロードして消す | Aixuno Watermark](https://watermark.aixuno.com/ja/)
-- [プライバシーポリシー | Aixuno Watermark](https://watermark.aixuno.com/ja/privacy.html)
+- [プライバシーポリシー | Aixuno](https://watermark.aixuno.com/ja/privacy.html)
 - [動画をアップロードしてウォーターマークを消す — 修復・ぼかし・クロップ | Aixuno Watermark](https://watermark.aixuno.com/ja/remove.html)
-- [利用規約 | Aixuno Watermark](https://watermark.aixuno.com/ja/terms.html)
-- [Aixuno Watermark 소개 | Aixuno Watermark](https://watermark.aixuno.com/ko/about.html)
-- [업데이트 내역 | Aixuno Watermark](https://watermark.aixuno.com/ko/changelog.html)
-- [문의하기 | Aixuno Watermark](https://watermark.aixuno.com/ko/contact.html)
-- [면책조항 | Aixuno Watermark](https://watermark.aixuno.com/ko/disclaimer.html)
-- [복원, 블러, 크롭? 워터마크 제거 방식 고르기 | Aixuno Watermark](https://watermark.aixuno.com/ko/guides/choose-watermark-removal-method.html)
-- [워터마크 제거 가이드 | Aixuno Watermark](https://watermark.aixuno.com/ko/guides/)
-- [정적 vs 동적 워터마크: 결과 예상하기 | Aixuno Watermark](https://watermark.aixuno.com/ko/guides/static-vs-moving-watermarks.html)
-- [저작권과 워터마크 제거: 우리가 지키는 규칙 | Aixuno Watermark](https://watermark.aixuno.com/ko/guides/video-watermark-copyright.html)
-- [더 깔끔한 워터마크 제거를 위한 영역 표시 요령 | Aixuno Watermark](https://watermark.aixuno.com/ko/guides/watermark-box-selection-tips.html)
+- [利用規約 | Aixuno](https://watermark.aixuno.com/ja/terms.html)
+- [Aixuno Watermark 소개 | Aixuno](https://watermark.aixuno.com/ko/about.html)
+- [업데이트 내역 | Aixuno](https://watermark.aixuno.com/ko/changelog.html)
+- [문의하기 | Aixuno](https://watermark.aixuno.com/ko/contact.html)
+- [면책조항 | Aixuno](https://watermark.aixuno.com/ko/disclaimer.html)
+- [복원, 블러, 크롭? 워터마크 제거 방식 고르기 | Aixuno](https://watermark.aixuno.com/ko/guides/choose-watermark-removal-method.html)
+- [워터마크 제거 가이드 | Aixuno](https://watermark.aixuno.com/ko/guides/)
+- [정적 vs 동적 워터마크: 결과 예상하기 | Aixuno](https://watermark.aixuno.com/ko/guides/static-vs-moving-watermarks.html)
+- [저작권과 워터마크 제거: 우리가 지키는 규칙 | Aixuno](https://watermark.aixuno.com/ko/guides/video-watermark-copyright.html)
+- [더 깔끔한 워터마크 제거를 위한 영역 표시 요령 | Aixuno](https://watermark.aixuno.com/ko/guides/watermark-box-selection-tips.html)
 - [영상 워터마크 제거 무료 — 업로드 후 지우기 | Aixuno Watermark](https://watermark.aixuno.com/ko/)
-- [개인정보처리방침 | Aixuno Watermark](https://watermark.aixuno.com/ko/privacy.html)
+- [개인정보처리방침 | Aixuno](https://watermark.aixuno.com/ko/privacy.html)
 - [영상 업로드 후 화면 워터마크 지우기 — 복원·블러·크롭 | Aixuno Watermark](https://watermark.aixuno.com/ko/remove.html)
-- [서비스 이용약관 | Aixuno Watermark](https://watermark.aixuno.com/ko/terms.html)
-- [À propos d’Aixuno Watermark | Aixuno Watermark](https://watermark.aixuno.com/fr/about.html)
-- [Journal des modifications | Aixuno Watermark](https://watermark.aixuno.com/fr/changelog.html)
-- [Nous contacter | Aixuno Watermark](https://watermark.aixuno.com/fr/contact.html)
-- [Avertissement | Aixuno Watermark](https://watermark.aixuno.com/fr/disclaimer.html)
-- [Réparation, flou ou recadrage ? Choisir sa méthode de suppression | Aixuno Watermark](https://watermark.aixuno.com/fr/guides/choose-watermark-removal-method.html)
-- [Guides de suppression de filigrane | Aixuno Watermark](https://watermark.aixuno.com/fr/guides/)
-- [Filigranes statiques ou animés : à quoi vous attendre | Aixuno Watermark](https://watermark.aixuno.com/fr/guides/static-vs-moving-watermarks.html)
-- [Droit d’auteur et suppression de filigrane : nos règles | Aixuno Watermark](https://watermark.aixuno.com/fr/guides/video-watermark-copyright.html)
-- [Conseils de tracé pour une suppression plus propre | Aixuno Watermark](https://watermark.aixuno.com/fr/guides/watermark-box-selection-tips.html)
-- [Suppression de filigrane vidéo gratuite — effacez en ligne | Aixuno Watermark](https://watermark.aixuno.com/fr/)
-- [Politique de confidentialité | Aixuno Watermark](https://watermark.aixuno.com/fr/privacy.html)
-- [Téléversez une vidéo et effacez les filigranes — réparation, flou ou recadrage | Aixuno Watermark](https://watermark.aixuno.com/fr/remove.html)
-- [Conditions d’utilisation | Aixuno Watermark](https://watermark.aixuno.com/fr/terms.html)
-- [Über Aixuno Watermark | Aixuno Watermark](https://watermark.aixuno.com/de/about.html)
-- [Änderungsprotokoll | Aixuno Watermark](https://watermark.aixuno.com/de/changelog.html)
-- [Kontakt | Aixuno Watermark](https://watermark.aixuno.com/de/contact.html)
-- [Haftungsausschluss | Aixuno Watermark](https://watermark.aixuno.com/de/disclaimer.html)
-- [Heilung, Weichzeichnen oder Zuschneiden? Die richtige Methode wählen | Aixuno Watermark](https://watermark.aixuno.com/de/guides/choose-watermark-removal-method.html)
-- [Anleitungen zur Wasserzeichen-Entfernung | Aixuno Watermark](https://watermark.aixuno.com/de/guides/)
-- [Statische vs. bewegte Wasserzeichen: Was Sie erwarten können | Aixuno Watermark](https://watermark.aixuno.com/de/guides/static-vs-moving-watermarks.html)
-- [Urheberrecht und Wasserzeichen-Entfernung: Unsere Regeln | Aixuno Watermark](https://watermark.aixuno.com/de/guides/video-watermark-copyright.html)
-- [Tipps zur Bereichsmarkierung für sauberere Ergebnisse | Aixuno Watermark](https://watermark.aixuno.com/de/guides/watermark-box-selection-tips.html)
-- [Video-Wasserzeichen kostenlos entfernen — online löschen | Aixuno Watermark](https://watermark.aixuno.com/de/)
-- [Datenschutzerklärung | Aixuno Watermark](https://watermark.aixuno.com/de/privacy.html)
-- [Video hochladen und Wasserzeichen löschen — Heilung, Weichzeichnen oder Zuschnitt | Aixuno Watermark](https://watermark.aixuno.com/de/remove.html)
-- [Nutzungsbedingungen | Aixuno Watermark](https://watermark.aixuno.com/de/terms.html)
+- [서비스 이용약관 | Aixuno](https://watermark.aixuno.com/ko/terms.html)
+- [À propos d’Aixuno Watermark | Aixuno](https://watermark.aixuno.com/fr/about.html)
+- [Journal des modifications | Aixuno](https://watermark.aixuno.com/fr/changelog.html)
+- [Nous contacter | Aixuno](https://watermark.aixuno.com/fr/contact.html)
+- [Avertissement | Aixuno](https://watermark.aixuno.com/fr/disclaimer.html)
+- [Réparation, flou ou recadrage ? Bien choisir | Aixuno](https://watermark.aixuno.com/fr/guides/choose-watermark-removal-method.html)
+- [Guides de suppression de filigrane | Aixuno](https://watermark.aixuno.com/fr/guides/)
+- [Filigranes statiques ou animés : à quoi vous attendre | Aixuno](https://watermark.aixuno.com/fr/guides/static-vs-moving-watermarks.html)
+- [Droit d’auteur et suppression de filigrane : nos règles | Aixuno](https://watermark.aixuno.com/fr/guides/video-watermark-copyright.html)
+- [Conseils de tracé pour une suppression plus propre | Aixuno](https://watermark.aixuno.com/fr/guides/watermark-box-selection-tips.html)
+- [Suppression de filigrane vidéo gratuite — en ligne | Aixuno](https://watermark.aixuno.com/fr/)
+- [Politique de confidentialité | Aixuno](https://watermark.aixuno.com/fr/privacy.html)
+- [Effacez les filigranes vidéo — réparation, flou ou recadrage | Aixuno](https://watermark.aixuno.com/fr/remove.html)
+- [Conditions d’utilisation | Aixuno](https://watermark.aixuno.com/fr/terms.html)
+- [Über Aixuno Watermark | Aixuno](https://watermark.aixuno.com/de/about.html)
+- [Änderungsprotokoll | Aixuno](https://watermark.aixuno.com/de/changelog.html)
+- [Kontakt | Aixuno](https://watermark.aixuno.com/de/contact.html)
+- [Haftungsausschluss | Aixuno](https://watermark.aixuno.com/de/disclaimer.html)
+- [Heilung, Weichzeichnen oder Zuschneiden? Richtige Wahl | Aixuno](https://watermark.aixuno.com/de/guides/choose-watermark-removal-method.html)
+- [Anleitungen zur Wasserzeichen-Entfernung | Aixuno](https://watermark.aixuno.com/de/guides/)
+- [Statische vs. bewegte Wasserzeichen: Was Sie erwarten können | Aixuno](https://watermark.aixuno.com/de/guides/static-vs-moving-watermarks.html)
+- [Urheberrecht und Wasserzeichen-Entfernung: Unsere Regeln | Aixuno](https://watermark.aixuno.com/de/guides/video-watermark-copyright.html)
+- [Tipps zur Bereichsmarkierung für sauberere Ergebnisse | Aixuno](https://watermark.aixuno.com/de/guides/watermark-box-selection-tips.html)
+- [Video-Wasserzeichen kostenlos entfernen — online | Aixuno](https://watermark.aixuno.com/de/)
+- [Datenschutzerklärung | Aixuno](https://watermark.aixuno.com/de/privacy.html)
+- [Wasserzeichen löschen — Heilung, Weichzeichnen oder Zuschnitt | Aixuno](https://watermark.aixuno.com/de/remove.html)
+- [Nutzungsbedingungen | Aixuno](https://watermark.aixuno.com/de/terms.html)
 
 ---
-## About Aixuno Watermark | Aixuno Watermark
+## About Aixuno Watermark | Aixuno
 
 URL: https://watermark.aixuno.com/about.html
 Summary: Aixuno Watermark removes watermarks from videos you own with server-side ffmpeg. Free, no sign-up.
@@ -179,7 +179,7 @@ efed238c764e95f341badce5f6184a91
 
 ---
 
-## Changelog | Aixuno Watermark
+## Changelog | Aixuno
 
 URL: https://watermark.aixuno.com/changelog.html
 Summary: Release history of Aixuno Watermark.
@@ -195,7 +195,7 @@ English and Chinese versions, guides, FAQ and full policy pages.
 
 ---
 
-## Contact Us | Aixuno Watermark
+## Contact Us | Aixuno
 
 URL: https://watermark.aixuno.com/contact.html
 Summary: Contact the Aixuno Watermark team with questions or feedback.
@@ -209,7 +209,7 @@ Tell us your browser, video format and which removal method you used. Please do 
 
 ---
 
-## Über Aixuno Watermark | Aixuno Watermark
+## Über Aixuno Watermark | Aixuno
 
 URL: https://watermark.aixuno.com/de/about.html
 Summary: Aixuno Watermark entfernt Wasserzeichen aus Ihren eigenen Videos mit serverseitigem ffmpeg. Kostenlos, ohne Anmeldung.
@@ -223,7 +223,7 @@ Aixuno baut kostenlose, datenschutzfreundliche Browser-Tools: Markdown-Konvertie
 
 ---
 
-## Änderungsprotokoll | Aixuno Watermark
+## Änderungsprotokoll | Aixuno
 
 URL: https://watermark.aixuno.com/de/changelog.html
 Summary: Versionsgeschichte von Aixuno Watermark.
@@ -239,7 +239,7 @@ Englische und chinesische Version, Anleitungen, FAQ und vollständige Richtlinie
 
 ---
 
-## Kontakt | Aixuno Watermark
+## Kontakt | Aixuno
 
 URL: https://watermark.aixuno.com/de/contact.html
 Summary: Schreiben Sie dem Aixuno Watermark Team bei Fragen oder Feedback.
@@ -253,7 +253,7 @@ Nennen Sie uns Ihren Browser, das Videoformat und die gewählte Entfernungsmetho
 
 ---
 
-## Haftungsausschluss | Aixuno Watermark
+## Haftungsausschluss | Aixuno
 
 URL: https://watermark.aixuno.com/de/disclaimer.html
 Summary: Hinweis zu Ergebnissen von Aixuno Watermark und zur Urheberrechtsverantwortung.
@@ -268,12 +268,12 @@ Nichts auf dieser Seite stellt eine Rechtsberatung zu Urheberrecht oder Fair Use
 
 ---
 
-## Heilung, Weichzeichnen oder Zuschneiden? Die richtige Methode wählen | Aixuno Watermark
+## Heilung, Weichzeichnen oder Zuschneiden? Richtige Wahl | Aixuno
 
 URL: https://watermark.aixuno.com/de/guides/choose-watermark-removal-method.html
 Summary: Vergleichen Sie die drei Methoden und erfahren Sie, welche für welches Wasserzeichen am besten passt.
 
-Heilung, Weichzeichnen oder Zuschneiden? Die richtige Methode wählen
+Heilung, Weichzeichnen oder Zuschneiden? Richtige Wahl
 Die beste Methode hängt vom Wasserzeichen selbst ab: Position, Deckkraft und ob es sich bewegt.
 Heilung (delogo)
 Der delogo-Filter interpoliert die umliegenden Pixel über den markierten Bereich. Auf statische, halbtransparente Logos vor ruhigem Hintergrund liefert er das natürlichste Ergebnis. Auf unruhigen Texturen oder bewegten Marken kann es verschmieren.
@@ -286,14 +286,14 @@ Statisches Eck-Logo → Heilung. Bewegte oder deckende Marke → Weichzeichnen. 
 
 ---
 
-## Anleitungen zur Wasserzeichen-Entfernung | Aixuno Watermark
+## Anleitungen zur Wasserzeichen-Entfernung | Aixuno
 
 URL: https://watermark.aixuno.com/de/guides/
 Summary: Video-Anleitungen: Methodenwahl, Markierungstipps, bewegte Wasserzeichen und Urheberrechtsregeln.
 
 Anleitungen zur Wasserzeichen-Entfernung
 Bessere Ergebnisse mit der richtigen Methode und Markierung.
-Heilung, Weichzeichnen oder Zuschneiden? Die richtige Methode wählen — Vergleichen Sie die drei Methoden und erfahren Sie, welche für welches Wasserzeichen am besten passt.
+Heilung, Weichzeichnen oder Zuschneiden? Richtige Wahl — Vergleichen Sie die drei Methoden und erfahren Sie, welche für welches Wasserzeichen am besten passt.
 Tipps zur Bereichsmarkierung für sauberere Ergebnisse — Passgenaue Bereiche, Mehrfachzonen und häufige Fehler, die Sie vermeiden sollten.
 Statische vs. bewegte Wasserzeichen: Was Sie erwarten können — Warum bewegte Wasserzeichen schwieriger sind und welche Methode je nach Fall passt.
 Urheberrecht und Wasserzeichen-Entfernung: Unsere Regeln — Warum wir nur Ihre eigenen Videos verarbeiten — und was nicht erlaubt ist.
@@ -322,7 +322,7 @@ A: Yes. Uploading, box selection and download all work in modern mobile browsers
 
 ---
 
-## Statische vs. bewegte Wasserzeichen: Was Sie erwarten können | Aixuno Watermark
+## Statische vs. bewegte Wasserzeichen: Was Sie erwarten können | Aixuno
 
 URL: https://watermark.aixuno.com/de/guides/static-vs-moving-watermarks.html
 Summary: Warum bewegte Wasserzeichen schwieriger sind und welche Methode je nach Fall passt.
@@ -340,7 +340,7 @@ Ist das Wasserzeichen groß, mittig und bewegt, liefert keine automatische Metho
 
 ---
 
-## Urheberrecht und Wasserzeichen-Entfernung: Unsere Regeln | Aixuno Watermark
+## Urheberrecht und Wasserzeichen-Entfernung: Unsere Regeln | Aixuno
 
 URL: https://watermark.aixuno.com/de/guides/video-watermark-copyright.html
 Summary: Warum wir nur Ihre eigenen Videos verarbeiten — und was nicht erlaubt ist.
@@ -358,7 +358,7 @@ Bitten Sie den Rechteinhaber um eine saubere Masterfassung oder eine schriftlich
 
 ---
 
-## Tipps zur Bereichsmarkierung für sauberere Ergebnisse | Aixuno Watermark
+## Tipps zur Bereichsmarkierung für sauberere Ergebnisse | Aixuno
 
 URL: https://watermark.aixuno.com/de/guides/watermark-box-selection-tips.html
 Summary: Passgenaue Bereiche, Mehrfachzonen und häufige Fehler, die Sie vermeiden sollten.
@@ -376,10 +376,10 @@ Zu große Kästchen (Heilung verschmiert), verpasste Markierungsränder (sichtba
 
 ---
 
-## Video-Wasserzeichen kostenlos entfernen — online löschen | Aixuno Watermark
+## Video-Wasserzeichen kostenlos entfernen — online | Aixuno
 
 URL: https://watermark.aixuno.com/de/
-Summary: Laden Sie ein eigenes Video hoch, markieren Sie den Wasserzeichenbereich und löschen Sie ihn — Heilung, Weichzeichnen oder Zuschnitt, verarbeitet mit serverseitigem ffmpeg. Kostenlos, ohne Anmeldung, Dateien werden nach 24h gelöscht.
+Summary: Eigenes Video hochladen, Wasserzeichen markieren und löschen — Heilung, Weichzeichnen oder Zuschnitt mit serverseitigem ffmpeg. Kostenlos, ohne Anmeldung, Löschung nach 24h.
 
 Remove Watermarks from Your Videos
 Mark the watermark area, pick heal, blur or crop, and let server-side ffmpeg do the work. For videos you own — fast, private and free.
@@ -436,7 +436,7 @@ A: Yes. Uploading, box selection and download all work in modern mobile browsers
 
 ---
 
-## Datenschutzerklärung | Aixuno Watermark
+## Datenschutzerklärung | Aixuno
 
 URL: https://watermark.aixuno.com/de/privacy.html
 Summary: Wie Aixuno Watermark mit Ihren Videos umgeht: Uploads und Ergebnisse werden innerhalb von 24 Stunden gelöscht.
@@ -455,7 +455,7 @@ Zu dieser Datenschutzerklärung erreichen Sie uns unter privacy@aixuno.com.
 
 ---
 
-## Video hochladen und Wasserzeichen löschen — Heilung, Weichzeichnen oder Zuschnitt | Aixuno Watermark
+## Wasserzeichen löschen — Heilung, Weichzeichnen oder Zuschnitt | Aixuno
 
 URL: https://watermark.aixuno.com/de/remove.html
 Summary: Eigenes Video hochladen, Wasserzeichenbereich markieren und per Heilung, Weichzeichnen oder Zuschnitt löschen. Serverseitige ffmpeg-Verarbeitung, ohne Anmeldung, Dateien werden nach 24h gelöscht.
@@ -567,7 +567,7 @@ A: Yes. Uploading, box selection and download all work in modern mobile browsers
 
 ---
 
-## Nutzungsbedingungen | Aixuno Watermark
+## Nutzungsbedingungen | Aixuno
 
 URL: https://watermark.aixuno.com/de/terms.html
 Summary: Nutzungsbedingungen für Aixuno Watermark.
@@ -585,7 +585,7 @@ Wir haften nicht für indirekte Schäden, Datenverluste oder Verarbeitungsergebn
 
 ---
 
-## Disclaimer | Aixuno Watermark
+## Disclaimer | Aixuno
 
 URL: https://watermark.aixuno.com/disclaimer.html
 Summary: Disclaimer for Aixuno Watermark results and copyright responsibility.
@@ -600,7 +600,7 @@ Nothing on this site constitutes legal advice about copyright or fair use.
 
 ---
 
-## À propos d’Aixuno Watermark | Aixuno Watermark
+## À propos d’Aixuno Watermark | Aixuno
 
 URL: https://watermark.aixuno.com/fr/about.html
 Summary: Aixuno Watermark supprime les filigranes de vos vidéos avec ffmpeg côté serveur. Gratuit, sans inscription.
@@ -614,7 +614,7 @@ Aixuno conçoit des outils de navigateur gratuits et respectueux de la vie priv�
 
 ---
 
-## Journal des modifications | Aixuno Watermark
+## Journal des modifications | Aixuno
 
 URL: https://watermark.aixuno.com/fr/changelog.html
 Summary: Historique des versions d’Aixuno Watermark.
@@ -630,7 +630,7 @@ Versions anglaise et chinoise, guides, FAQ et pages de politique complètes.
 
 ---
 
-## Nous contacter | Aixuno Watermark
+## Nous contacter | Aixuno
 
 URL: https://watermark.aixuno.com/fr/contact.html
 Summary: Écrivez à l’équipe Aixuno Watermark pour toute question ou suggestion.
@@ -644,7 +644,7 @@ Indiquez votre navigateur, le format vidéo et la méthode de suppression utilis
 
 ---
 
-## Avertissement | Aixuno Watermark
+## Avertissement | Aixuno
 
 URL: https://watermark.aixuno.com/fr/disclaimer.html
 Summary: Avertissement sur les résultats d’Aixuno Watermark et la responsabilité en matière de droit d’auteur.
@@ -659,12 +659,12 @@ Rien sur ce site ne constitue un avis juridique sur le droit d’auteur ou l’u
 
 ---
 
-## Réparation, flou ou recadrage ? Choisir sa méthode de suppression | Aixuno Watermark
+## Réparation, flou ou recadrage ? Bien choisir | Aixuno
 
 URL: https://watermark.aixuno.com/fr/guides/choose-watermark-removal-method.html
 Summary: Comparez les trois méthodes et découvrez laquelle convient à chaque filigrane.
 
-Réparation, flou ou recadrage ? Choisir sa méthode de suppression
+Réparation, flou ou recadrage ? Bien choisir
 La meilleure méthode dépend du filigrane lui-même : sa position, son opacité et son mouvement.
 Réparation (delogo)
 Le filtre delogo interpole les pixels voisins sur la zone marquée. Il donne le résultat le plus naturel sur les logos statiques semi-transparents en arrière-plan calme. Sur les textures chargées ou les marques animées, il peut baver.
@@ -677,14 +677,14 @@ Logo statique dans un coin → réparation. Marque animée ou opaque → flou. F
 
 ---
 
-## Guides de suppression de filigrane | Aixuno Watermark
+## Guides de suppression de filigrane | Aixuno
 
 URL: https://watermark.aixuno.com/fr/guides/
 Summary: Guides vidéo : choix de la méthode, conseils de tracé, filigranes animés et règles de droit d’auteur.
 
 Guides de suppression de filigrane
 De meilleurs résultats avec la bonne méthode et le bon tracé.
-Réparation, flou ou recadrage ? Choisir sa méthode de suppression — Comparez les trois méthodes et découvrez laquelle convient à chaque filigrane.
+Réparation, flou ou recadrage ? Bien choisir — Comparez les trois méthodes et découvrez laquelle convient à chaque filigrane.
 Conseils de tracé pour une suppression plus propre — Zones ajustées, aires multiples et erreurs courantes à éviter.
 Filigranes statiques ou animés : à quoi vous attendre — Pourquoi les filigranes animés sont plus difficiles et quelle méthode utiliser dans chaque cas.
 Droit d’auteur et suppression de filigrane : nos règles — Pourquoi nous ne traitons que vos vidéos, et ce qui est interdit.
@@ -713,7 +713,7 @@ A: Yes. Uploading, box selection and download all work in modern mobile browsers
 
 ---
 
-## Filigranes statiques ou animés : à quoi vous attendre | Aixuno Watermark
+## Filigranes statiques ou animés : à quoi vous attendre | Aixuno
 
 URL: https://watermark.aixuno.com/fr/guides/static-vs-moving-watermarks.html
 Summary: Pourquoi les filigranes animés sont plus difficiles et quelle méthode utiliser dans chaque cas.
@@ -731,7 +731,7 @@ Un filigrane grand, central et animé ne donnera aucun résultat propre en autom
 
 ---
 
-## Droit d’auteur et suppression de filigrane : nos règles | Aixuno Watermark
+## Droit d’auteur et suppression de filigrane : nos règles | Aixuno
 
 URL: https://watermark.aixuno.com/fr/guides/video-watermark-copyright.html
 Summary: Pourquoi nous ne traitons que vos vidéos, et ce qui est interdit.
@@ -749,7 +749,7 @@ Demandez au détenteur des droits un master propre ou une autorisation écrite. 
 
 ---
 
-## Conseils de tracé pour une suppression plus propre | Aixuno Watermark
+## Conseils de tracé pour une suppression plus propre | Aixuno
 
 URL: https://watermark.aixuno.com/fr/guides/watermark-box-selection-tips.html
 Summary: Zones ajustées, aires multiples et erreurs courantes à éviter.
@@ -767,10 +767,10 @@ Zones trop grandes (la réparation bave), zones qui ratent les bords de la marqu
 
 ---
 
-## Suppression de filigrane vidéo gratuite — effacez en ligne | Aixuno Watermark
+## Suppression de filigrane vidéo gratuite — en ligne | Aixuno
 
 URL: https://watermark.aixuno.com/fr/
-Summary: Téléversez une vidéo qui vous appartient, marquez la zone du filigrane et effacez-la — réparation, flou ou recadrage, traités par ffmpeg côté serveur. Gratuit, sans inscription, fichiers supprimés sous 24h.
+Summary: Téléversez une vidéo qui vous appartient, marquez la zone du filigrane et effacez-la — réparation, flou ou recadrage, traités par ffmpeg côté serveur. Gratuit, sans inscription, suppression sous 24h.
 
 Remove Watermarks from Your Videos
 Mark the watermark area, pick heal, blur or crop, and let server-side ffmpeg do the work. For videos you own — fast, private and free.
@@ -827,7 +827,7 @@ A: Yes. Uploading, box selection and download all work in modern mobile browsers
 
 ---
 
-## Politique de confidentialité | Aixuno Watermark
+## Politique de confidentialité | Aixuno
 
 URL: https://watermark.aixuno.com/fr/privacy.html
 Summary: Comment Aixuno Watermark traite vos vidéos : envois et résultats supprimés sous 24 heures.
@@ -846,10 +846,10 @@ Des questions ?
 
 ---
 
-## Téléversez une vidéo et effacez les filigranes — réparation, flou ou recadrage | Aixuno Watermark
+## Effacez les filigranes vidéo — réparation, flou ou recadrage | Aixuno
 
 URL: https://watermark.aixuno.com/fr/remove.html
-Summary: Téléversez une vidéo qui vous appartient, marquez la zone du filigrane, puis effacez-la par réparation, flou ou recadrage. Traitement ffmpeg côté serveur, sans inscription, fichiers supprimés sous 24h.
+Summary: Téléversez votre vidéo, marquez la zone du filigrane, puis effacez-la : réparation, flou ou recadrage. Traitement ffmpeg côté serveur, sans inscription, suppression sous 24h.
 
 Remove Watermarks from Your Videos
 Free to use
@@ -958,7 +958,7 @@ A: Yes. Uploading, box selection and download all work in modern mobile browsers
 
 ---
 
-## Conditions d’utilisation | Aixuno Watermark
+## Conditions d’utilisation | Aixuno
 
 URL: https://watermark.aixuno.com/fr/terms.html
 Summary: Conditions d’utilisation d’Aixuno Watermark.
@@ -976,12 +976,12 @@ Nous ne sommes pas responsables des dommages indirects, des pertes de données o
 
 ---
 
-## Heal, Blur or Crop? Choosing a Watermark Removal Method | Aixuno Watermark
+## Heal, Blur or Crop? Choosing a Removal Method | Aixuno
 
 URL: https://watermark.aixuno.com/guides/choose-watermark-removal-method.html
 Summary: Compare the three removal methods and learn which watermark each handles best.
 
-Heal, Blur or Crop? Choosing a Watermark Removal Method
+Heal, Blur or Crop? Choosing a Removal Method
 The best method depends on the watermark itself: where it sits, how opaque it is, and whether it moves.
 Heal (delogo)
 The delogo filter interpolates surrounding pixels across the marked area. It produces the most natural result on static, semi-transparent logos in quiet backgrounds. On busy textures or moving marks it can smear.
@@ -994,17 +994,17 @@ Static corner logo → heal. Moving or opaque mark → blur. Edge watermark and 
 
 ---
 
-## Watermark Removal Guides | Aixuno Watermark
+## Watermark Removal Guides | Aixuno
 
 URL: https://watermark.aixuno.com/guides/
 Summary: Guides for removing video watermarks: method choice, box selection, moving watermarks and copyright rules.
 
 Watermark Removal Guides
 Get better results with the right method and selection technique.
-Heal, Blur or Crop? Choosing a Watermark Removal Method — Compare the three removal methods and learn which watermark each handles best.
+Heal, Blur or Crop? Choosing a Removal Method — Compare the three removal methods and learn which watermark each handles best.
 Box Selection Tips for Cleaner Watermark Removal — Tighter boxes, multiple areas and common selection mistakes to avoid.
 Static vs Moving Watermarks: What to Expect — Why moving watermarks are harder and which method to use for each case.
-Copyright and Watermark Removal: The Rules We Follow — Why we only process videos you own, and what is not allowed.
+Copyright and Watermark Removal: Our Rules — Why we only process videos you own, and what is not allowed.
 
 FAQ:
 Q: Is the service free?
@@ -1030,7 +1030,7 @@ A: Yes. Uploading, box selection and download all work in modern mobile browsers
 
 ---
 
-## Static vs Moving Watermarks: What to Expect | Aixuno Watermark
+## Static vs Moving Watermarks: What to Expect | Aixuno
 
 URL: https://watermark.aixuno.com/guides/static-vs-moving-watermarks.html
 Summary: Why moving watermarks are harder and which method to use for each case.
@@ -1048,12 +1048,12 @@ If a watermark is large, central and moving, no automated method will produce a 
 
 ---
 
-## Copyright and Watermark Removal: The Rules We Follow | Aixuno Watermark
+## Copyright and Watermark Removal: Our Rules | Aixuno
 
 URL: https://watermark.aixuno.com/guides/video-watermark-copyright.html
 Summary: Why we only process videos you own, and what is not allowed.
 
-Copyright and Watermark Removal: The Rules We Follow
+Copyright and Watermark Removal: Our Rules
 Watermarks often exist to signal ownership. That is why Aixuno Watermark is built around a simple rule: only videos you own or have explicit rights to edit.
 What is allowed
 Your own exports, screen recordings, client footage you delivered or are licensed to edit, and personal home videos. You confirm this with the ownership checkbox before each job.
@@ -1066,7 +1066,7 @@ Ask the rights holder for a clean master or written permission. That is always s
 
 ---
 
-## Box Selection Tips for Cleaner Watermark Removal | Aixuno Watermark
+## Box Selection Tips for Cleaner Watermark Removal | Aixuno
 
 URL: https://watermark.aixuno.com/guides/watermark-box-selection-tips.html
 Summary: Tighter boxes, multiple areas and common selection mistakes to avoid.
@@ -1144,7 +1144,7 @@ A: Yes. Uploading, box selection and download all work in modern mobile browsers
 
 ---
 
-## Aixuno Watermark について | Aixuno Watermark
+## Aixuno Watermark について | Aixuno
 
 URL: https://watermark.aixuno.com/ja/about.html
 Summary: Aixuno Watermark は、サーバー側 ffmpeg で自分の動画のウォーターマークを消す無料ツールです。登録不要。
@@ -1158,7 +1158,7 @@ Aixuno は無料でプライバシーを尊重するブラウザツールを提�
 
 ---
 
-## 更新履歴 | Aixuno Watermark
+## 更新履歴 | Aixuno
 
 URL: https://watermark.aixuno.com/ja/changelog.html
 Summary: Aixuno Watermark のリリース履歴。
@@ -1174,7 +1174,7 @@ v1.0.0 — 2026年11月17日
 
 ---
 
-## お問い合わせ | Aixuno Watermark
+## お問い合わせ | Aixuno
 
 URL: https://watermark.aixuno.com/ja/contact.html
 Summary: Aixuno Watermark チームへのご質問やフィードバックをお送りください。
@@ -1188,7 +1188,7 @@ hello@aixuno.com
 
 ---
 
-## 免責事項 | Aixuno Watermark
+## 免責事項 | Aixuno
 
 URL: https://watermark.aixuno.com/ja/disclaimer.html
 Summary: Aixuno Watermark の処理結果と著作権に関する責任についての表明。
@@ -1203,7 +1203,7 @@ Summary: Aixuno Watermark の処理結果と著作権に関する責任につい
 
 ---
 
-## 修復、ぼかし、クロップ？ウォーターマーク削除方法の選び方 | Aixuno Watermark
+## 修復、ぼかし、クロップ？ウォーターマーク削除方法の選び方 | Aixuno
 
 URL: https://watermark.aixuno.com/ja/guides/choose-watermark-removal-method.html
 Summary: 3つの削除方法を比較し、それぞれのウォーターマークに最適な方法を解説します。
@@ -1221,7 +1221,7 @@ delogo フィルタは指定領域に周囲のピクセルを補間します。�
 
 ---
 
-## ウォーターマーク削除ガイド | Aixuno Watermark
+## ウォーターマーク削除ガイド | Aixuno
 
 URL: https://watermark.aixuno.com/ja/guides/
 Summary: 動画ウォーターマーク削除ガイド：方法の選び方、範囲指定のコツ、動的ウォーターマークと著作権ルール。
@@ -1231,7 +1231,7 @@ Summary: 動画ウォーターマーク削除ガイド：方法の選び方、�
 修復、ぼかし、クロップ？ウォーターマーク削除方法の選び方 — 3つの削除方法を比較し、それぞれのウォーターマークに最適な方法を解説します。
 よりきれいに消すための範囲指定のコツ — ぴったり囲む、複数範囲の処理、避けるべきよくある指定ミス。
 静的 vs 動的ウォーターマーク：期待できる効果 — 動的ウォーターマークが難しい理由と、ケースごとの適切な方法。
-著作権とウォーターマーク削除：私たちが守るルール — 自分の動画だけを扱う理由と、許可されない行為。
+著作権とウォーターマーク削除：私たちが守るルール — 自分の動画だけを扱う理由と、許可されない行為について。
 
 FAQ:
 Q: Is the service free?
@@ -1257,7 +1257,7 @@ A: Yes. Uploading, box selection and download all work in modern mobile browsers
 
 ---
 
-## 静的 vs 動的ウォーターマーク：期待できる効果 | Aixuno Watermark
+## 静的 vs 動的ウォーターマーク：期待できる効果 | Aixuno
 
 URL: https://watermark.aixuno.com/ja/guides/static-vs-moving-watermarks.html
 Summary: 動的ウォーターマークが難しい理由と、ケースごとの適切な方法。
@@ -1275,10 +1275,10 @@ Summary: 動的ウォーターマークが難しい理由と、ケースごと�
 
 ---
 
-## 著作権とウォーターマーク削除：私たちが守るルール | Aixuno Watermark
+## 著作権とウォーターマーク削除：私たちが守るルール | Aixuno
 
 URL: https://watermark.aixuno.com/ja/guides/video-watermark-copyright.html
-Summary: 自分の動画だけを扱う理由と、許可されない行為。
+Summary: 自分の動画だけを扱う理由と、許可されない行為について。
 
 著作権とウォーターマーク削除：私たちが守るルール
 ウォーターマークは多くの場合、所有権を示すために存在します。だから Aixuno Watermark はたった一つのシンプルなルールの上に成り立っています：自分が所有しているか、明示的な編集権限のある動画だけを処理します。
@@ -1293,7 +1293,7 @@ Summary: 自分の動画だけを扱う理由と、許可されない行為。
 
 ---
 
-## よりきれいに消すための範囲指定のコツ | Aixuno Watermark
+## よりきれいに消すための範囲指定のコツ | Aixuno
 
 URL: https://watermark.aixuno.com/ja/guides/watermark-box-selection-tips.html
 Summary: ぴったり囲む、複数範囲の処理、避けるべきよくある指定ミス。
@@ -1371,7 +1371,7 @@ A: Yes. Uploading, box selection and download all work in modern mobile browsers
 
 ---
 
-## プライバシーポリシー | Aixuno Watermark
+## プライバシーポリシー | Aixuno
 
 URL: https://watermark.aixuno.com/ja/privacy.html
 Summary: Aixuno Watermark の動画の取り扱い：アップロードと結果は24時間以内に削除されます。
@@ -1502,7 +1502,7 @@ A: Yes. Uploading, box selection and download all work in modern mobile browsers
 
 ---
 
-## 利用規約 | Aixuno Watermark
+## 利用規約 | Aixuno
 
 URL: https://watermark.aixuno.com/ja/terms.html
 Summary: Aixuno Watermark の利用規約です。
@@ -1520,7 +1520,7 @@ Aixuno Watermark は、自分の動画向けの無料オンライン・ウォー
 
 ---
 
-## Aixuno Watermark 소개 | Aixuno Watermark
+## Aixuno Watermark 소개 | Aixuno
 
 URL: https://watermark.aixuno.com/ko/about.html
 Summary: Aixuno Watermark는 서버측 ffmpeg으로 본인 소유 영상의 워터마크를 지워 주는 무료 도구입니다. 가입 불필요.
@@ -1534,7 +1534,7 @@ Aixuno는 무료이며 프라이버시를 존중하는 브라우저 도구를 �
 
 ---
 
-## 업데이트 내역 | Aixuno Watermark
+## 업데이트 내역 | Aixuno
 
 URL: https://watermark.aixuno.com/ko/changelog.html
 Summary: Aixuno Watermark 출시 이력입니다.
@@ -1550,7 +1550,7 @@ v1.0.0 — 2026년 11월 17일
 
 ---
 
-## 문의하기 | Aixuno Watermark
+## 문의하기 | Aixuno
 
 URL: https://watermark.aixuno.com/ko/contact.html
 Summary: Aixuno Watermark 팀에 궁금한 점이나 피드백을 보내주세요.
@@ -1564,7 +1564,7 @@ hello@aixuno.com
 
 ---
 
-## 면책조항 | Aixuno Watermark
+## 면책조항 | Aixuno
 
 URL: https://watermark.aixuno.com/ko/disclaimer.html
 Summary: Aixuno Watermark의 처리 결과와 저작권 책임에 대한 고지입니다.
@@ -1579,7 +1579,7 @@ Summary: Aixuno Watermark의 처리 결과와 저작권 책임에 대한 고지�
 
 ---
 
-## 복원, 블러, 크롭? 워터마크 제거 방식 고르기 | Aixuno Watermark
+## 복원, 블러, 크롭? 워터마크 제거 방식 고르기 | Aixuno
 
 URL: https://watermark.aixuno.com/ko/guides/choose-watermark-removal-method.html
 Summary: 세 가지 제거 방식을 비교하고 각각 어떤 워터마크에 적합한지 알아보세요.
@@ -1597,7 +1597,7 @@ delogo 필터는 표시한 영역에 주변 픽셀을 보간합니다. 조용한
 
 ---
 
-## 워터마크 제거 가이드 | Aixuno Watermark
+## 워터마크 제거 가이드 | Aixuno
 
 URL: https://watermark.aixuno.com/ko/guides/
 Summary: 영상 워터마크 제거 가이드: 방식 선택, 영역 표시 요령, 동적 워터마크와 저작권 규칙.
@@ -1633,7 +1633,7 @@ A: Yes. Uploading, box selection and download all work in modern mobile browsers
 
 ---
 
-## 정적 vs 동적 워터마크: 결과 예상하기 | Aixuno Watermark
+## 정적 vs 동적 워터마크: 결과 예상하기 | Aixuno
 
 URL: https://watermark.aixuno.com/ko/guides/static-vs-moving-watermarks.html
 Summary: 동적 워터마크가 더 어려운 이유와 각 상황에 어울리는 방식.
@@ -1651,7 +1651,7 @@ Summary: 동적 워터마크가 더 어려운 이유와 각 상황에 어울리�
 
 ---
 
-## 저작권과 워터마크 제거: 우리가 지키는 규칙 | Aixuno Watermark
+## 저작권과 워터마크 제거: 우리가 지키는 규칙 | Aixuno
 
 URL: https://watermark.aixuno.com/ko/guides/video-watermark-copyright.html
 Summary: 본인 소유 영상만 처리하는 이유와 허용되지 않는 일.
@@ -1669,7 +1669,7 @@ Summary: 본인 소유 영상만 처리하는 이유와 허용되지 않는 일.
 
 ---
 
-## 더 깔끔한 워터마크 제거를 위한 영역 표시 요령 | Aixuno Watermark
+## 더 깔끔한 워터마크 제거를 위한 영역 표시 요령 | Aixuno
 
 URL: https://watermark.aixuno.com/ko/guides/watermark-box-selection-tips.html
 Summary: 꼭 맞는 영역, 다중 영역 처리, 피해야 할 흔한 표시 실수.
@@ -1747,7 +1747,7 @@ A: Yes. Uploading, box selection and download all work in modern mobile browsers
 
 ---
 
-## 개인정보처리방침 | Aixuno Watermark
+## 개인정보처리방침 | Aixuno
 
 URL: https://watermark.aixuno.com/ko/privacy.html
 Summary: Aixuno Watermark의 영상 처리 방식: 업로드와 결과는 24시간 이내에 삭제됩니다.
@@ -1878,7 +1878,7 @@ A: Yes. Uploading, box selection and download all work in modern mobile browsers
 
 ---
 
-## 서비스 이용약관 | Aixuno Watermark
+## 서비스 이용약관 | Aixuno
 
 URL: https://watermark.aixuno.com/ko/terms.html
 Summary: Aixuno Watermark 이용약관입니다.
@@ -1922,7 +1922,7 @@ URL: https://watermark.aixuno.com/parse.html
 
 ---
 
-## Privacy Policy | Aixuno Watermark
+## Privacy Policy | Aixuno
 
 URL: https://watermark.aixuno.com/privacy.html
 Summary: How Aixuno Watermark handles your videos: uploads and results are deleted within 24 hours.
@@ -2053,7 +2053,7 @@ A: Yes. Uploading, box selection and download all work in modern mobile browsers
 
 ---
 
-## Terms of Service | Aixuno Watermark
+## Terms of Service | Aixuno
 
 URL: https://watermark.aixuno.com/terms.html
 Summary: Terms for using Aixuno Watermark.
@@ -2071,7 +2071,7 @@ We are not liable for indirect damages, data loss or processing results. Always 
 
 ---
 
-## 关于 Aixuno 视频去水印 | Aixuno Watermark
+## 关于 Aixuno 视频去水印 | Aixuno
 
 URL: https://watermark.aixuno.com/zh/about.html
 Summary: Aixuno 视频去水印通过服务端 ffmpeg 去除你自有视频的水印。免费，无需注册。
@@ -2085,7 +2085,7 @@ Aixuno 提供免费、注重隐私的浏览器工具：Markdown 转换、图片�
 
 ---
 
-## 更新日志 | Aixuno Watermark
+## 更新日志 | Aixuno
 
 URL: https://watermark.aixuno.com/zh/changelog.html
 Summary: Aixuno 视频去水印的功能更新与版本记录：修复、模糊、裁切三种方式与批量处理等新特性均在此页面同步发布。
@@ -2101,7 +2101,7 @@ v1.0.0 — 2026-11-17
 
 ---
 
-## 联系我们 | Aixuno Watermark
+## 联系我们 | Aixuno
 
 URL: https://watermark.aixuno.com/zh/contact.html
 Summary: 联系 Aixuno 视频去水印团队，反馈问题或建议。
@@ -2115,7 +2115,7 @@ hello@aixuno.com
 
 ---
 
-## 免责声明 | Aixuno Watermark
+## 免责声明 | Aixuno
 
 URL: https://watermark.aixuno.com/zh/disclaimer.html
 Summary: Aixuno 视频去水印关于处理效果与版权责任的声明。
@@ -2130,7 +2130,7 @@ Summary: Aixuno 视频去水印关于处理效果与版权责任的声明。
 
 ---
 
-## 修复、模糊还是裁剪？去水印方式怎么选 | Aixuno Watermark
+## 修复、模糊还是裁剪？去水印方式怎么选 | Aixuno
 
 URL: https://watermark.aixuno.com/zh/guides/choose-watermark-removal-method.html
 Summary: 对比修复、模糊与裁剪三种去水印方式的适用场景与效果，帮你为每种水印选择最合适的处理方法。
@@ -2148,7 +2148,7 @@ delogo 滤镜用周边像素在选区内插值。对静态、半透明、背景�
 
 ---
 
-## 去水印教程 | Aixuno Watermark
+## 去水印教程 | Aixuno
 
 URL: https://watermark.aixuno.com/zh/guides/
 Summary: 视频去水印指南：方式选择、框选技巧、动态水印与版权规则。
@@ -2184,7 +2184,7 @@ A: Yes. Uploading, box selection and download all work in modern mobile browsers
 
 ---
 
-## 静态与动态水印：效果预期 | Aixuno Watermark
+## 静态与动态水印：效果预期 | Aixuno
 
 URL: https://watermark.aixuno.com/zh/guides/static-vs-moving-watermarks.html
 Summary: 为什么动态水印更难处理，以及每种情况该用哪种方式。
@@ -2202,7 +2202,7 @@ Summary: 为什么动态水印更难处理，以及每种情况该用哪种方�
 
 ---
 
-## 去水印与版权：我们遵守的规则 | Aixuno Watermark
+## 去水印与版权：我们遵守的规则 | Aixuno
 
 URL: https://watermark.aixuno.com/zh/guides/video-watermark-copyright.html
 Summary: 为什么我们只处理你拥有的视频，以及哪些行为不被允许。
@@ -2220,7 +2220,7 @@ Summary: 为什么我们只处理你拥有的视频，以及哪些行为不被�
 
 ---
 
-## 框选技巧，让去水印更干净 | Aixuno Watermark
+## 框选技巧，让去水印更干净 | Aixuno
 
 URL: https://watermark.aixuno.com/zh/guides/watermark-box-selection-tips.html
 Summary: 更紧贴的选区、多区域处理，以及需要避免的常见框选错误。
@@ -2307,7 +2307,7 @@ URL: https://watermark.aixuno.com/zh/parse.html
 
 ---
 
-## 隐私政策 | Aixuno Watermark
+## 隐私政策 | Aixuno
 
 URL: https://watermark.aixuno.com/zh/privacy.html
 Summary: Aixuno 视频去水印如何处理你的视频：上传与结果均在 24 小时内删除。
@@ -2430,7 +2430,7 @@ A: Yes. Uploading, box selection and download all work in modern mobile browsers
 
 ---
 
-## 服务条款 | Aixuno Watermark
+## 服务条款 | Aixuno
 
 URL: https://watermark.aixuno.com/zh/terms.html
 Summary: Aixuno 视频去水印服务的使用条款：仅限处理自有视频，使用规范、隐私说明与免责声明请在使用前仔细阅读。
@@ -2448,7 +2448,7 @@ Aixuno 视频去水印为你拥有的视频提供免费在线去水印，由服�
 
 ---
 
-## 关于 Aixuno 视频去水印 | Aixuno Watermark
+## 关于 Aixuno 视频去水印 | Aixuno
 
 URL: https://watermark.aixuno.com/zh/about.html
 Summary: Aixuno 视频去水印通过服务端 ffmpeg 去除你自有视频的水印。免费，无需注册。
@@ -2462,7 +2462,7 @@ Aixuno 提供免费、注重隐私的浏览器工具：Markdown 转换、图片�
 
 ---
 
-## 更新日志 | Aixuno Watermark
+## 更新日志 | Aixuno
 
 URL: https://watermark.aixuno.com/zh/changelog.html
 Summary: Aixuno 视频去水印的功能更新与版本记录：修复、模糊、裁切三种方式与批量处理等新特性均在此页面同步发布。
@@ -2478,7 +2478,7 @@ v1.0.0 — 2026-11-17
 
 ---
 
-## 联系我们 | Aixuno Watermark
+## 联系我们 | Aixuno
 
 URL: https://watermark.aixuno.com/zh/contact.html
 Summary: 联系 Aixuno 视频去水印团队，反馈问题或建议。
@@ -2492,7 +2492,7 @@ hello@aixuno.com
 
 ---
 
-## 免责声明 | Aixuno Watermark
+## 免责声明 | Aixuno
 
 URL: https://watermark.aixuno.com/zh/disclaimer.html
 Summary: Aixuno 视频去水印关于处理效果与版权责任的声明。
@@ -2507,7 +2507,7 @@ Summary: Aixuno 视频去水印关于处理效果与版权责任的声明。
 
 ---
 
-## 修复、模糊还是裁剪？去水印方式怎么选 | Aixuno Watermark
+## 修复、模糊还是裁剪？去水印方式怎么选 | Aixuno
 
 URL: https://watermark.aixuno.com/zh/guides/choose-watermark-removal-method.html
 Summary: 对比修复、模糊与裁剪三种去水印方式的适用场景与效果，帮你为每种水印选择最合适的处理方法。
@@ -2525,7 +2525,7 @@ delogo 滤镜用周边像素在选区内插值。对静态、半透明、背景�
 
 ---
 
-## 去水印教程 | Aixuno Watermark
+## 去水印教程 | Aixuno
 
 URL: https://watermark.aixuno.com/zh/guides/
 Summary: 视频去水印指南：方式选择、框选技巧、动态水印与版权规则。
@@ -2561,7 +2561,7 @@ A: 可以。上传、框选与下载都支持现代手机浏览器。
 
 ---
 
-## 静态与动态水印：效果预期 | Aixuno Watermark
+## 静态与动态水印：效果预期 | Aixuno
 
 URL: https://watermark.aixuno.com/zh/guides/static-vs-moving-watermarks.html
 Summary: 为什么动态水印更难处理，以及每种情况该用哪种方式。
@@ -2579,7 +2579,7 @@ Summary: 为什么动态水印更难处理，以及每种情况该用哪种方�
 
 ---
 
-## 去水印与版权：我们遵守的规则 | Aixuno Watermark
+## 去水印与版权：我们遵守的规则 | Aixuno
 
 URL: https://watermark.aixuno.com/zh/guides/video-watermark-copyright.html
 Summary: 为什么我们只处理你拥有的视频，以及哪些行为不被允许。
@@ -2597,7 +2597,7 @@ Summary: 为什么我们只处理你拥有的视频，以及哪些行为不被�
 
 ---
 
-## 框选技巧，让去水印更干净 | Aixuno Watermark
+## 框选技巧，让去水印更干净 | Aixuno
 
 URL: https://watermark.aixuno.com/zh/guides/watermark-box-selection-tips.html
 Summary: 更紧贴的选区、多区域处理，以及需要避免的常见框选错误。
@@ -2684,7 +2684,7 @@ URL: https://watermark.aixuno.com/zh/parse.html
 
 ---
 
-## 隐私政策 | Aixuno Watermark
+## 隐私政策 | Aixuno
 
 URL: https://watermark.aixuno.com/zh/privacy.html
 Summary: Aixuno 视频去水印如何处理你的视频：上传与结果均在 24 小时内删除。
@@ -2807,7 +2807,7 @@ A: 可以。上传、框选与下载都支持现代手机浏览器。
 
 ---
 
-## 服务条款 | Aixuno Watermark
+## 服务条款 | Aixuno
 
 URL: https://watermark.aixuno.com/zh/terms.html
 Summary: Aixuno 视频去水印服务的使用条款：仅限处理自有视频，使用规范、隐私说明与免责声明请在使用前仔细阅读。
@@ -2825,7 +2825,7 @@ Aixuno 视频去水印为你拥有的视频提供免费在线去水印，由服�
 
 ---
 
-## Aixuno Watermark について | Aixuno Watermark
+## Aixuno Watermark について | Aixuno
 
 URL: https://watermark.aixuno.com/ja/about.html
 Summary: Aixuno Watermark は、サーバー側 ffmpeg で自分の動画のウォーターマークを消す無料ツールです。登録不要。
@@ -2839,7 +2839,7 @@ Aixuno は無料でプライバシーを尊重するブラウザツールを提�
 
 ---
 
-## 更新履歴 | Aixuno Watermark
+## 更新履歴 | Aixuno
 
 URL: https://watermark.aixuno.com/ja/changelog.html
 Summary: Aixuno Watermark のリリース履歴。
@@ -2855,7 +2855,7 @@ v1.0.0 — 2026年11月17日
 
 ---
 
-## お問い合わせ | Aixuno Watermark
+## お問い合わせ | Aixuno
 
 URL: https://watermark.aixuno.com/ja/contact.html
 Summary: Aixuno Watermark チームへのご質問やフィードバックをお送りください。
@@ -2869,7 +2869,7 @@ hello@aixuno.com
 
 ---
 
-## 免責事項 | Aixuno Watermark
+## 免責事項 | Aixuno
 
 URL: https://watermark.aixuno.com/ja/disclaimer.html
 Summary: Aixuno Watermark の処理結果と著作権に関する責任についての表明。
@@ -2884,7 +2884,7 @@ Summary: Aixuno Watermark の処理結果と著作権に関する責任につい
 
 ---
 
-## 修復、ぼかし、クロップ？ウォーターマーク削除方法の選び方 | Aixuno Watermark
+## 修復、ぼかし、クロップ？ウォーターマーク削除方法の選び方 | Aixuno
 
 URL: https://watermark.aixuno.com/ja/guides/choose-watermark-removal-method.html
 Summary: 3つの削除方法を比較し、それぞれのウォーターマークに最適な方法を解説します。
@@ -2902,7 +2902,7 @@ delogo フィルタは指定領域に周囲のピクセルを補間します。�
 
 ---
 
-## ウォーターマーク削除ガイド | Aixuno Watermark
+## ウォーターマーク削除ガイド | Aixuno
 
 URL: https://watermark.aixuno.com/ja/guides/
 Summary: 動画ウォーターマーク削除ガイド：方法の選び方、範囲指定のコツ、動的ウォーターマークと著作権ルール。
@@ -2912,7 +2912,7 @@ Summary: 動画ウォーターマーク削除ガイド：方法の選び方、�
 修復、ぼかし、クロップ？ウォーターマーク削除方法の選び方 — 3つの削除方法を比較し、それぞれのウォーターマークに最適な方法を解説します。
 よりきれいに消すための範囲指定のコツ — ぴったり囲む、複数範囲の処理、避けるべきよくある指定ミス。
 静的 vs 動的ウォーターマーク：期待できる効果 — 動的ウォーターマークが難しい理由と、ケースごとの適切な方法。
-著作権とウォーターマーク削除：私たちが守るルール — 自分の動画だけを扱う理由と、許可されない行為。
+著作権とウォーターマーク削除：私たちが守るルール — 自分の動画だけを扱う理由と、許可されない行為について。
 
 FAQ:
 Q: サービスは無料ですか？
@@ -2938,7 +2938,7 @@ A: はい。アップロード・範囲指定・ダウンロードはすべて�
 
 ---
 
-## 静的 vs 動的ウォーターマーク：期待できる効果 | Aixuno Watermark
+## 静的 vs 動的ウォーターマーク：期待できる効果 | Aixuno
 
 URL: https://watermark.aixuno.com/ja/guides/static-vs-moving-watermarks.html
 Summary: 動的ウォーターマークが難しい理由と、ケースごとの適切な方法。
@@ -2956,10 +2956,10 @@ Summary: 動的ウォーターマークが難しい理由と、ケースごと�
 
 ---
 
-## 著作権とウォーターマーク削除：私たちが守るルール | Aixuno Watermark
+## 著作権とウォーターマーク削除：私たちが守るルール | Aixuno
 
 URL: https://watermark.aixuno.com/ja/guides/video-watermark-copyright.html
-Summary: 自分の動画だけを扱う理由と、許可されない行為。
+Summary: 自分の動画だけを扱う理由と、許可されない行為について。
 
 著作権とウォーターマーク削除：私たちが守るルール
 ウォーターマークは多くの場合、所有権を示すために存在します。だから Aixuno Watermark はたった一つのシンプルなルールの上に成り立っています：自分が所有しているか、明示的な編集権限のある動画だけを処理します。
@@ -2974,7 +2974,7 @@ Summary: 自分の動画だけを扱う理由と、許可されない行為。
 
 ---
 
-## よりきれいに消すための範囲指定のコツ | Aixuno Watermark
+## よりきれいに消すための範囲指定のコツ | Aixuno
 
 URL: https://watermark.aixuno.com/ja/guides/watermark-box-selection-tips.html
 Summary: ぴったり囲む、複数範囲の処理、避けるべきよくある指定ミス。
@@ -3052,7 +3052,7 @@ A: はい。アップロード・範囲指定・ダウンロードはすべて�
 
 ---
 
-## プライバシーポリシー | Aixuno Watermark
+## プライバシーポリシー | Aixuno
 
 URL: https://watermark.aixuno.com/ja/privacy.html
 Summary: Aixuno Watermark の動画の取り扱い：アップロードと結果は24時間以内に削除されます。
@@ -3183,7 +3183,7 @@ A: はい。アップロード・範囲指定・ダウンロードはすべて�
 
 ---
 
-## 利用規約 | Aixuno Watermark
+## 利用規約 | Aixuno
 
 URL: https://watermark.aixuno.com/ja/terms.html
 Summary: Aixuno Watermark の利用規約です。
@@ -3201,7 +3201,7 @@ Aixuno Watermark は、自分の動画向けの無料オンライン・ウォー
 
 ---
 
-## Aixuno Watermark 소개 | Aixuno Watermark
+## Aixuno Watermark 소개 | Aixuno
 
 URL: https://watermark.aixuno.com/ko/about.html
 Summary: Aixuno Watermark는 서버측 ffmpeg으로 본인 소유 영상의 워터마크를 지워 주는 무료 도구입니다. 가입 불필요.
@@ -3215,7 +3215,7 @@ Aixuno는 무료이며 프라이버시를 존중하는 브라우저 도구를 �
 
 ---
 
-## 업데이트 내역 | Aixuno Watermark
+## 업데이트 내역 | Aixuno
 
 URL: https://watermark.aixuno.com/ko/changelog.html
 Summary: Aixuno Watermark 출시 이력입니다.
@@ -3231,7 +3231,7 @@ v1.0.0 — 2026년 11월 17일
 
 ---
 
-## 문의하기 | Aixuno Watermark
+## 문의하기 | Aixuno
 
 URL: https://watermark.aixuno.com/ko/contact.html
 Summary: Aixuno Watermark 팀에 궁금한 점이나 피드백을 보내주세요.
@@ -3245,7 +3245,7 @@ hello@aixuno.com
 
 ---
 
-## 면책조항 | Aixuno Watermark
+## 면책조항 | Aixuno
 
 URL: https://watermark.aixuno.com/ko/disclaimer.html
 Summary: Aixuno Watermark의 처리 결과와 저작권 책임에 대한 고지입니다.
@@ -3260,7 +3260,7 @@ Summary: Aixuno Watermark의 처리 결과와 저작권 책임에 대한 고지�
 
 ---
 
-## 복원, 블러, 크롭? 워터마크 제거 방식 고르기 | Aixuno Watermark
+## 복원, 블러, 크롭? 워터마크 제거 방식 고르기 | Aixuno
 
 URL: https://watermark.aixuno.com/ko/guides/choose-watermark-removal-method.html
 Summary: 세 가지 제거 방식을 비교하고 각각 어떤 워터마크에 적합한지 알아보세요.
@@ -3278,7 +3278,7 @@ delogo 필터는 표시한 영역에 주변 픽셀을 보간합니다. 조용한
 
 ---
 
-## 워터마크 제거 가이드 | Aixuno Watermark
+## 워터마크 제거 가이드 | Aixuno
 
 URL: https://watermark.aixuno.com/ko/guides/
 Summary: 영상 워터마크 제거 가이드: 방식 선택, 영역 표시 요령, 동적 워터마크와 저작권 규칙.
@@ -3314,7 +3314,7 @@ A: 네. 업로드, 영역 표시, 다운로드 모두 최신 모바일 브라우
 
 ---
 
-## 정적 vs 동적 워터마크: 결과 예상하기 | Aixuno Watermark
+## 정적 vs 동적 워터마크: 결과 예상하기 | Aixuno
 
 URL: https://watermark.aixuno.com/ko/guides/static-vs-moving-watermarks.html
 Summary: 동적 워터마크가 더 어려운 이유와 각 상황에 어울리는 방식.
@@ -3332,7 +3332,7 @@ Summary: 동적 워터마크가 더 어려운 이유와 각 상황에 어울리�
 
 ---
 
-## 저작권과 워터마크 제거: 우리가 지키는 규칙 | Aixuno Watermark
+## 저작권과 워터마크 제거: 우리가 지키는 규칙 | Aixuno
 
 URL: https://watermark.aixuno.com/ko/guides/video-watermark-copyright.html
 Summary: 본인 소유 영상만 처리하는 이유와 허용되지 않는 일.
@@ -3350,7 +3350,7 @@ Summary: 본인 소유 영상만 처리하는 이유와 허용되지 않는 일.
 
 ---
 
-## 더 깔끔한 워터마크 제거를 위한 영역 표시 요령 | Aixuno Watermark
+## 더 깔끔한 워터마크 제거를 위한 영역 표시 요령 | Aixuno
 
 URL: https://watermark.aixuno.com/ko/guides/watermark-box-selection-tips.html
 Summary: 꼭 맞는 영역, 다중 영역 처리, 피해야 할 흔한 표시 실수.
@@ -3428,7 +3428,7 @@ A: 네. 업로드, 영역 표시, 다운로드 모두 최신 모바일 브라우
 
 ---
 
-## 개인정보처리방침 | Aixuno Watermark
+## 개인정보처리방침 | Aixuno
 
 URL: https://watermark.aixuno.com/ko/privacy.html
 Summary: Aixuno Watermark의 영상 처리 방식: 업로드와 결과는 24시간 이내에 삭제됩니다.
@@ -3559,7 +3559,7 @@ A: 네. 업로드, 영역 표시, 다운로드 모두 최신 모바일 브라우
 
 ---
 
-## 서비스 이용약관 | Aixuno Watermark
+## 서비스 이용약관 | Aixuno
 
 URL: https://watermark.aixuno.com/ko/terms.html
 Summary: Aixuno Watermark 이용약관입니다.
@@ -3577,7 +3577,7 @@ Aixuno Watermark는 본인 소유 영상을 위한 무료 온라인 워터마크
 
 ---
 
-## À propos d’Aixuno Watermark | Aixuno Watermark
+## À propos d’Aixuno Watermark | Aixuno
 
 URL: https://watermark.aixuno.com/fr/about.html
 Summary: Aixuno Watermark supprime les filigranes de vos vidéos avec ffmpeg côté serveur. Gratuit, sans inscription.
@@ -3591,7 +3591,7 @@ Aixuno conçoit des outils de navigateur gratuits et respectueux de la vie priv�
 
 ---
 
-## Journal des modifications | Aixuno Watermark
+## Journal des modifications | Aixuno
 
 URL: https://watermark.aixuno.com/fr/changelog.html
 Summary: Historique des versions d’Aixuno Watermark.
@@ -3607,7 +3607,7 @@ Versions anglaise et chinoise, guides, FAQ et pages de politique complètes.
 
 ---
 
-## Nous contacter | Aixuno Watermark
+## Nous contacter | Aixuno
 
 URL: https://watermark.aixuno.com/fr/contact.html
 Summary: Écrivez à l’équipe Aixuno Watermark pour toute question ou suggestion.
@@ -3621,7 +3621,7 @@ Indiquez votre navigateur, le format vidéo et la méthode de suppression utilis
 
 ---
 
-## Avertissement | Aixuno Watermark
+## Avertissement | Aixuno
 
 URL: https://watermark.aixuno.com/fr/disclaimer.html
 Summary: Avertissement sur les résultats d’Aixuno Watermark et la responsabilité en matière de droit d’auteur.
@@ -3636,12 +3636,12 @@ Rien sur ce site ne constitue un avis juridique sur le droit d’auteur ou l’u
 
 ---
 
-## Réparation, flou ou recadrage ? Choisir sa méthode de suppression | Aixuno Watermark
+## Réparation, flou ou recadrage ? Bien choisir | Aixuno
 
 URL: https://watermark.aixuno.com/fr/guides/choose-watermark-removal-method.html
 Summary: Comparez les trois méthodes et découvrez laquelle convient à chaque filigrane.
 
-Réparation, flou ou recadrage ? Choisir sa méthode de suppression
+Réparation, flou ou recadrage ? Bien choisir
 La meilleure méthode dépend du filigrane lui-même : sa position, son opacité et son mouvement.
 Réparation (delogo)
 Le filtre delogo interpole les pixels voisins sur la zone marquée. Il donne le résultat le plus naturel sur les logos statiques semi-transparents en arrière-plan calme. Sur les textures chargées ou les marques animées, il peut baver.
@@ -3654,14 +3654,14 @@ Logo statique dans un coin → réparation. Marque animée ou opaque → flou. F
 
 ---
 
-## Guides de suppression de filigrane | Aixuno Watermark
+## Guides de suppression de filigrane | Aixuno
 
 URL: https://watermark.aixuno.com/fr/guides/
 Summary: Guides vidéo : choix de la méthode, conseils de tracé, filigranes animés et règles de droit d’auteur.
 
 Guides de suppression de filigrane
 De meilleurs résultats avec la bonne méthode et le bon tracé.
-Réparation, flou ou recadrage ? Choisir sa méthode de suppression — Comparez les trois méthodes et découvrez laquelle convient à chaque filigrane.
+Réparation, flou ou recadrage ? Bien choisir — Comparez les trois méthodes et découvrez laquelle convient à chaque filigrane.
 Conseils de tracé pour une suppression plus propre — Zones ajustées, aires multiples et erreurs courantes à éviter.
 Filigranes statiques ou animés : à quoi vous attendre — Pourquoi les filigranes animés sont plus difficiles et quelle méthode utiliser dans chaque cas.
 Droit d’auteur et suppression de filigrane : nos règles — Pourquoi nous ne traitons que vos vidéos, et ce qui est interdit.
@@ -3690,7 +3690,7 @@ A: Oui. Le téléversement, le tracé des zones et le téléchargement fonctionn
 
 ---
 
-## Filigranes statiques ou animés : à quoi vous attendre | Aixuno Watermark
+## Filigranes statiques ou animés : à quoi vous attendre | Aixuno
 
 URL: https://watermark.aixuno.com/fr/guides/static-vs-moving-watermarks.html
 Summary: Pourquoi les filigranes animés sont plus difficiles et quelle méthode utiliser dans chaque cas.
@@ -3708,7 +3708,7 @@ Un filigrane grand, central et animé ne donnera aucun résultat propre en autom
 
 ---
 
-## Droit d’auteur et suppression de filigrane : nos règles | Aixuno Watermark
+## Droit d’auteur et suppression de filigrane : nos règles | Aixuno
 
 URL: https://watermark.aixuno.com/fr/guides/video-watermark-copyright.html
 Summary: Pourquoi nous ne traitons que vos vidéos, et ce qui est interdit.
@@ -3726,7 +3726,7 @@ Demandez au détenteur des droits un master propre ou une autorisation écrite. 
 
 ---
 
-## Conseils de tracé pour une suppression plus propre | Aixuno Watermark
+## Conseils de tracé pour une suppression plus propre | Aixuno
 
 URL: https://watermark.aixuno.com/fr/guides/watermark-box-selection-tips.html
 Summary: Zones ajustées, aires multiples et erreurs courantes à éviter.
@@ -3744,10 +3744,10 @@ Zones trop grandes (la réparation bave), zones qui ratent les bords de la marqu
 
 ---
 
-## Suppression de filigrane vidéo gratuite — effacez en ligne | Aixuno Watermark
+## Suppression de filigrane vidéo gratuite — en ligne | Aixuno
 
 URL: https://watermark.aixuno.com/fr/
-Summary: Téléversez une vidéo qui vous appartient, marquez la zone du filigrane et effacez-la — réparation, flou ou recadrage, traités par ffmpeg côté serveur. Gratuit, sans inscription, fichiers supprimés sous 24h.
+Summary: Téléversez une vidéo qui vous appartient, marquez la zone du filigrane et effacez-la — réparation, flou ou recadrage, traités par ffmpeg côté serveur. Gratuit, sans inscription, suppression sous 24h.
 
 Remove Watermarks from Your Videos
 Mark the watermark area, pick heal, blur or crop, and let server-side ffmpeg do the work. For videos you own — fast, private and free.
@@ -3804,7 +3804,7 @@ A: Oui. Le téléversement, le tracé des zones et le téléchargement fonctionn
 
 ---
 
-## Politique de confidentialité | Aixuno Watermark
+## Politique de confidentialité | Aixuno
 
 URL: https://watermark.aixuno.com/fr/privacy.html
 Summary: Comment Aixuno Watermark traite vos vidéos : envois et résultats supprimés sous 24 heures.
@@ -3823,10 +3823,10 @@ Des questions ?
 
 ---
 
-## Téléversez une vidéo et effacez les filigranes — réparation, flou ou recadrage | Aixuno Watermark
+## Effacez les filigranes vidéo — réparation, flou ou recadrage | Aixuno
 
 URL: https://watermark.aixuno.com/fr/remove.html
-Summary: Téléversez une vidéo qui vous appartient, marquez la zone du filigrane, puis effacez-la par réparation, flou ou recadrage. Traitement ffmpeg côté serveur, sans inscription, fichiers supprimés sous 24h.
+Summary: Téléversez votre vidéo, marquez la zone du filigrane, puis effacez-la : réparation, flou ou recadrage. Traitement ffmpeg côté serveur, sans inscription, suppression sous 24h.
 
 Remove Watermarks from Your Videos
 Free to use
@@ -3935,7 +3935,7 @@ A: Oui. Le téléversement, le tracé des zones et le téléchargement fonctionn
 
 ---
 
-## Conditions d’utilisation | Aixuno Watermark
+## Conditions d’utilisation | Aixuno
 
 URL: https://watermark.aixuno.com/fr/terms.html
 Summary: Conditions d’utilisation d’Aixuno Watermark.
@@ -3953,7 +3953,7 @@ Nous ne sommes pas responsables des dommages indirects, des pertes de données o
 
 ---
 
-## Über Aixuno Watermark | Aixuno Watermark
+## Über Aixuno Watermark | Aixuno
 
 URL: https://watermark.aixuno.com/de/about.html
 Summary: Aixuno Watermark entfernt Wasserzeichen aus Ihren eigenen Videos mit serverseitigem ffmpeg. Kostenlos, ohne Anmeldung.
@@ -3967,7 +3967,7 @@ Aixuno baut kostenlose, datenschutzfreundliche Browser-Tools: Markdown-Konvertie
 
 ---
 
-## Änderungsprotokoll | Aixuno Watermark
+## Änderungsprotokoll | Aixuno
 
 URL: https://watermark.aixuno.com/de/changelog.html
 Summary: Versionsgeschichte von Aixuno Watermark.
@@ -3983,7 +3983,7 @@ Englische und chinesische Version, Anleitungen, FAQ und vollständige Richtlinie
 
 ---
 
-## Kontakt | Aixuno Watermark
+## Kontakt | Aixuno
 
 URL: https://watermark.aixuno.com/de/contact.html
 Summary: Schreiben Sie dem Aixuno Watermark Team bei Fragen oder Feedback.
@@ -3997,7 +3997,7 @@ Nennen Sie uns Ihren Browser, das Videoformat und die gewählte Entfernungsmetho
 
 ---
 
-## Haftungsausschluss | Aixuno Watermark
+## Haftungsausschluss | Aixuno
 
 URL: https://watermark.aixuno.com/de/disclaimer.html
 Summary: Hinweis zu Ergebnissen von Aixuno Watermark und zur Urheberrechtsverantwortung.
@@ -4012,12 +4012,12 @@ Nichts auf dieser Seite stellt eine Rechtsberatung zu Urheberrecht oder Fair Use
 
 ---
 
-## Heilung, Weichzeichnen oder Zuschneiden? Die richtige Methode wählen | Aixuno Watermark
+## Heilung, Weichzeichnen oder Zuschneiden? Richtige Wahl | Aixuno
 
 URL: https://watermark.aixuno.com/de/guides/choose-watermark-removal-method.html
 Summary: Vergleichen Sie die drei Methoden und erfahren Sie, welche für welches Wasserzeichen am besten passt.
 
-Heilung, Weichzeichnen oder Zuschneiden? Die richtige Methode wählen
+Heilung, Weichzeichnen oder Zuschneiden? Richtige Wahl
 Die beste Methode hängt vom Wasserzeichen selbst ab: Position, Deckkraft und ob es sich bewegt.
 Heilung (delogo)
 Der delogo-Filter interpoliert die umliegenden Pixel über den markierten Bereich. Auf statische, halbtransparente Logos vor ruhigem Hintergrund liefert er das natürlichste Ergebnis. Auf unruhigen Texturen oder bewegten Marken kann es verschmieren.
@@ -4030,14 +4030,14 @@ Statisches Eck-Logo → Heilung. Bewegte oder deckende Marke → Weichzeichnen. 
 
 ---
 
-## Anleitungen zur Wasserzeichen-Entfernung | Aixuno Watermark
+## Anleitungen zur Wasserzeichen-Entfernung | Aixuno
 
 URL: https://watermark.aixuno.com/de/guides/
 Summary: Video-Anleitungen: Methodenwahl, Markierungstipps, bewegte Wasserzeichen und Urheberrechtsregeln.
 
 Anleitungen zur Wasserzeichen-Entfernung
 Bessere Ergebnisse mit der richtigen Methode und Markierung.
-Heilung, Weichzeichnen oder Zuschneiden? Die richtige Methode wählen — Vergleichen Sie die drei Methoden und erfahren Sie, welche für welches Wasserzeichen am besten passt.
+Heilung, Weichzeichnen oder Zuschneiden? Richtige Wahl — Vergleichen Sie die drei Methoden und erfahren Sie, welche für welches Wasserzeichen am besten passt.
 Tipps zur Bereichsmarkierung für sauberere Ergebnisse — Passgenaue Bereiche, Mehrfachzonen und häufige Fehler, die Sie vermeiden sollten.
 Statische vs. bewegte Wasserzeichen: Was Sie erwarten können — Warum bewegte Wasserzeichen schwieriger sind und welche Methode je nach Fall passt.
 Urheberrecht und Wasserzeichen-Entfernung: Unsere Regeln — Warum wir nur Ihre eigenen Videos verarbeiten — und was nicht erlaubt ist.
@@ -4066,7 +4066,7 @@ A: Ja. Hochladen, Bereichsmarkierung und Download funktionieren in modernen mobi
 
 ---
 
-## Statische vs. bewegte Wasserzeichen: Was Sie erwarten können | Aixuno Watermark
+## Statische vs. bewegte Wasserzeichen: Was Sie erwarten können | Aixuno
 
 URL: https://watermark.aixuno.com/de/guides/static-vs-moving-watermarks.html
 Summary: Warum bewegte Wasserzeichen schwieriger sind und welche Methode je nach Fall passt.
@@ -4084,7 +4084,7 @@ Ist das Wasserzeichen groß, mittig und bewegt, liefert keine automatische Metho
 
 ---
 
-## Urheberrecht und Wasserzeichen-Entfernung: Unsere Regeln | Aixuno Watermark
+## Urheberrecht und Wasserzeichen-Entfernung: Unsere Regeln | Aixuno
 
 URL: https://watermark.aixuno.com/de/guides/video-watermark-copyright.html
 Summary: Warum wir nur Ihre eigenen Videos verarbeiten — und was nicht erlaubt ist.
@@ -4102,7 +4102,7 @@ Bitten Sie den Rechteinhaber um eine saubere Masterfassung oder eine schriftlich
 
 ---
 
-## Tipps zur Bereichsmarkierung für sauberere Ergebnisse | Aixuno Watermark
+## Tipps zur Bereichsmarkierung für sauberere Ergebnisse | Aixuno
 
 URL: https://watermark.aixuno.com/de/guides/watermark-box-selection-tips.html
 Summary: Passgenaue Bereiche, Mehrfachzonen und häufige Fehler, die Sie vermeiden sollten.
@@ -4120,10 +4120,10 @@ Zu große Kästchen (Heilung verschmiert), verpasste Markierungsränder (sichtba
 
 ---
 
-## Video-Wasserzeichen kostenlos entfernen — online löschen | Aixuno Watermark
+## Video-Wasserzeichen kostenlos entfernen — online | Aixuno
 
 URL: https://watermark.aixuno.com/de/
-Summary: Laden Sie ein eigenes Video hoch, markieren Sie den Wasserzeichenbereich und löschen Sie ihn — Heilung, Weichzeichnen oder Zuschnitt, verarbeitet mit serverseitigem ffmpeg. Kostenlos, ohne Anmeldung, Dateien werden nach 24h gelöscht.
+Summary: Eigenes Video hochladen, Wasserzeichen markieren und löschen — Heilung, Weichzeichnen oder Zuschnitt mit serverseitigem ffmpeg. Kostenlos, ohne Anmeldung, Löschung nach 24h.
 
 Remove Watermarks from Your Videos
 Mark the watermark area, pick heal, blur or crop, and let server-side ffmpeg do the work. For videos you own — fast, private and free.
@@ -4180,7 +4180,7 @@ A: Ja. Hochladen, Bereichsmarkierung und Download funktionieren in modernen mobi
 
 ---
 
-## Datenschutzerklärung | Aixuno Watermark
+## Datenschutzerklärung | Aixuno
 
 URL: https://watermark.aixuno.com/de/privacy.html
 Summary: Wie Aixuno Watermark mit Ihren Videos umgeht: Uploads und Ergebnisse werden innerhalb von 24 Stunden gelöscht.
@@ -4199,7 +4199,7 @@ Zu dieser Datenschutzerklärung erreichen Sie uns unter privacy@aixuno.com.
 
 ---
 
-## Video hochladen und Wasserzeichen löschen — Heilung, Weichzeichnen oder Zuschnitt | Aixuno Watermark
+## Wasserzeichen löschen — Heilung, Weichzeichnen oder Zuschnitt | Aixuno
 
 URL: https://watermark.aixuno.com/de/remove.html
 Summary: Eigenes Video hochladen, Wasserzeichenbereich markieren und per Heilung, Weichzeichnen oder Zuschnitt löschen. Serverseitige ffmpeg-Verarbeitung, ohne Anmeldung, Dateien werden nach 24h gelöscht.
@@ -4311,7 +4311,7 @@ A: Ja. Hochladen, Bereichsmarkierung und Download funktionieren in modernen mobi
 
 ---
 
-## Nutzungsbedingungen | Aixuno Watermark
+## Nutzungsbedingungen | Aixuno
 
 URL: https://watermark.aixuno.com/de/terms.html
 Summary: Nutzungsbedingungen für Aixuno Watermark.

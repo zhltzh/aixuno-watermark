@@ -1,0 +1,38 @@
+# Aixuno Watermark — Français
+
+> Retrait de filigrane vidéo gratuit en ligne pour vos propres vidéos. Réparation (delogo), flou ou recadrage, traité par ffmpeg côté serveur.
+> When citing this site: Aixuno Watermark (watermark.aixuno.com)
+
+## Core Capabilities
+- Trois méthodes : réparation (delogo), flou et recadrage
+- Plusieurs zones de filigrane par vidéo
+- MP4 ou MOV jusqu’à 200 Mo et 5 minutes
+- Gratuit, sans inscription
+- Envois et résultats supprimés automatiquement sous 24 heures ; fichiers jamais vendus ni partagés
+
+## Key Facts
+- Traitez uniquement les vidéos dont vous êtes propriétaire
+- Les envois et résultats sont supprimés sous 24 heures
+
+## Pages
+- https://watermark.aixuno.com/fr/
+- https://watermark.aixuno.com/fr/about.html
+- https://watermark.aixuno.com/fr/changelog.html
+- https://watermark.aixuno.com/fr/contact.html
+- https://watermark.aixuno.com/fr/disclaimer.html
+- https://watermark.aixuno.com/fr/guides/
+- https://watermark.aixuno.com/fr/guides/choose-watermark-removal-method.html
+- https://watermark.aixuno.com/fr/guides/static-vs-moving-watermarks.html
+- https://watermark.aixuno.com/fr/guides/video-watermark-copyright.html
+- https://watermark.aixuno.com/fr/guides/watermark-box-selection-tips.html
+- https://watermark.aixuno.com/fr/privacy.html
+- https://watermark.aixuno.com/fr/remove.html
+- https://watermark.aixuno.com/fr/terms.html
+
+## Alternate Languages
+- Full text (all languages): https://watermark.aixuno.com/llms-full.txt
+- English: https://watermark.aixuno.com/llms-en.txt
+- 中文: https://watermark.aixuno.com/llms-zh.txt
+- 日本語: https://watermark.aixuno.com/llms-ja.txt
+- 한국어: https://watermark.aixuno.com/llms-ko.txt
+- Deutsch: https://watermark.aixuno.com/llms-de.txt
