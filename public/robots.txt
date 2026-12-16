@@ -4,6 +4,98 @@ Disallow: /api/
 Disallow: /*?*utm_
 Disallow: /*?*from=
 
+# AI search and assistant crawlers are explicitly welcome.
+
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+Disallow: /*?*utm_
+Disallow: /*?*from=
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+Disallow: /*?*utm_
+Disallow: /*?*from=
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+Disallow: /*?*utm_
+Disallow: /*?*from=
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /api/
+Disallow: /*?*utm_
+Disallow: /*?*from=
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /api/
+Disallow: /*?*utm_
+Disallow: /*?*from=
+
+User-agent: Claude-User
+Allow: /
+Disallow: /api/
+Disallow: /*?*utm_
+Disallow: /*?*from=
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /api/
+Disallow: /*?*utm_
+Disallow: /*?*from=
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/
+Disallow: /*?*utm_
+Disallow: /*?*from=
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /api/
+Disallow: /*?*utm_
+Disallow: /*?*from=
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /api/
+Disallow: /*?*utm_
+Disallow: /*?*from=
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /api/
+Disallow: /*?*utm_
+Disallow: /*?*from=
+
+User-agent: CCBot
+Allow: /
+Disallow: /api/
+Disallow: /*?*utm_
+Disallow: /*?*from=
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /api/
+Disallow: /*?*utm_
+Disallow: /*?*from=
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /api/
+Disallow: /*?*utm_
+Disallow: /*?*from=
+
+User-agent: cohere-ai
+Allow: /
+Disallow: /api/
+Disallow: /*?*utm_
+Disallow: /*?*from=
+
 # 国内搜索引擎
 
 User-agent: Baiduspider

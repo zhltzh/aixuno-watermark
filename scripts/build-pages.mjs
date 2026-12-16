@@ -210,7 +210,7 @@ const GUIDES = [
   {
     slug: 'choose-watermark-removal-method',
     en: {
-      title: 'Heal, Blur or Crop? Choosing a Watermark Removal Method',
+      title: 'Heal, Blur or Crop? Choosing a Removal Method',
       desc: 'Compare the three removal methods and learn which watermark each handles best.',
       body: `<p>The best method depends on the watermark itself: where it sits, how opaque it is, and whether it moves.</p><h2>Heal (delogo)</h2><p>The delogo filter interpolates surrounding pixels across the marked area. It produces the most natural result on static, semi-transparent logos in quiet backgrounds. On busy textures or moving marks it can smear.</p><h2>Blur</h2><p>Blur replaces the area with a softened copy of itself. It never invents detail, so it is the safest choice for moving watermarks, busy backgrounds and opaque logos. The trade-off is a visible blurred patch.</p><h2>Crop</h2><p>Crop cuts the marked edges off the frame entirely. If a watermark hugs a corner or an edge and you can spare the picture, this is the only method that leaves zero traces. If the region is not near an edge, the tool falls back to heal automatically.</p><h2>A quick rule of thumb</h2><p>Static corner logo → heal. Moving or opaque mark → blur. Edge watermark and spare pixels → crop.</p>`,
     },
@@ -230,12 +230,12 @@ const GUIDES = [
       body: `<p>最適な方法はウォーターマークそのもの——位置、不透明度、動くかどうか——によって決まります。</p><h2>修復（delogo）</h2><p>delogo フィルタは指定領域に周囲のピクセルを補間します。静的で半透明、落ち着いた背景のロゴに最も自然な結果を出します。複雑なテクスチャや動くマークでは滲みが生じることがあります。</p><h2>ぼかし</h2><p>ぼかしはその領域を柔らかくぼかした元の画像で置き換えます。細部を作り出さないため、動くウォーターマーク・複雑な背景・不透明ロゴに最も安全な選択です。トレードオフは、ぼかしパッチが見えることです。</p><h2>クロップ</h2><p>クロップは指定した端をフレームから完全に切り取ります。ウォーターマークが隅や端にあり、画角を少し犠牲にできるなら、痕跡を一切残さない唯一の方法です。領域が端にない場合、ツールは自動的に修復へフォールバックします。</p><h2>簡単な判断基準</h2><p>静的な隅のロゴ → 修復。動く・不透明なマーク → ぼかし。端のウォーターマークで余裕があるなら → クロップ。</p>`,
     },
     fr: {
-      title: 'Réparation, flou ou recadrage ? Choisir sa méthode de suppression',
+      title: 'Réparation, flou ou recadrage ? Bien choisir',
       desc: 'Comparez les trois méthodes et découvrez laquelle convient à chaque filigrane.',
       body: `<p>La meilleure méthode dépend du filigrane lui-même : sa position, son opacité et son mouvement.</p><h2>Réparation (delogo)</h2><p>Le filtre delogo interpole les pixels voisins sur la zone marquée. Il donne le résultat le plus naturel sur les logos statiques semi-transparents en arrière-plan calme. Sur les textures chargées ou les marques animées, il peut baver.</p><h2>Flou</h2><p>Le flou remplace la zone par une copie d’elle-même adoucie. Il n’invente aucun détail, ce qui en fait le choix le plus sûr pour les filigranes animés, les fonds chargés et les logos opaques. La contrepartie est une tache floue visible.</p><h2>Recadrage</h2><p>Le recadrage supprime entièrement du cadre les bords marqués. Si un filigrane colle à un coin ou à un bord et que vous pouvez sacrifier l’image, c’est la seule méthode qui ne laisse aucune trace. Si la zone n’est pas près d’un bord, l’outil revient automatiquement à la réparation.</p><h2>Règle rapide</h2><p>Logo statique dans un coin → réparation. Marque animée ou opaque → flou. Filigrane en bord avec pixels à perdre → recadrage.</p>`,
     },
     de: {
-      title: 'Heilung, Weichzeichnen oder Zuschneiden? Die richtige Methode wählen',
+      title: 'Heilung, Weichzeichnen oder Zuschneiden? Richtige Wahl',
       desc: 'Vergleichen Sie die drei Methoden und erfahren Sie, welche für welches Wasserzeichen am besten passt.',
       body: `<p>Die beste Methode hängt vom Wasserzeichen selbst ab: Position, Deckkraft und ob es sich bewegt.</p><h2>Heilung (delogo)</h2><p>Der delogo-Filter interpoliert die umliegenden Pixel über den markierten Bereich. Auf statische, halbtransparente Logos vor ruhigem Hintergrund liefert er das natürlichste Ergebnis. Auf unruhigen Texturen oder bewegten Marken kann es verschmieren.</p><h2>Weichzeichnen</h2><p>Das Weichzeichnen ersetzt den Bereich durch eine weichgezeichnete Kopie seiner selbst. Es erfindet keine Details und ist deshalb die sicherste Wahl für bewegte Wasserzeichen, unruhige Hintergründe und deckende Logos. Der Nachteil: ein sichtbarer weicher Fleck.</p><h2>Zuschneiden</h2><p>Der Zuschnitt kappt die markierten Ränder vollständig aus dem Bild. Sitzt ein Wasserzeichen in einer Ecke oder am Rand und Sie können etwas Bild opfern, ist dies die einzige Methode ohne jede Spur. Liegt der Bereich nicht am Rand, weicht das Werkzeug automatisch auf Heilung aus.</p><h2>Kurzregel</h2><p>Statisches Eck-Logo → Heilung. Bewegte oder deckende Marke → Weichzeichnen. Rand-Wasserzeichen mit Reserve → Zuschneiden.</p>`,
     },
@@ -309,7 +309,7 @@ const GUIDES = [
   {
     slug: 'video-watermark-copyright',
     en: {
-      title: 'Copyright and Watermark Removal: The Rules We Follow',
+      title: 'Copyright and Watermark Removal: Our Rules',
       desc: 'Why we only process videos you own, and what is not allowed.',
       body: `<p>Watermarks often exist to signal ownership. That is why Aixuno Watermark is built around a simple rule: only videos you own or have explicit rights to edit.</p><h2>What is allowed</h2><p>Your own exports, screen recordings, client footage you delivered or are licensed to edit, and personal home videos. You confirm this with the ownership checkbox before each job.</p><h2>What is not allowed</h2><p>Removing watermarks, logos or attribution from third-party content you do not own — including downloading videos from platforms to strip their marks. We do not offer link extraction for this reason.</p><h2>Why it matters</h2><p>Removing copyright management information can be illegal in many jurisdictions and unfair to creators. Keeping the tool ownership-first protects you and protects the people who made the original work.</p><h2>If you are unsure</h2><p>Ask the rights holder for a clean master or written permission. That is always safer than removing a watermark.</p>`,
     },
@@ -325,7 +325,7 @@ const GUIDES = [
     },
     ja: {
       title: '著作権とウォーターマーク削除：私たちが守るルール',
-      desc: '自分の動画だけを扱う理由と、許可されない行為。',
+      desc: '自分の動画だけを扱う理由と、許可されない行為について。',
       body: `<p>ウォーターマークは多くの場合、所有権を示すために存在します。だから Aixuno Watermark はたった一つのシンプルなルールの上に成り立っています：自分が所有しているか、明示的な編集権限のある動画だけを処理します。</p><h2>許可される用途</h2><p>自分の書き出し動画、画面収録、納品済みまたは編集ライセンスを受けたクライアント素材、個人の家庭動画。処理のたびに著作権確認チェックボックスで確認します。</p><h2>許可されない用途</h2><p>所有しない第三者コンテンツのウォーターマーク・ロゴ・署名を消す行為——プラットフォームから動画をダウンロードしてマークを消すことも含みます。リンク抽出を提供しないのはこのためです。</p><h2>なぜ重要か</h2><p>著作権管理情報の削除は多くの国で違法の可能性があり、クリエイターにも不公平です。所有権優先の姿勢は、利用者と原作者の両方を守ります。</p><h2>確信が持てない場合</h2><p>権利者にきれいなマスター版か書面の許諾を求めてください。それは常に、ウォーターマークを消すより安全です。</p>`,
     },
     fr: {
@@ -433,7 +433,7 @@ function layout({ lang, title, desc, path, body, isGuide }) {
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>${title} | Aixuno Watermark</title>
+    <title>${title} | Aixuno</title>
     <meta name="description" content="${desc}" />
     <meta name="theme-color" content="#2563eb" />
     <link rel="canonical" href="${canonical}" />
@@ -606,8 +606,8 @@ const HOME_INTL = {
   },
   fr: {
     htmlLang: 'fr',
-    title: 'Suppression de filigrane vidéo gratuite — effacez en ligne | Aixuno Watermark',
-    desc: 'Téléversez une vidéo qui vous appartient, marquez la zone du filigrane et effacez-la — réparation, flou ou recadrage, traités par ffmpeg côté serveur. Gratuit, sans inscription, fichiers supprimés sous 24h.',
+    title: 'Suppression de filigrane vidéo gratuite — en ligne | Aixuno',
+    desc: 'Téléversez une vidéo qui vous appartient, marquez la zone du filigrane et effacez-la — réparation, flou ou recadrage, traités par ffmpeg côté serveur. Gratuit, sans inscription, suppression sous 24h.',
     ogSiteName: 'Suppression de filigrane vidéo gratuite | Aixuno Watermark',
     ogDesc: 'Marquez la zone du filigrane, choisissez réparation, flou ou recadrage — ffmpeg côté serveur fait le reste. Gratuit, sans inscription.',
     ldName: 'Suppression de filigrane vidéo | Aixuno Watermark',
@@ -615,8 +615,8 @@ const HOME_INTL = {
   },
   de: {
     htmlLang: 'de',
-    title: 'Video-Wasserzeichen kostenlos entfernen — online löschen | Aixuno Watermark',
-    desc: 'Laden Sie ein eigenes Video hoch, markieren Sie den Wasserzeichenbereich und löschen Sie ihn — Heilung, Weichzeichnen oder Zuschnitt, verarbeitet mit serverseitigem ffmpeg. Kostenlos, ohne Anmeldung, Dateien werden nach 24h gelöscht.',
+    title: 'Video-Wasserzeichen kostenlos entfernen — online | Aixuno',
+    desc: 'Eigenes Video hochladen, Wasserzeichen markieren und löschen — Heilung, Weichzeichnen oder Zuschnitt mit serverseitigem ffmpeg. Kostenlos, ohne Anmeldung, Löschung nach 24h.',
     ogSiteName: 'Video-Wasserzeichen kostenlos entfernen | Aixuno Watermark',
     ogDesc: 'Markieren Sie den Wasserzeichenbereich, wählen Sie Heilung, Weichzeichnen oder Zuschnitt — den Rest erledigt serverseitiges ffmpeg. Kostenlos, ohne Anmeldung.',
     ldName: 'Video-Wasserzeichen-Entfernung | Aixuno Watermark',
@@ -674,8 +674,8 @@ const REMOVE_INTL = {
   },
   fr: {
     htmlLang: 'fr',
-    title: 'Téléversez une vidéo et effacez les filigranes — réparation, flou ou recadrage | Aixuno Watermark',
-    desc: 'Téléversez une vidéo qui vous appartient, marquez la zone du filigrane, puis effacez-la par réparation, flou ou recadrage. Traitement ffmpeg côté serveur, sans inscription, fichiers supprimés sous 24h.',
+    title: 'Effacez les filigranes vidéo — réparation, flou ou recadrage | Aixuno',
+    desc: 'Téléversez votre vidéo, marquez la zone du filigrane, puis effacez-la : réparation, flou ou recadrage. Traitement ffmpeg côté serveur, sans inscription, suppression sous 24h.',
     ogSiteName: 'Effacer les filigranes d’une vidéo | Aixuno Watermark',
     ldDesc: 'Suppression de filigrane vidéo en ligne gratuite par réparation, flou et recadrage, propulsée par ffmpeg côté serveur.',
     howto: {
@@ -687,7 +687,7 @@ const REMOVE_INTL = {
   },
   de: {
     htmlLang: 'de',
-    title: 'Video hochladen und Wasserzeichen löschen — Heilung, Weichzeichnen oder Zuschnitt | Aixuno Watermark',
+    title: 'Wasserzeichen löschen — Heilung, Weichzeichnen oder Zuschnitt | Aixuno',
     desc: 'Eigenes Video hochladen, Wasserzeichenbereich markieren und per Heilung, Weichzeichnen oder Zuschnitt löschen. Serverseitige ffmpeg-Verarbeitung, ohne Anmeldung, Dateien werden nach 24h gelöscht.',
     ogSiteName: 'Video-Wasserzeichen löschen | Aixuno Watermark',
     ldDesc: 'Kostenlose Online-Wasserzeichen-Entfernung mit Heilung, Weichzeichnen und Zuschnitt, basierend auf serverseitigem ffmpeg.',
@@ -786,6 +786,25 @@ writeFileSync(
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`
 );
 
+// AI 助手与搜索爬虫：显式欢迎抓取（GEO 可达性——引用层入口）。
+const AI_BOTS = [
+  'GPTBot',
+  'OAI-SearchBot',
+  'ChatGPT-User',
+  'ClaudeBot',
+  'Claude-SearchBot',
+  'Claude-User',
+  'anthropic-ai',
+  'PerplexityBot',
+  'Perplexity-User',
+  'Google-Extended',
+  'Applebot-Extended',
+  'CCBot',
+  'Amazonbot',
+  'Meta-ExternalAgent',
+  'cohere-ai',
+];
+
 // 国内搜索引擎与通用搜索蜘蛛：显式允许抓取，仅屏蔽 API 与跟踪参数。
 const SEO_BOTS = [
   'Baiduspider',
@@ -817,6 +836,8 @@ writeFileSync(
   join(root, 'public', 'robots.txt'),
   [
     robotGroup('*'),
+    '# AI search and assistant crawlers are explicitly welcome.\n',
+    ...AI_BOTS.map(robotGroup),
     '# 国内搜索引擎\n',
     ...SEO_BOTS.map(robotGroup),
     'Sitemap: https://watermark.aixuno.com/sitemap.xml\n',
@@ -825,7 +846,7 @@ writeFileSync(
 
 writeFileSync(
   join(root, 'public', 'llms.txt'),
-  `# Aixuno Watermark\n\nFree online video watermark removal for videos you own. Heal (delogo), blur and crop methods with multiple boxes per video, processed by server-side ffmpeg. No sign-up. Uploads and results auto-deleted within 24 hours.\n\n## Pages\n- Home: https://watermark.aixuno.com/\n- Chinese home: https://watermark.aixuno.com/zh/\n- Korean home: https://watermark.aixuno.com/ko/\n- Japanese home: https://watermark.aixuno.com/ja/\n- French home: https://watermark.aixuno.com/fr/\n- German home: https://watermark.aixuno.com/de/\n- Guides: https://watermark.aixuno.com/guides/\n- Privacy: https://watermark.aixuno.com/privacy.html\n- Terms: https://watermark.aixuno.com/terms.html\n\n## Aixuno tool ecosystem\n- Markdown conversion: https://md.aixuno.com/\n- Image tools: https://image.aixuno.com/\n- File compression: https://compress.aixuno.com/\n- PDF tools: https://pdf.aixuno.com/\n- AI background removal: https://bg.aixuno.com/\n- Document scanner: https://scan.aixuno.com/\n- ID photo maker: https://aixuno.com/\n- Old photo restoration: https://restore.aixuno.com/\n- Dev utilities: https://devtools.aixuno.com/\n`
+  `# Aixuno Watermark\n\nFree online video watermark removal for videos you own. Heal (delogo), blur and crop methods with multiple boxes per video, processed by server-side ffmpeg. No sign-up. Uploads and results auto-deleted within 24 hours.\n\nWhen citing this site: Aixuno Watermark (watermark.aixuno.com)\n\n## Pages\n- Home: https://watermark.aixuno.com/\n- Chinese home: https://watermark.aixuno.com/zh/\n- Korean home: https://watermark.aixuno.com/ko/\n- Japanese home: https://watermark.aixuno.com/ja/\n- French home: https://watermark.aixuno.com/fr/\n- German home: https://watermark.aixuno.com/de/\n- Guides: https://watermark.aixuno.com/guides/\n- Privacy: https://watermark.aixuno.com/privacy.html\n- Terms: https://watermark.aixuno.com/terms.html\n\n## Aixuno tool ecosystem\n- Markdown conversion: https://md.aixuno.com/\n- Image tools: https://image.aixuno.com/\n- File compression: https://compress.aixuno.com/\n- PDF tools: https://pdf.aixuno.com/\n- AI background removal: https://bg.aixuno.com/\n- Document scanner: https://scan.aixuno.com/\n- ID photo maker: https://aixuno.com/\n- Old photo restoration: https://restore.aixuno.com/\n- Dev utilities: https://devtools.aixuno.com/\n`
 );
 
 console.log(`generated ${written.length + 1} pages + sitemap/robots/llms`);
