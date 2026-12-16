@@ -146,13 +146,13 @@ const STRINGS = {
     eco_title: 'More free tools from Aixuno',
 
     p_nav: 'Link parser',
-    p_title: 'Video Link Parser — Douyin, Kuaishou, Xiaohongshu, Bilibili',
+    p_title: 'Video Link Parser — Douyin, TikTok, Kuaishou, Xiaohongshu, X, Reddit',
     p_hero_title: 'Paste a Link, Download Without Watermarks',
     p_hero_lead: 'Paste a Douyin, Kuaishou, Xiaohongshu or Bilibili share link — we parse the original video or images for you to save.',
     p_input_placeholder: 'Paste a Douyin / Kuaishou / Xiaohongshu / Bilibili share link',
     p_btn_parse: 'Parse',
     p_btn_paste: 'Paste',
-    p_supported: 'Supported: Douyin · Kuaishou · Xiaohongshu · Bilibili',
+    p_supported: 'Supported: Douyin  ·  TikTok  ·  Kuaishou  ·  Xiaohongshu  ·  Bilibili  ·  X (Twitter)  ·  Pinterest  ·  Reddit',
     p_loading: 'Parsing…',
     p_result_video: 'Video',
     p_result_images: 'Images ({n})',
@@ -166,6 +166,14 @@ const STRINGS = {
     p_platform_douyin: 'Douyin',
     p_platform_kuaishou: 'Kuaishou',
     p_platform_xiaohongshu: 'Xiaohongshu',
+    p_platform_tiktok: 'TikTok',
+
+    p_platform_twitter: 'X (Twitter)',
+
+    p_platform_pinterest: 'Pinterest',
+
+    p_platform_reddit: 'Reddit',
+
     p_platform_bilibili: 'Bilibili',
     p_entry_badge: 'New',
     p_entry_title: 'Have a share link instead?',
@@ -347,13 +355,13 @@ const STRINGS = {
     eco_title: '更多 Aixuno 免费工具',
 
     p_nav: '链接解析',
-    p_title: '视频链接解析 — 抖音、快手、小红书、B站',
+    p_title: '视频链接解析 — 抖音、TikTok、快手、小红书、X、Reddit',
     p_hero_title: '粘贴链接，一键解析下载',
     p_hero_lead: '粘贴抖音、快手、小红书或 B 站的分享链接，自动解析出原视频或图片，直接保存。',
     p_input_placeholder: '粘贴抖音 / 快手 / 小红书 / B 站分享链接',
     p_btn_parse: '解析',
     p_btn_paste: '粘贴',
-    p_supported: '支持：抖音 · 快手 · 小红书 · B站',
+    p_supported: '支持：抖音  ·  TikTok  ·  快手  ·  小红书  ·  B站  ·  X（推特） ·  Pinterest  ·  Reddit',
     p_loading: '解析中…',
     p_result_video: '视频',
     p_result_images: '图片（{n} 张）',
@@ -367,6 +375,14 @@ const STRINGS = {
     p_platform_douyin: '抖音',
     p_platform_kuaishou: '快手',
     p_platform_xiaohongshu: '小红书',
+    p_platform_tiktok: 'TikTok',
+
+    p_platform_twitter: 'X（推特）',
+
+    p_platform_pinterest: 'Pinterest',
+
+    p_platform_reddit: 'Reddit',
+
     p_platform_bilibili: 'B站',
     p_entry_badge: '新',
     p_entry_title: '有分享链接？',
@@ -548,13 +564,13 @@ const STRINGS = {
     eco_title: 'Aixuno의 무료 도구 더 보기',
 
     p_nav: '링크 파서',
-    p_title: '영상 링크 파서 — Douyin · Kuaishou · Xiaohongshu · Bilibili',
+    p_title: '영상 링크 파서 — Douyin, TikTok, Kuaishou, Xiaohongshu, X, Reddit',
     p_hero_title: '링크만 붙여넣고 워터마크 없이 저장',
     p_hero_lead: 'Douyin, Kuaishou, Xiaohongshu 또는 Bilibili 공유 링크를 붙여넣으면 원본 영상이나 이미지를 파싱해 바로 저장할 수 있습니다.',
     p_input_placeholder: 'Douyin / Kuaishou / Xiaohongshu / Bilibili 공유 링크 붙여넣기',
     p_btn_parse: '파싱',
     p_btn_paste: '붙여넣기',
-    p_supported: '지원: Douyin · Kuaishou · Xiaohongshu · Bilibili',
+    p_supported: '지원: Douyin  ·  TikTok  ·  Kuaishou  ·  Xiaohongshu  ·  Bilibili  ·  X(트위터)  ·  Pinterest  ·  Reddit',
     p_loading: '파싱 중…',
     p_result_video: '영상',
     p_result_images: '이미지({n}장)',
@@ -568,6 +584,14 @@ const STRINGS = {
     p_platform_douyin: 'Douyin',
     p_platform_kuaishou: 'Kuaishou',
     p_platform_xiaohongshu: 'Xiaohongshu',
+    p_platform_tiktok: '틱톡',
+
+    p_platform_twitter: 'X(트위터)',
+
+    p_platform_pinterest: '핀터레스트',
+
+    p_platform_reddit: '레딧',
+
     p_platform_bilibili: 'Bilibili',
     p_entry_badge: 'NEW',
     p_entry_title: '공유 링크가 있으신가요?',
@@ -749,13 +773,13 @@ const STRINGS = {
     eco_title: 'Aixuno の無料ツールをもっと',
 
     p_nav: 'リンクパーサー',
-    p_title: '動画リンクパーサー — Douyin・Kuaishou・Xiaohongshu・Bilibili',
+    p_title: '動画リンク解析 — Douyin、TikTok、Kuaishou、Xiaohongshu、X、Reddit',
     p_hero_title: 'リンクを貼り付けて、ウォーターマークなしで保存',
     p_hero_lead: 'Douyin、Kuaishou、Xiaohongshu、Bilibili の共有リンクを貼り付けるだけで、元の動画や画像を解析して保存できます。',
     p_input_placeholder: 'Douyin / Kuaishou / Xiaohongshu / Bilibili の共有リンクを貼り付け',
     p_btn_parse: '解析',
     p_btn_paste: '貼り付け',
-    p_supported: '対応: Douyin · Kuaishou · Xiaohongshu · Bilibili',
+    p_supported: '対応: Douyin  ·  TikTok  ·  Kuaishou  ·  Xiaohongshu  ·  Bilibili  ·  X（Twitter） ·  Pinterest  ·  Reddit',
     p_loading: '解析中…',
     p_result_video: '動画',
     p_result_images: '画像（{n}枚）',
@@ -769,6 +793,14 @@ const STRINGS = {
     p_platform_douyin: 'Douyin',
     p_platform_kuaishou: 'Kuaishou',
     p_platform_xiaohongshu: 'Xiaohongshu',
+    p_platform_tiktok: 'TikTok',
+
+    p_platform_twitter: 'X（Twitter）',
+
+    p_platform_pinterest: 'Pinterest',
+
+    p_platform_reddit: 'Reddit',
+
     p_platform_bilibili: 'Bilibili',
     p_entry_badge: '新',
     p_entry_title: '共有リンクをお持ちですか？',
@@ -950,13 +982,13 @@ const STRINGS = {
     eco_title: 'Plus d’outils gratuits Aixuno',
 
     p_nav: 'Analyseur de liens',
-    p_title: 'Analyseur de liens vidéo — Douyin, Kuaishou, Xiaohongshu, Bilibili',
+    p_title: 'Analyseur de liens vidéo — Douyin, TikTok, Kuaishou, Xiaohongshu, X, Reddit',
     p_hero_title: 'Collez un lien, téléchargez sans filigrane',
     p_hero_lead: 'Collez un lien de partage Douyin, Kuaishou, Xiaohongshu ou Bilibili — nous analysons la vidéo ou les images d’origine à enregistrer.',
     p_input_placeholder: 'Collez un lien de partage Douyin / Kuaishou / Xiaohongshu / Bilibili',
     p_btn_parse: 'Analyser',
     p_btn_paste: 'Coller',
-    p_supported: 'Pris en charge : Douyin · Kuaishou · Xiaohongshu · Bilibili',
+    p_supported: 'Pris en charge : Douyin  ·  TikTok  ·  Kuaishou  ·  Xiaohongshu  ·  Bilibili  ·  X (Twitter)  ·  Pinterest  ·  Reddit',
     p_loading: 'Analyse…',
     p_result_video: 'Vidéo',
     p_result_images: 'Images ({n})',
@@ -970,6 +1002,14 @@ const STRINGS = {
     p_platform_douyin: 'Douyin',
     p_platform_kuaishou: 'Kuaishou',
     p_platform_xiaohongshu: 'Xiaohongshu',
+    p_platform_tiktok: 'TikTok',
+
+    p_platform_twitter: 'X (Twitter)',
+
+    p_platform_pinterest: 'Pinterest',
+
+    p_platform_reddit: 'Reddit',
+
     p_platform_bilibili: 'Bilibili',
     p_entry_badge: 'Nouveau',
     p_entry_title: 'Vous avez un lien de partage ?',
@@ -1151,13 +1191,13 @@ const STRINGS = {
     eco_title: 'Weitere kostenlose Aixuno-Tools',
 
     p_nav: 'Link-Parser',
-    p_title: 'Video-Link-Parser — Douyin, Kuaishou, Xiaohongshu, Bilibili',
+    p_title: 'Video-Link-Parser — Douyin, TikTok, Kuaishou, Xiaohongshu, X, Reddit',
     p_hero_title: 'Link einfügen, ohne Wasserzeichen herunterladen',
     p_hero_lead: 'Fügen Sie einen Douyin-, Kuaishou-, Xiaohongshu- oder Bilibili-Share-Link ein — wir parsen das Originalvideo oder die Bilder zum Speichern.',
     p_input_placeholder: 'Douyin / Kuaishou / Xiaohongshu / Bilibili Share-Link einfügen',
     p_btn_parse: 'Parsen',
     p_btn_paste: 'Einfügen',
-    p_supported: 'Unterstützt: Douyin · Kuaishou · Xiaohongshu · Bilibili',
+    p_supported: 'Unterstützt: Douyin  ·  TikTok  ·  Kuaishou  ·  Xiaohongshu  ·  Bilibili  ·  X (Twitter)  ·  Pinterest  ·  Reddit',
     p_loading: 'Parsen…',
     p_result_video: 'Video',
     p_result_images: 'Bilder ({n})',
@@ -1171,6 +1211,14 @@ const STRINGS = {
     p_platform_douyin: 'Douyin',
     p_platform_kuaishou: 'Kuaishou',
     p_platform_xiaohongshu: 'Xiaohongshu',
+    p_platform_tiktok: 'TikTok',
+
+    p_platform_twitter: 'X (Twitter)',
+
+    p_platform_pinterest: 'Pinterest',
+
+    p_platform_reddit: 'Reddit',
+
     p_platform_bilibili: 'Bilibili',
     p_entry_badge: 'Neu',
     p_entry_title: 'Haben Sie einen Share-Link?',

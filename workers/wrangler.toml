@@ -1,0 +1,10 @@
+name = "aixuno-link-parse"
+main = "src/index.js"
+compatibility_date = "2026-10-01"
+
+# Free plan: 100,000 requests/day. No KV/bindings required.
+
+# Optional: custom domain instead of *.workers.dev
+# [env.production.routes]
+# pattern = "parse.aixuno.com/*"
+# zone_name = "aixuno.com"

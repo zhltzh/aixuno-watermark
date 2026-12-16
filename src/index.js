@@ -4,6 +4,8 @@ import { initPage, showToast, setBusy } from './main.js';
 initPage('watermark');
 
 const API = import.meta.env.PROD ? 'https://api.aizak.cn' : 'http://127.0.0.1:8000';
+// Deployed Cloudflare Worker (see workers/ dir). Empty until deployed — parse falls back to API.
+const WORKER_API = '';
 
 const els = {
   input: document.getElementById('link-input'),
@@ -26,9 +28,17 @@ const PLATFORM_KEYS = {
   kuaishou: 'p_platform_kuaishou',
   xiaohongshu: 'p_platform_xiaohongshu',
   bilibili: 'p_platform_bilibili',
+  tiktok: 'p_platform_tiktok',
+  twitter: 'p_platform_twitter',
+  pinterest: 'p_platform_pinterest',
+  reddit: 'p_platform_reddit',
 };
 
-const SUPPORTED_RE = /(v\.douyin\.com|douyin\.com\/video|iesdouyin\.com|chenzhongtech\.com|kuaishou\.com|v\.kuaishou\.com|kwai\.com|xiaohongshu\.com|xhslink\.com|b23\.tv|bilibili\.com\/video)/;
+// tiktok/x/pinterest/reddit exist only on the Worker; legacy platforms exist on both
+const WORKER_ONLY_RE = /(tiktok\.com|twitter\.com|x\.com\/status|t\.co|pinterest\.|pin\.it|reddit\.com|redd\.it)/;
+const OLD_API_RE = /(douyin\.com|kuaishou\.com|chenzhongtech\.com|kwai\.com|xiaohongshu\.com|xhslink\.com|b23\.tv|bilibili\.com)/;
+
+const SUPPORTED_RE = /(v\.douyin\.com|douyin\.com\/video|iesdouyin\.com|chenzhongtech\.com|kuaishou\.com|v\.kuaishou\.com|kwai\.com|xiaohongshu\.com|xhslink\.com|b23\.tv|bilibili\.com\/video|tiktok\.com|twitter\.com|x\.com\/status|t\.co|pinterest\.|pin\.it|reddit\.com|redd\.it)/;
 
 let lastResult = null;
 
@@ -50,14 +60,38 @@ async function parse() {
   }
   els.btnParse.disabled = true;
   setBusy(true, t('p_loading'));
+  const workerOnly = WORKER_ONLY_RE.test(url);
   try {
-    const res = await fetch(`${API}/api/parse`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ url }),
-    });
-    const payload = await res.json();
-    if (res.ok && payload.code === 0 && payload.data) {
+    let payload = null;
+    if (WORKER_API) {
+      try {
+        const res = await fetch(`${WORKER_API}/api/parse`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ url }),
+        });
+        payload = await res.json();
+      } catch (err) {
+        payload = null; // worker unreachable -> fall back
+      }
+    }
+    if (!(payload && payload.code === 0 && payload.data)) {
+      if (workerOnly || !OLD_API_RE.test(url)) {
+        if (payload && payload.detail) {
+          showToast(payload.detail === 'bilibili: use cloud api' ? t('p_err_failed') : payload.detail);
+        } else {
+          showToast(WORKER_API ? t('p_err_failed') : t('p_err_unsupported'));
+        }
+        return;
+      }
+      const res = await fetch(`${API}/api/parse`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ url }),
+      });
+      payload = await res.json();
+    }
+    if (payload.code === 0 && payload.data) {
       lastResult = payload.data;
       render(payload.data);
     } else {
@@ -71,6 +105,10 @@ async function parse() {
   }
 }
 
+function proxyOf() {
+  return (lastResult && lastResult.proxy) || API;
+}
+
 function render(data) {
   els.result.hidden = false;
   els.title.textContent = data.title || '';
@@ -82,8 +120,8 @@ function render(data) {
   els.imagesWrap.hidden = images.length === 0;
 
   if (hasVideo) {
-    els.video.src = `${API}/api/download?url=${encodeURIComponent(data.video_url)}`;
-    els.videoDl.href = `${API}/api/download?url=${encodeURIComponent(data.video_url)}`;
+    els.video.src = `${proxyOf()}/api/download?url=${encodeURIComponent(data.video_url)}`;
+    els.videoDl.href = `${proxyOf()}/api/download?url=${encodeURIComponent(data.video_url)}`;
   }
 
   els.images.innerHTML = '';
@@ -91,13 +129,13 @@ function render(data) {
     const fig = document.createElement('figure');
     fig.className = 'parse-image';
     const img = document.createElement('img');
-    img.src = `${API}/api/download?url=${encodeURIComponent(src)}`;
+    img.src = `${proxyOf()}/api/download?url=${encodeURIComponent(src)}`;
     img.alt = `image ${i + 1}`;
     img.loading = 'lazy';
     fig.appendChild(img);
     const cap = document.createElement('figcaption');
     const dl = document.createElement('a');
-    dl.href = `${API}/api/download?url=${encodeURIComponent(src)}`;
+    dl.href = `${proxyOf()}/api/download?url=${encodeURIComponent(src)}`;
     dl.target = '_blank';
     dl.rel = 'noopener';
     dl.textContent = t('p_btn_download');
@@ -118,7 +156,7 @@ async function downloadAll(images) {
   els.btnImagesDl.disabled = true;
   for (const src of images) {
     try {
-      const res = await fetch(`${API}/api/download?url=${encodeURIComponent(src)}`);
+      const res = await fetch(`${proxyOf()}/api/download?url=${encodeURIComponent(src)}`);
       const blob = await res.blob();
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
