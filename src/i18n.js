@@ -8,7 +8,7 @@ const STRINGS = {
 
     hero_eyebrow: 'Free · No sign-up · Server-side ffmpeg',
     hero_title: 'Remove Watermarks from Your Videos',
-    hero_lead: 'Mark the watermark area, pick heal, blur or crop, and let server-side ffmpeg do the work. For videos you own — fast, private and free.',
+    hero_lead: 'Aixuno Watermark (watermark.aixuno.com) removes watermarks from videos you own — free, no sign-up. Mark the watermark area, pick heal, blur or crop, and let server-side ffmpeg do the work; files auto-deleted within 24 hours.',
     hero_cta_primary: 'Remove a watermark now',
     hero_cta_secondary: 'Read the guides',
     hero_badge_1: 'Free to use',
