@@ -69,6 +69,41 @@ button, input, textarea, select { font: inherit; }
 .lang-btn.active { background: var(--color-accent); color: var(--color-paper); }
 .lang-btn + .lang-btn { border-left: 1px solid var(--color-border); }
 
+/* 下拉式语言切换（对齐主站 aixuno.com 的交互） */
+.lang-switch { position: relative; display: inline-flex; align-items: center; }
+.lang-switch__btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 7px 12px; border: 1px solid var(--color-border);
+  border-radius: 9px; background: var(--color-paper);
+  font-size: 13.5px; font-weight: 600; color: var(--color-ink);
+  cursor: pointer; line-height: 1;
+}
+.lang-switch__btn svg { width: 14px; height: 14px; }
+.lang-switch__btn:hover { border-color: var(--color-accent); color: var(--color-accent); }
+.lang-switch__menu {
+  display: none; position: absolute; top: calc(100% + 8px); right: 0;
+  min-width: 150px; padding: 6px; background: var(--color-paper);
+  border: 1px solid var(--color-border); border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.14); z-index: 60;
+  max-height: 320px; overflow-y: auto;
+}
+.lang-switch__item {
+  display: block; width: 100%; text-align: left;
+  padding: 8px 12px; border-radius: 8px; font-size: 13.5px;
+  color: var(--color-ink); background: transparent; border: none;
+  cursor: pointer; white-space: nowrap; font-weight: 500;
+}
+.lang-switch__item:hover { background: var(--color-soft, #f3f4f6); }
+.lang-switch__item.is-current {
+  background: var(--color-accent-soft, #eff6ff);
+  color: var(--color-accent); font-weight: 700; cursor: default;
+}
+.lang-switch:hover .lang-switch__menu,
+.lang-switch:focus-within .lang-switch__menu { display: block; }
+@media (max-width: 720px) {
+  .lang-switch__menu { right: auto; left: 50%; transform: translateX(-50%); }
+}
+
 /* site network bar */
 .network { border-bottom: 1px solid var(--color-border); background: var(--color-paper); }
 .network__inner {

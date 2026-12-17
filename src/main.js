@@ -25,18 +25,28 @@ function bindHeroCtaFocus() {
 function renderLangSwitch() {
   const host = document.getElementById('lang-switch');
   if (!host) return;
+  const ICON_GLOBE =
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>';
+  const ICON_CHEVRON =
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
   const render = () => {
-    host.innerHTML = '';
-    for (const l of LANGUAGES) {
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'lang-btn' + (l.id === getLang() ? ' active' : '');
-      btn.textContent = l.label;
-      const ariaLabels = { en: 'Switch to English', zh: '切换到中文', ko: '한국어로 전환' };
-      btn.setAttribute('aria-label', ariaLabels[l.id] || `Switch to ${l.label}`);
-      btn.addEventListener('click', () => setLang(l.id));
-      host.appendChild(btn);
-    }
+    const current = LANGUAGES.find((l) => l.id === getLang()) || LANGUAGES[0];
+    host.classList.add('lang-switch');
+    host.setAttribute('aria-label', 'Language');
+    host.innerHTML = `
+      <button class="lang-switch__btn" type="button" aria-haspopup="true">
+        ${ICON_GLOBE}<span class="lang-switch__label">${current.label}</span>${ICON_CHEVRON}
+      </button>
+      <div class="lang-switch__menu">
+        ${LANGUAGES.map((l) =>
+          l.id === getLang()
+            ? `<span class="lang-switch__item is-current" aria-current="true">${l.label}</span>`
+            : `<button type="button" class="lang-switch__item" data-lang="${l.id}" aria-label="Switch to ${l.label}">${l.label}</button>`,
+        ).join('')}
+      </div>`;
+    host.querySelectorAll('.lang-switch__item[data-lang]').forEach((btn) => {
+      btn.addEventListener('click', () => setLang(btn.getAttribute('data-lang')));
+    });
   };
   render();
   window.addEventListener('langchange', render);
